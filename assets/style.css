@@ -275,6 +275,40 @@ a.card:hover::after { opacity: 1; }
   color: var(--muted); white-space: nowrap;
 }
 
+/* 首页：分区/主题胶囊 */
+.pill-group { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-top: .55rem; }
+.pill-group:first-of-type { margin-top: 0; }
+.pill-label { flex: 0 0 auto; font-size: .78rem; font-weight: 650; color: var(--muted); letter-spacing: .08em; width: 4.6rem; }
+.pill {
+  display: inline-flex; align-items: center; gap: .45rem;
+  padding: .42rem .85rem; border-radius: 999px;
+  background: var(--surface); border: 1px solid var(--line);
+  transition: border-color .16s, background .16s, transform .16s;
+}
+.pill:hover { border-color: var(--accent); background: var(--accent-soft); transform: translateY(-1px); }
+.pill b { font-size: .86rem; font-weight: 650; color: var(--fg-2); }
+.pill span { font-size: .72rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.pill:hover b { color: var(--accent); }
+.pill-all { border-style: dashed; }
+
+/* 首页：延伸馆藏小卡带 */
+.mini-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .7rem; }
+.mini {
+  display: flex; align-items: baseline; justify-content: space-between; gap: .6rem;
+  padding: .78rem 1rem; border-radius: var(--radius-sm);
+  background: var(--surface); border: 1px solid var(--line);
+  transition: border-color .16s, background .16s;
+}
+.mini:hover { border-color: var(--accent); background: var(--accent-soft); }
+.mini b { font-size: .88rem; font-weight: 650; color: var(--fg-2); }
+.mini span { font-size: .74rem; color: var(--muted); text-align: right; }
+.mini:hover b { color: var(--accent); }
+
+@media (max-width: 720px) {
+  .mini-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pill-label { width: 100%; }
+}
+
 /* 年卷分组 */
 .year-head { display: flex; align-items: center; gap: .9rem; margin: 1.9rem 0 .75rem; }
 .year-head:first-child { margin-top: 0; }
