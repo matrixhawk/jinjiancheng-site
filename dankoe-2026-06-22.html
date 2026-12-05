@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>如何在 AI 大规模替代中活下来（并逃离打工牢笼） · Dan Koe 译丛</title>
+<meta name="description" content="Dan Koe 2026-06-22 如何在 AI 大规模替代中活下来（并逃离打工牢笼）（中文全译）">
+<link rel="icon" href="data:image/png;base64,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">
+<style>
+
+:root {--bg: #faf9f6;--bg-2: #f2efe9;--surface: #ffffff;--surface-2: #f6f4ef;--fg: #171614;--fg-2: #3d3a35;--muted: #7a7570;--line: #e7e3da;--line-2: #f0ece4;--accent: #b45309;--accent-2: #d98218;--accent-soft: rgba(180, 83, 9, .09);--accent-line: rgba(180, 83, 9, .22);--on-accent: #ffffff;--shadow-xs: 0 1px 2px rgba(23, 22, 20, .05);--shadow-sm: 0 1px 3px rgba(23, 22, 20, .06), 0 1px 2px rgba(23, 22, 20, .04);--shadow-md: 0 8px 24px -6px rgba(23, 22, 20, .10), 0 2px 6px rgba(23, 22, 20, .05);--shadow-lg: 0 20px 48px -12px rgba(23, 22, 20, .16);--radius: 18px;--radius-sm: 12px;--container: 68rem;}@media (prefers-color-scheme: dark) {:root:not([data-theme="light"]) {--bg: #0f0f10;--bg-2: #16161a;--surface: #17171b;--surface-2: #1d1d22;--fg: #f2f0ec;--fg-2: #d4d1cb;--muted: #918d87;--line: #29292f;--line-2: #212127;--accent: #f0972a;--accent-2: #f5b400;--accent-soft: rgba(240, 151, 42, .12);--accent-line: rgba(240, 151, 42, .3);--on-accent: #17120a;--shadow-xs: 0 1px 2px rgba(0, 0, 0, .45);--shadow-sm: 0 1px 3px rgba(0, 0, 0, .5);--shadow-md: 0 8px 24px -6px rgba(0, 0, 0, .6);--shadow-lg: 0 20px 48px -12px rgba(0, 0, 0, .7);}}html[data-theme="dark"] {--bg: #0f0f10; --bg-2: #16161a; --surface: #17171b; --surface-2: #1d1d22;--fg: #f2f0ec; --fg-2: #d4d1cb; --muted: #918d87; --line: #29292f; --line-2: #212127;--accent: #f0972a; --accent-2: #f5b400;--accent-soft: rgba(240, 151, 42, .12); --accent-line: rgba(240, 151, 42, .3);--on-accent: #17120a;--shadow-xs: 0 1px 2px rgba(0, 0, 0, .45);--shadow-sm: 0 1px 3px rgba(0, 0, 0, .5);--shadow-md: 0 8px 24px -6px rgba(0, 0, 0, .6);--shadow-lg: 0 20px 48px -12px rgba(0, 0, 0, .7);}* { box-sizing: border-box; margin: 0; padding: 0; border: 0 solid var(--line); }html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }body {background: var(--bg);background-image:radial-gradient(60rem 32rem at 12% -8%, var(--accent-soft), transparent 62%),radial-gradient(48rem 28rem at 92% 2%, rgba(217, 130, 24, .06), transparent 60%);background-repeat: no-repeat;background-attachment: fixed;color: var(--fg);font-family: Inter, -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB","Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif;-webkit-font-smoothing: antialiased;-moz-osx-font-smoothing: grayscale;line-height: 1.6;min-height: 100vh;display: flex;flex-direction: column;}a { color: inherit; text-decoration: none; }img { max-width: 100%; height: auto; display: block; border-radius: 10px; }button { font: inherit; color: inherit; background: none; cursor: pointer; }::selection { background: var(--accent-soft); }.site-header {position: sticky; top: 0; z-index: 50;background: color-mix(in srgb, var(--bg) 82%, transparent);backdrop-filter: saturate(180%) blur(14px);-webkit-backdrop-filter: saturate(180%) blur(14px);border-bottom: 1px solid var(--line);}.header-inner {max-width: var(--container); margin: 0 auto;padding: .85rem 1.5rem;display: flex; align-items: center; justify-content: space-between; gap: 1rem;}.brand { display: flex; align-items: center; gap: .7rem; transition: opacity .2s; flex: 0 0 auto; }.brand:hover { opacity: .82; }.brand-mark {width: 2.3rem; height: 2.3rem; border-radius: 12px; flex: 0 0 auto;overflow: hidden;box-shadow: 0 4px 12px -2px var(--accent-line), inset 0 1px 0 rgba(255,255,255,.28);}.brand-logo { width: 100%; height: 100%; object-fit: cover; display: block; }.brand-text { display: flex; flex-direction: column; line-height: 1.2; }.brand-text b { font-size: 1rem; font-weight: 750; letter-spacing: -.015em; }.brand-text span { font-size: .68rem; color: var(--muted); letter-spacing: .1em; margin-top: .1rem; }.nav { display: flex; align-items: center; gap: .15rem; font-size: .9rem; font-weight: 550; }.nav a {padding: .48rem .78rem; border-radius: 9px; color: var(--muted);transition: color .18s, background .18s; white-space: nowrap;}.nav a:hover { color: var(--fg); background: var(--surface-2); }.nav a.active { color: var(--accent); background: var(--accent-soft); font-weight: 700; }.nav-tools { display: flex; align-items: center; gap: .3rem; padding-left: .5rem; margin-left: .35rem; border-left: 1px solid var(--line); }.icon-btn {width: 2.1rem; height: 2.1rem; border-radius: 9px; color: var(--muted);display: flex; align-items: center; justify-content: center;transition: .18s; font-size: 1rem;}.icon-btn:hover { color: var(--accent); background: var(--accent-soft); }.menu-btn { display: none; }main { flex: 1; }.container {max-width: var(--container); margin: 0 auto;padding: 3rem 1.5rem 5.5rem;display: flex; flex-direction: column; gap: 3.75rem;}.hero { margin-bottom: 0; }.crumb {display: flex; flex-wrap: wrap; align-items: center; gap: .45rem;font-size: .85rem; font-weight: 550; color: var(--muted); margin-bottom: 1.1rem;}.crumb a:hover { color: var(--accent); }.crumb .sep { opacity: .35; }.hero h1 {font-size: clamp(2.1rem, 5.6vw, 3.15rem);font-weight: 830; line-height: 1.08; letter-spacing: -.035em;background: linear-gradient(180deg, var(--fg) 62%, color-mix(in srgb, var(--fg) 62%, var(--accent)));-webkit-background-clip: text; background-clip: text;-webkit-text-fill-color: transparent;}.hero .lead {margin-top: 1.35rem; max-width: 44rem;font-size: 1.06rem; line-height: 1.85; color: var(--muted);}.hero .lead strong { color: var(--fg); font-weight: 750; }.hero-actions { margin-top: 1.9rem; display: flex; flex-wrap: wrap; gap: .7rem; }.btn {padding: .72rem 1.55rem; border-radius: 999px;font-weight: 600; font-size: .95rem;transition: transform .18s, box-shadow .18s, background .18s, border-color .18s, color .18s;display: inline-flex; align-items: center; gap: .45rem;}.btn-primary {background: linear-gradient(140deg, var(--accent-2), var(--accent));color: #fff;box-shadow: 0 6px 18px -6px var(--accent-line), inset 0 1px 0 rgba(255,255,255,.22);}.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 26px -8px var(--accent-line); }.btn-ghost { border: 1px solid var(--line); background: var(--surface); color: var(--fg-2); }.btn-ghost:hover { background: var(--surface-2); border-color: var(--accent-line); color: var(--accent); }.stats { margin-top: 1.9rem; display: flex; flex-wrap: wrap; gap: .6rem; }.stat {display: flex; align-items: baseline; gap: .4rem;background: var(--surface); border: 1px solid var(--line);border-radius: 999px; padding: .42rem 1rem;box-shadow: var(--shadow-xs);}.stat b { font-size: 1rem; font-weight: 780; letter-spacing: -.02em; color: var(--fg); font-variant-numeric: tabular-nums; }.stat span { font-size: .8rem; color: var(--muted); }.section { display: flex; flex-direction: column; }.section-head {display: flex; align-items: baseline; justify-content: space-between;gap: 1rem; margin-bottom: 1.5rem; padding-bottom: .85rem;border-bottom: 1px solid var(--line);}.section-head h2 {position: relative; padding-left: .85rem;font-size: .92rem; font-weight: 780; text-transform: uppercase;letter-spacing: .17em; color: var(--fg);}.section-head h2::before {content: ""; position: absolute; left: 0; top: 50%; transform: translateY(-50%);width: 3px; height: 1.05em; border-radius: 2px;background: linear-gradient(180deg, var(--accent-2), var(--accent));}.section-head .more { font-size: .88rem; font-weight: 600; color: var(--muted); white-space: nowrap; transition: .18s; }.section-head .more:hover { color: var(--accent); }.grid { display: grid; gap: 1.05rem; }.grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }.grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }.grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }.card {position: relative; overflow: hidden;background: var(--surface);border: 1px solid var(--line);border-radius: var(--radius);padding: 1.3rem 1.4rem;box-shadow: var(--shadow-xs);transition: transform .2s cubic-bezier(.2,.7,.3,1), box-shadow .2s, border-color .2s;display: block;}.card::after {content: ""; position: absolute; inset: 0 0 auto 0; height: 2px;background: linear-gradient(90deg, var(--accent-2), var(--accent) 55%, transparent);opacity: 0; transition: opacity .2s;}a.card:hover {transform: translateY(-3px);box-shadow: var(--shadow-md);border-color: var(--accent-line);}a.card:hover::after { opacity: 1; }.card .kicker {font-size: .7rem; font-weight: 780; letter-spacing: .12em;color: var(--accent); text-transform: uppercase;}.card h3 { margin-top: .55rem; font-size: 1.04rem; font-weight: 730; line-height: 1.4; letter-spacing: -.015em; }.card p { margin-top: .55rem; font-size: .875rem; line-height: 1.72; color: var(--muted); }.card .count { font-size: .78rem; font-weight: 600; color: var(--muted); }.rows {display: flex; flex-direction: column;background: var(--surface); border: 1px solid var(--line);border-radius: var(--radius); overflow: hidden;box-shadow: var(--shadow-xs);}.row {display: flex; align-items: baseline; gap: 1.1rem;padding: .82rem 1.15rem;transition: background .16s;border-bottom: 1px solid var(--line-2);position: relative;}.row:last-child { border-bottom: 0; }.row::before {content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px;background: var(--accent); transform: scaleY(0); transition: transform .18s;}.row:hover { background: var(--surface-2); }.row:hover::before { transform: scaleY(1); }.row .date {flex: 0 0 auto; width: 5.1rem; font-size: .82rem; font-weight: 600;font-variant-numeric: tabular-nums; color: var(--muted); letter-spacing: -.01em;}.row .title { flex: 1 1 auto; font-size: .97rem; font-weight: 550; line-height: 1.55; color: var(--fg-2); }.row:hover .title { color: var(--accent); font-weight: 620; }.row .tags { flex: 0 0 auto; display: flex; gap: .35rem; }.tag {font-size: .7rem; font-weight: 620; padding: .2rem .6rem; border-radius: 999px;background: var(--surface-2); border: 1px solid var(--line);color: var(--muted); white-space: nowrap;}.year-head { display: flex; align-items: center; gap: .9rem; margin: 1.9rem 0 .75rem; }.year-head:first-child { margin-top: 0; }.year-head .y { font-size: 1.3rem; font-weight: 830; letter-spacing: -.03em; }.year-head .n { font-size: .78rem; font-weight: 600; color: var(--muted); background: var(--surface-2); border: 1px solid var(--line); padding: .12rem .55rem; border-radius: 999px; }.year-head .line { flex: 1; height: 1px; background: linear-gradient(90deg, var(--line), transparent); }.post-wrap { max-width: 46rem; margin: 0 auto; width: 100%; }.post-head { margin-bottom: 2.25rem; padding-bottom: 1.6rem; border-bottom: 1px solid var(--line); }.post-head h1 { font-size: clamp(1.55rem, 4.4vw, 2.05rem); font-weight: 760; line-height: 1.32; letter-spacing: -.028em; }.post-meta { margin-top: 1rem; display: flex; flex-wrap: wrap; gap: .5rem 1rem; font-size: .84rem; color: var(--muted); align-items: center; font-weight: 550; }.post-meta .dot { opacity: .35; }.prose { color: var(--fg-2); font-size: 1.06rem; line-height: 1.9; letter-spacing: .008em; max-width: 68ch; }.prose p { margin: 1.5em 0; }.prose h1, .prose h2, .prose h3 { color: var(--fg); letter-spacing: -.018em; font-weight: 730; line-height: 1.4; }.prose h1 { font-size: 1.65rem; margin: 2.1em 0 .8em; }.prose h2 {font-size: 1.28rem; margin: 2.3em 0 .85em; padding-bottom: .5em;border-bottom: 1px solid var(--line);}.prose h3 {font-size: 1.03rem; margin: 2.2em 0 .7em;letter-spacing: .16em; color: var(--accent); font-weight: 780;}.prose strong { color: var(--fg); font-weight: 700; }.prose em { font-style: italic; }.prose a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }.prose a:hover { opacity: .8; }.prose blockquote {border-left: 3px solid var(--accent);background: var(--accent-soft);color: var(--fg-2); border-radius: 0 10px 10px 0;margin: 1.9em 0; padding: 1.05em 1.35em; font-style: italic;}.prose blockquote p { margin: 0; }.prose ul { margin: 1.3em 0; list-style: none; }.prose ul > li { margin: .55em 0; padding-left: 1.35em; position: relative; }.prose ul > li::before { content: ""; position: absolute; left: .15em; top: .72em; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); opacity: .6; }.prose ol { margin: 1.3em 0; padding-left: 1.5em; list-style: decimal; }.prose ol > li { margin: .55em 0; }.prose img { margin: 2em 0; box-shadow: var(--shadow-md); }.prose hr { margin: 2.6em 0; border-top: 1px solid var(--line); height: 0; }.post-foot {margin-top: 3.2rem; padding-top: 1.6rem; border-top: 1px solid var(--line);display: flex; align-items: center; justify-content: space-between;gap: 1rem; flex-wrap: wrap; font-size: .88rem; font-weight: 550; color: var(--muted);}.post-foot a:hover { color: var(--accent); }.pager-bar {display: flex; align-items: stretch; justify-content: space-between;gap: .9rem; margin: 0 0 1.6rem;}.post-back ~ .pager-bar { margin-top: 0; }.pg {display: flex; flex-direction: column; gap: .18rem;max-width: 47%; min-width: 0;background: var(--surface); border: 1px solid var(--line); border-radius: 13px;padding: .7rem 1rem; box-shadow: var(--shadow-xs);transition: border-color .18s, background .18s, transform .18s, box-shadow .18s;}.pg:hover {background: var(--surface-2); border-color: var(--accent-line);transform: translateY(-2px); box-shadow: var(--shadow-sm);}.pg-next { text-align: right; margin-left: auto; }.pg-lbl {font-size: .69rem; font-weight: 700; letter-spacing: .06em;color: var(--accent); white-space: nowrap;}.pg-title {font-size: .9rem; font-weight: 620; line-height: 1.4; color: var(--fg-2);overflow: hidden; text-overflow: ellipsis; display: -webkit-box;-webkit-line-clamp: 1; -webkit-box-orient: vertical;}.pg:hover .pg-title { color: var(--accent); }.pg-date { font-size: .72rem; color: var(--muted); font-variant-numeric: tabular-nums; }.pg-empty { flex: 1 1 0; max-width: 47%; }.pager-bar.is-bottom { margin: 2rem 0 0; padding-top: 1.5rem; border-top: 1px solid var(--line); }.toc-fab {position: fixed; right: 1.25rem; bottom: 1.5rem; z-index: 60;display: inline-flex; align-items: center; gap: .45rem;padding: .62rem 1.1rem; border-radius: 999px;background: linear-gradient(140deg, var(--accent-2), var(--accent));color: #fff; font-size: .88rem; font-weight: 650; letter-spacing: .02em;box-shadow: 0 10px 26px -8px var(--accent-line), 0 2px 8px rgba(0, 0, 0, .12);transition: transform .18s, box-shadow .18s;}.toc-fab:hover { transform: translateY(-2px); box-shadow: 0 14px 32px -8px var(--accent-line); }.toc-fab svg { width: 15px; height: 15px; }.toc-mask {position: fixed; inset: 0; z-index: 70;background: rgba(12, 10, 8, .38); backdrop-filter: blur(2px);opacity: 0; pointer-events: none; transition: opacity .22s;}.toc-mask.on { opacity: 1; pointer-events: auto; }.toc-panel {position: fixed; top: 0; right: 0; bottom: 0; z-index: 80;width: 22rem; max-width: 88vw;display: flex; flex-direction: column;background: var(--bg);border-left: 1px solid var(--line);box-shadow: -18px 0 48px -18px rgba(0, 0, 0, .28);transform: translateX(102%); transition: transform .26s cubic-bezier(.3, .8, .3, 1);}.toc-panel.on { transform: none; }.toc-head {display: flex; align-items: center; justify-content: space-between; gap: .75rem;padding: 1rem 1.1rem .85rem; border-bottom: 1px solid var(--line);}.toc-head h3 {font-size: .92rem; font-weight: 780; letter-spacing: .01em;display: flex; align-items: baseline; gap: .5rem;}.toc-head h3 em {font-style: normal; font-size: .72rem; font-weight: 600;color: var(--muted); letter-spacing: .04em;}.toc-close {width: 1.9rem; height: 1.9rem; border-radius: 8px; color: var(--muted);display: flex; align-items: center; justify-content: center; font-size: .95rem;transition: .15s; flex: 0 0 auto;}.toc-close:hover { color: var(--accent); background: var(--accent-soft); }.toc-search-wrap { padding: .75rem 1.1rem .55rem; }.toc-search {width: 100%; background: var(--surface); border: 1px solid var(--line);border-radius: 999px; padding: .5rem .95rem; font-size: .86rem;color: var(--fg); outline: none; transition: border-color .15s, box-shadow .15s;}.toc-search::placeholder { color: var(--muted); }.toc-search:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }.toc-body {flex: 1; overflow-y: auto; overscroll-behavior: contain;padding: .2rem .7rem 1rem;scrollbar-width: thin;}.toc-body::-webkit-scrollbar { width: 8px; }.toc-body::-webkit-scrollbar-thumb { background: var(--line); border-radius: 4px; }.toc-year { margin-bottom: .1rem; }.toc-y-btn {width: 100%; display: flex; align-items: center; gap: .55rem;padding: .5rem .5rem; border-radius: 8px;font-size: .84rem; font-weight: 750; color: var(--fg); text-align: left;transition: background .15s;}.toc-y-btn:hover { background: var(--surface-2); }.toc-y-btn::before {content: "▸"; font-size: .68rem; color: var(--muted); transition: transform .18s;display: inline-block; width: .8rem;}.toc-year.open .toc-y-btn::before { transform: rotate(90deg); }.toc-y-btn span {margin-left: auto; font-size: .7rem; font-weight: 600; color: var(--muted);background: var(--surface-2); border: 1px solid var(--line);padding: .05rem .42rem; border-radius: 999px;}.toc-items { display: none; padding: 0 0 .3rem .55rem; }.toc-year.open .toc-items { display: block; }.toc-item {display: flex; align-items: baseline; gap: .5rem;padding: .36rem .5rem; border-radius: 7px;font-size: .82rem; line-height: 1.45; color: var(--fg-2);border-left: 2px solid transparent; transition: background .14s, color .14s, border-color .14s;}.toc-item:hover { background: var(--surface-2); color: var(--accent); }.toc-item .ti-date {flex: 0 0 auto; font-size: .72rem; color: var(--muted);font-variant-numeric: tabular-nums; letter-spacing: -.01em;}.toc-item .ti-title { flex: 1 1 auto; min-width: 0; }.toc-item.is-cur {background: var(--accent-soft); color: var(--accent);font-weight: 700; border-left-color: var(--accent);}.toc-item.is-cur .ti-date { color: var(--accent); }.toc-none { padding: 1.5rem .8rem; text-align: center; font-size: .85rem; color: var(--muted); }.toc-foot {border-top: 1px solid var(--line); padding: .75rem 1.1rem;display: flex; align-items: center; justify-content: space-between; gap: .6rem;font-size: .8rem; color: var(--muted);}.toc-foot a { font-weight: 650; color: var(--accent); }.toc-foot a:hover { opacity: .8; }body.toc-open { overflow: hidden; }@media (max-width: 620px) {.pager-bar { gap: .55rem; }.pg { max-width: 48%; padding: .6rem .75rem; }.pg-title { font-size: .84rem; -webkit-line-clamp: 2; }.toc-panel { width: 90vw; }.toc-fab { right: .9rem; bottom: 1rem; padding: .55rem .95rem; font-size: .82rem; }}.comments {margin-top: 3rem; border-top: 1px solid var(--line); padding-top: 1.6rem;}.comments-head {display: flex; align-items: baseline; justify-content: space-between;gap: 1rem; flex-wrap: wrap; margin-bottom: 1.15rem;}.comments-head h2 {position: relative; padding-left: .8rem;font-size: .82rem; font-weight: 780; text-transform: uppercase;letter-spacing: .17em; color: var(--fg);}.comments-head h2::before {content: ""; position: absolute; left: 0; top: 50%; transform: translateY(-50%);width: 3px; height: 1.05em; border-radius: 2px;background: linear-gradient(180deg, var(--accent-2), var(--accent));}.comments-head span { font-size: .76rem; color: var(--muted); }.cmt-list { display: flex; flex-direction: column; gap: .55rem; }.cmt-empty {padding: 1.1rem 1.2rem; border: 1px dashed var(--line); border-radius: 12px;font-size: .88rem; color: var(--muted); line-height: 1.7;background: color-mix(in srgb, var(--fg) 2%, transparent);}.cmt {display: flex; align-items: flex-start; gap: .7rem;background: var(--surface);border: 1px solid var(--line);border-radius: var(--radius-sm);padding: .85rem 1.05rem;transition: border-color .15s, background .15s;}.cmt-main { flex: 1 1 auto; min-width: 0; }.cmt-av {flex: 0 0 auto; width: 2.1rem; height: 2.1rem; border-radius: 50%;display: flex; align-items: center; justify-content: center;font-size: .92rem; font-weight: 750; line-height: 1;color: #fff; letter-spacing: 0;box-shadow: inset 0 1px 0 rgba(255, 255, 255, .28), 0 1px 3px rgba(0, 0, 0, .12);user-select: none; margin-top: .1rem;}.cmt-av.is-author {background: linear-gradient(140deg, var(--accent-2), var(--accent));box-shadow: 0 3px 10px -3px var(--accent-line), inset 0 1px 0 rgba(255,255,255,.3);font-size: 1rem;}.cmt-av.av-0 { background: linear-gradient(140deg, #7d8b9c, #5b6a7d); }.cmt-av.av-1 { background: linear-gradient(140deg, #b07a5a, #8d5c40); }.cmt-av.av-2 { background: linear-gradient(140deg, #6f8f7a, #4e6d59); }.cmt-av.av-3 { background: linear-gradient(140deg, #8a7a9e, #6a5b7e); }.cmt-av.av-4 { background: linear-gradient(140deg, #a3776a, #7d564c); }.cmt-av.av-5 { background: linear-gradient(140deg, #6d8ba3, #506b80); }.cmt-av.av-6 { background: linear-gradient(140deg, #9a8a62, #776a47); }.cmt-av.av-7 { background: linear-gradient(140deg, #7e7d8f, #5d5c6d); }.cmt:hover { border-color: var(--accent-line); }.cmt.is-author {background: color-mix(in srgb, var(--accent) 4%, var(--surface));border-color: var(--accent-line);}.cmt-head {display: flex; align-items: center; flex-wrap: wrap; gap: .5rem;font-size: .8rem; margin-bottom: .4rem;}.cmt-name { font-weight: 750; color: var(--fg); font-size: .86rem; letter-spacing: -.005em; }.cmt-name.is-author { color: var(--accent); }.cmt-name.is-author::after {content: "作者"; margin-left: .35rem; font-size: .64rem; font-weight: 700;padding: .1rem .35rem; border-radius: 999px;background: var(--accent-soft); color: var(--accent);vertical-align: middle;}.cmt-region {font-size: .7rem; color: var(--muted);background: var(--surface-2); border: 1px solid var(--line);padding: .08rem .4rem; border-radius: 999px;}.cmt-time { font-size: .72rem; color: var(--muted); font-variant-numeric: tabular-nums; }.cmt-like { font-size: .72rem; color: var(--muted); margin-left: auto; }.cmt-badge {font-size: .64rem; font-weight: 700; padding: .1rem .4rem; border-radius: 999px;background: var(--surface-2); border: 1px solid var(--line); color: var(--muted);}.cmt-text {font-size: .93rem; line-height: 1.78; color: var(--fg-2);overflow-wrap: anywhere;}.cmt-text p { margin: .5em 0; }.cmt-text p:first-child { margin-top: 0; }.cmt-text p:last-child { margin-bottom: 0; }.cmt-text a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }.cmt-text img { margin: .6em 0; border-radius: 8px; max-width: 16rem; }.cmt-blocked-wrap {margin-bottom: .9rem; border: 1px dashed var(--accent-line);border-radius: var(--radius-sm); padding: .8rem 1rem;background: color-mix(in srgb, var(--accent) 3%, transparent);}.cmt-blocked-wrap summary {cursor: pointer; font-size: .82rem; font-weight: 700; color: var(--accent);list-style: none; display: flex; align-items: center; gap: .6rem; flex-wrap: wrap;}.cmt-blocked-wrap summary::-webkit-details-marker { display: none; }.cmt-blocked-wrap summary::before { content: "▸"; font-size: .8rem; }.cmt-blocked-wrap[open] summary::before { content: "▾"; }.cmt-hint { font-weight: 400; font-size: .72rem; color: var(--muted); }.cmt-blocked-wrap .cmt { margin-top: .6rem; }.cmt-blocked { border-style: dashed; }.cmt-reply { margin-top: .5rem; margin-left: 1.2rem; }.tag-cmt {background: var(--accent-soft) !important;border-color: var(--accent-line) !important;color: var(--accent) !important;}.toolbar {display: flex; flex-wrap: wrap; gap: .6rem; align-items: center;margin-bottom: 1.35rem;}.search {flex: 1 1 17rem; min-width: 12rem;display: flex; align-items: center; gap: .55rem;background: var(--surface); border: 1px solid var(--line);border-radius: 999px; padding: .58rem 1.05rem;color: var(--muted); transition: border-color .18s, box-shadow .18s;box-shadow: var(--shadow-xs);}.search:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }.search input { flex: 1; background: none; border: none; outline: none; color: var(--fg); font-size: .93rem; }.chip {font-size: .84rem; font-weight: 600; padding: .5rem 1rem; border-radius: 999px;background: var(--surface); border: 1px solid var(--line);color: var(--muted); transition: .18s; box-shadow: var(--shadow-xs);}.chip:hover { border-color: var(--accent-line); color: var(--accent); }.chip.on {background: linear-gradient(140deg, var(--accent-2), var(--accent));color: #fff; border-color: transparent;box-shadow: 0 5px 14px -5px var(--accent-line);}.empty-note { padding: 3rem 0; text-align: center; color: var(--muted); font-size: .93rem; }.faq { display: flex; flex-direction: column; gap: .6rem; }.faq details {background: var(--surface); border: 1px solid var(--line);border-radius: var(--radius-sm); padding: 1.05rem 1.3rem;transition: border-color .18s, box-shadow .18s; box-shadow: var(--shadow-xs);}.faq details[open] { border-color: var(--accent-line); box-shadow: var(--shadow-sm); }.faq summary {cursor: pointer; font-weight: 650; font-size: .96rem; list-style: none;display: flex; justify-content: space-between; gap: 1rem; align-items: center;}.faq summary::-webkit-details-marker { display: none; }.faq summary::after {content: "+"; color: var(--accent); font-weight: 500; font-size: 1.1rem;width: 1.4rem; height: 1.4rem; border-radius: 50%;display: flex; align-items: center; justify-content: center;background: var(--accent-soft); flex: 0 0 auto;}.faq details[open] summary::after { content: "−"; }.faq .ans { margin-top: .85rem; font-size: .91rem; line-height: 1.82; color: var(--muted); }.site-footer { border-top: 1px solid var(--line); background: color-mix(in srgb, var(--bg-2) 60%, transparent); }.footer-inner {max-width: var(--container); margin: 0 auto; padding: 2.75rem 1.5rem;display: flex; flex-wrap: wrap; gap: 1.5rem 2.5rem; justify-content: space-between;font-size: .85rem; color: var(--muted);}.footer-inner a:hover { color: var(--accent); }.footer-links { display: flex; flex-wrap: wrap; gap: .55rem 1.15rem; font-weight: 600; }.footer-links a { color: var(--fg-2); }.disclaimer { font-size: .78rem; color: var(--muted); line-height: 1.75; max-width: 35rem; opacity: .9; }@media (max-width: 900px) {.grid-4, .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }.nav { display: none; }.nav.open {display: flex; flex-direction: column; align-items: stretch;position: absolute; left: 1rem; right: 1rem; top: 4.35rem;background: var(--surface); border: 1px solid var(--line);border-radius: var(--radius); padding: .5rem; box-shadow: var(--shadow-lg); gap: .1rem;}.nav.open a { padding: .72rem .9rem; }.menu-btn { display: flex; }.nav-tools { border: none; padding: 0; margin: 0; padding-top: .35rem; }}@media (max-width: 620px) {.container { gap: 2.6rem; padding: 1.9rem 1.15rem 4rem; }.grid-4, .grid-3, .grid-2 { grid-template-columns: 1fr; }.rows { border-radius: var(--radius-sm); }.row { flex-wrap: wrap; gap: .3rem .8rem; padding: .8rem 1rem; }.row .date { width: auto; }.row .title { flex-basis: 100%; }.hero .lead { font-size: 1rem; }.header-inner { padding: .75rem 1.15rem; }}
+
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark"><img src="assets/logo-192.png" alt="明月楼台" class="brand-logo"></span>
+      <span class="brand-text"><b>明月楼台</b><span>个人图书馆 · 美股 · 港股 · 加密 · 黄金 · 楼市</span></span>
+    </a>
+    <nav class="nav" id="nav"><a href="all.html" >公众号文章</a><a href="topics.html">文章主题</a><a href="dankoe.html" class="active">Dan Koe 译丛</a><a href="notes.html">学习笔记</a><a href="portfolio.html">账户持仓</a><a href="timeline.html">投资时间线</a><a href="tools.html">工具箱</a><a href="booklist.html">书单</a><a href="about.html">关于</a>
+      <span class="nav-tools"><button class="icon-btn" id="themeBtn" title="切换主题" aria-label="切换主题">◐</button></span>
+    </nav>
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="菜单">☰</button>
+  </div>
+</header>
+<main>
+<div class="container">
+  <article class="post-wrap">
+    <div class="post-head">
+      <div class="crumb"><a href="index.html">首页</a><span class="sep">/</span><a href="dankoe.html">Dan Koe 译丛</a></div>
+      <h1>如何在 AI 大规模替代中活下来（并逃离打工牢笼）</h1>
+      <div class="post-meta"><span>2026-06-22</span><span class="dot">·</span><span>Dan Koe（@thedankoe）</span><span class="dot">·</span><span>译自 X 长文</span><span class="dot">·</span><span>阅读 4344017</span><span class="dot">·</span><a href="https://x.com/thedankoe/status/2069186019560394833" target="_blank" rel="noopener">英文原文 ↗</a></div>
+    </div>
+<nav class="pager-bar"><a class="pg pg-prev" href="dankoe-2026-04-26.html"><span class="pg-lbl">← 上一篇</span><span class="pg-title">人生是一场心智游戏。教你怎么做才能赢。</span><span class="pg-date">2026-04-26</span></a><a class="pg pg-next" href="dankoe-2026-07-04.html"><span class="pg-lbl">→ 下一篇</span><span class="pg-title">21 世纪最赚钱的技能（不是 AI）</span><span class="pg-date">2026-07-04</span></a></nav>
+    <div class="prose">
+<p>很遗憾，大概再过 5 秒，所有工作都要没了。</p>
+<p>至少，如果你把社交媒体上那些嗓门大的人的话太当真，感觉就是如此——比如我这篇文章的标题。</p>
+<p>你甚至可能把「反 AI」那套意识形态当成新身份，喊着「去*他妈的 AI」，好让自己觉得在改变些什么——却根本没改行为、没拓宽技能、没去适应新世界。毕竟谁会想干这些呢？谁又想长本事呢？</p>
+<p>AI 不是你以为的那种威胁。</p>
+<p>真正的威胁，一直都是老样子：</p>
+<p>你的生存和日子过得好不好，靠的是除自己以外的所有人。任何形式的技术，都会一直威胁到这一点。你的老板、你的政府，首先得顾自己的存活，一旦有东西威胁到它，他们就会降到更低的思考层级，急着把威胁摆平。这就是人性。你当然可以说他们「本该」关心你的死活，可你要是傻乎乎地真信他们会做到，注定会非常、非常失望。</p>
+<p>AI 太大了，靠哭哭啼啼管不住它。</p>
+<p>在社交媒体上发你有多恨 AI，挡不住工作被替代（倒不是说真会被替代，先配合我一下），也绝对挡不住「想混出头需要的技能」跟着技术一起变。</p>
+<p>我写这封邮件，是想既给你一点视角，也给你一个可能的解法（这解法从远古就有了）。</p>
+<p>我有 4 个想法要跟你聊：打工牢笼、怎么变得高主动性，以及为什么除非你从根上改变自己，否则这些想法全都白搭。</p>
+<p>最后我放了个小练习，6 个问题，也许能帮你打开一种新活法——哪怕看着挺简单。</p>
+<hr>
+<p><strong>开始之前，先自推两样东西（一看别人推广就上火的话，直接跳过）：</strong></p>
+<p><a href="https://x.com/thedankoe/article/2069186019560394833/media/2069183379938119680" target="_blank" rel="noopener">https://x.com/thedankoe/article/2069186019560394833/media/2069183379938119680</a></p>
+<ol><li><a href="https://x.com/@edendotso" target="_blank" rel="noopener">@edendotso</a> 现在全平台都能定时发内容了（Substack 也行），还能扒任意平台上的爆款异类帖子，而且这些都能在 Claude 里靠 MCP 搞定——整套内容工作流齐了。<a href="https://eden.so/" target="_blank" rel="noopener">首月五折，点这儿。</a></li><li>下一期个人品牌训练营 7 月 8 日开营。你会学到 AI 时代人们真正用得上的那套技能，学会怎么给自己的品牌和生意定位。<a href="https://eden.so/bootcamp" target="_blank" rel="noopener">报名截止前，点这儿加入。</a></li></ol>
+<p>好，推销完毕，正文开始：</p>
+<h2>I – 怎么逃出打工牢笼</h2>
+<p>打工牢笼，就是干着不是自己选的、没意义的苦活，替别人干，只为活下去。</p>
+<p>我不是反工作。</p>
+<p>我觉得工作是挺值得的<em>垫脚石</em>，能拿到实打实的经验、练出技能。</p>
+<p>可每当我说工作「不好」，总有人忍不住蹦出来：「你个蠢货！我可喜欢我的工作了！」</p>
+<p>挺好。这话不是说给你听的（而且我多少觉得，你是在撒谎，好躲开直面自己的潜能，同时自己还没意识到）。</p>
+<p>我说给那些懂「真正享受」是怎么回事的人听。他们一想到这样就受不了：人生三分之一干着不是自己选的活，三分之一累得脑子转不动、啥正经事都做不了，三分之一在睡觉……一过就是 40 多年。</p>
+<p><a href="https://x.com/thedankoe/article/2069186019560394833/media/2069183763498795008" target="_blank" rel="noopener">https://x.com/thedankoe/article/2069186019560394833/media/2069183763498795008</a></p>
+<p>你看，享受、意义、成就感，都来自活在自己能力的边缘上。这点研究得挺透了。不，我不引文献。享受来自去追一个刚好比你水平高一点的挑战。不能难到让你焦虑，也不能简单到让你腻。电子游戏就是把这套吃透了。你接的任务总是刚刚好够难——因为要是一个 1 级小号去打 100 级的任务，你当场就死，立马恨死这游戏。这是进入心流状态最关键的单一驱动力；如果你能搭出一套生活结构，让这个心流开关更容易被触发，享受就多得是。</p>
+<p>工作的问题在于，干上几个月，该会的你全都会了。打卡、干活、走人。<em>你腻了</em>。<em>这违背你的天性，你自己能感觉到。</em>注意力不再泡在任务里，开始飘向「我还能干点啥？」对大多数人来说，这个「还能干点啥」跟什么有意义的目标无关，而是掏出手机、把脑子泡烂。很少有工作会逼你不断提升技能、去接住更大的挑战。</p>
+<p>往上爬职级或许有用，但说到底，挑战多大，仍不<em>由你说了算</em>。你做的不是自己的项目。好奇心、热情、目标感、自主、精通，注定都缺——而这五样，正是心流的五个驱动。</p>
+<p>这跟打工牢笼有什么关系？</p>
+<p>这么说吧，文明字面意义上就是一群部落奴役另一群部落建起来的。这套关系从没消失，只是被抽象成了雇佣、法律和文化。社会本质上成了个金字塔骗局。底层的人永远比顶层多，数学上就不可能人人都爬到顶。一个老板，一群员工，生死全拴在老板身上。</p>
+<p>我们大多数人，都是按工业时代那套标准养大的。</p>
+<p>当个专才。死磕一个领域。找份高薪工作，好让我那些朋友觉得我儿子/女儿有出息。正因为你走的是这条路，整个过程里大半的东西你都看不见。你只搞懂了干活用的那一项技能，却从没试着去弄懂给你发钱的那套系统。你没花时间去碰别的领域，所以根本不知道怎么搭起自己的东西。你会的全部，就是在别人的局里填一个坑。</p>
+<p>不知不觉，你思考的能力就被压垮了，哪怕在你自己选的那项技能上，别人还觉得你「挺聪明」。工资不差，可你心里没底，觉得不稳，于是陷进一团乱麻的压力循环里。压力会把脑子收窄。到这一步，连「自己<em>真的</em>去搭点什么」这种活法，都更难想象了。</p>
+<p>你没本钱去做想做的事。没时间自我成长。而且你多半累得（是心累，不是身子累）没法重新把自己教一遍，因为你醒着的大半辈子，都在喂别人的愿景。</p>
+<p>顺便说一句，想在大规模替代里活下来，靠的就是这个：把自己交给自己的事。</p>
+<p>问题在于，奴隶不知道自己是奴隶。</p>
+<p>这远不止打工牢笼。我们全都是某种奴隶，多半是意识形态和信念体系的奴隶，只是形式不同。</p>
+<p>奴隶制的核心是强迫，一听这词我们就想到身体上的那种。但打工牢笼是财务上的。<em>如果你一不去上班就要出大事，又没本事给自己造别的出路，那你就符合奴隶的定义——不管你的「感觉」怎么跟你说不是。</em></p>
+<p>更糟的是，你要是已经把工作当成了自己，可能觉得这是冲你来的攻击。你会起威胁反应，想跟我吵——没关系，可这恰恰更印证了我的话。</p>
+<p>我想你懂我意思了。</p>
+<p>这挺糟的。我一想到就烦。</p>
+<p>来聊聊现在什么是可能的，以及你能拿它怎么办。</p>
+<h2>II – 成功的五种原料</h2>
+<p>你不给自己定一套日常，就会有人替你定一套。</p>
+<p>大多数人，大半辈子都被训练着去学自己不想学的东西，去换一份自己压根不在乎的工作，给一群日常生活里根本不想打交道的人干活。</p>
+<p>一方面我觉得，AI、技术、社交媒体把咱们推快了，快到终于明白学校和上班不是唯一的路；另一方面我也觉得，大家只是受够了周遭世界那种纯粹的无意义。</p>
+<p>给那些受够了默认路径的人：想不被未来淘汰，有五种原料，能让你哪怕/就算所有工作都被替代，也还能做有意义的事：</p>
+<ol><li><strong>主动性</strong> —— 不用谁批准就能「直接开干」的能力。看到机会就上，哪怕没人叫你做。</li><li><strong>品味</strong> —— 靠经验知道什么值得拿到世面上去。</li><li><strong>说服力</strong> —— 让别人真在乎你做的东西的本事，别跟操纵混为一谈。</li><li><strong>坚持</strong> —— 懂得犯错不等于要命，而且犯错是必须的。</li><li><strong>迭代</strong> —— 根据反馈朝目标不断纠错的过程（哪招不灵，就学、就调头，直到成了为止）。</li></ol>
+<p>眼下人人都迷「高主动性」这个词。</p>
+<p>我懂，这很重要。那帮科技圈老兄互相抄来抄去，都在喊高主动性多重要——恰恰暴露了他们自己主动性低。</p>
+<p>是，你确实得能朝一个目标自己起手。这是把创业者和打工人分开最明显的特质之一。创业者，是往世界里放一样没人要过的东西的人。</p>
+<p>但这只是创业拼图里的一块。</p>
+<p>上面这 5 种原料，其实归到底就两项本事：把事情琢磨明白的能力，和知道该干什么的经验。</p>
+<p>到目前为止，AI 特别擅长造「资产」，但造爆款不等于造资产。造资产是造爆款的必要不充分条件。</p>
+<p>上周谁都能做款电子游戏，跟 5 年前谁都能做一样。技术随手就有，早被做成大路货了。你知道一年上线多少款手游？几千款。你知道一年出几个爆款？零到五个。</p>
+<p>– Strauss Zelnick</p>
+<p>现在谁都能造点什么，也就是说，创业（打工牢笼的解药）的门槛一直往下掉，可这其实没那么要紧：</p>
+<p><a href="https://x.com/thedankoe/article/2069186019560394833/media/2069184879095664640" target="_blank" rel="noopener">https://x.com/thedankoe/article/2069186019560394833/media/2069184879095664640</a></p>
+<p>就现在，你就能去做一个 app。</p>
+<p>不用做成下一个 Notion，做一个体量自己维护得过来、盯着某个别人真能受用的结果的 app 或工具就行。不需要成爆款，也能有价值。</p>
+<p>我还真建议你去做。我觉得软件会是下一个信息产品。意思是，做软件会成为创作者、单人创业者，以及其他一人企业的默认选项。信息产品称霸了那么久，因为谁都能做——当然，这不代表做的人个个都成了。</p>
+<p>问题就出在上面那张图。</p>
+<p>你什么都能造，可这不代表：(1) 它值得造；(2) 别人会在乎；(3) 你有本事照着反馈去迭代、去坚持，把它磨成一件值得造、别人也真在乎的东西。</p>
+<p>你要是真把这句话咂摸透了，就不会差。</p>
+<p>第二个问题是：主动性、品味、说服力、坚持、迭代，不是那种你去刷几个 YouTube 视频就能学会的「高价值技能」。</p>
+<p>讲怎么变高主动性的理论和推文，一点都不会让你更高主动性。</p>
+<p>练它们的唯一办法，就是开始做自己的事。</p>
+<h2>III – 给「受雇」的解药，是把自己变得没人雇得了</h2>
+<p>我还记得接下第一个网页设计客户的那天。</p>
+<p>好像付了我 $300，做了个手工写代码、丑得要命的站。客户是本地一家床垫公司，就想要个地方让人看看他们的床垫。</p>
+<p>就这么点事。</p>
+<p>$300.</p>
+<p>就在那一下，我通了。我知道，只要把刚才挣这笔钱的动作重复、改好、迭代下去，总归能把自己的生活方式和未来多攥回一点。它让我变得「没人雇得了」。它在我心里种下一股很深的笃定：我再也不会去打工了，自己的生死自己挣——听着是挺夸张。</p>
+<p>可光是 $300 这个数，装不下走到那一刻之前的一切——身份的转变，以及当初连哄带骗让自己相信「这事儿能成」。也装不下接下来 7 年我学到的东西。</p>
+<p>我想给你两样东西：一是身份转变的起点，让你真正<em>成为</em>那个「没人雇得了」的人，而不只是喜欢这个念头的人；二是一份行动方案，谁都能用自己的方式跑起来。</p>
+<h2>1) 把自己扔进一个逼着你成长的环境</h2>
+<p>改命最快的办法，就是把自己从（现实和线上的）环境里连根拔出来。一夜之间全换掉。去的地方、关注的账号、吞进去的信息，全都换。难，但真管用。</p>
+<p>行为改变 = 身份改变。</p>
+<p>你可以试着节食、减掉 30 磅，但如果你不是那种把健康当回事的人，也不<em>享受</em>健康的生活方式，你就总觉得在爬坡。跟大多数人一样，除非从根上把自己换掉，否则肉全会长回来。</p>
+<p>怎么换？</p>
+<p>先弄明白你是怎么长成今天这样的，会容易些。</p>
+<ul><li>你出生在一个带着特定价值观的家庭和文化里</li><li>那些价值观被灌进了你脑子，哪怕爸妈没硬塞给你</li><li>你进了一所有特定价值观的学校，被一帮有特定价值观的老师教</li><li>你被塞了多到离谱的信息，可能把你的价值观推向了反叛、懒散、受害者心态</li><li>你有了手机，加上社交媒体、加上我们那管不住自己的猴脑，这套塑造过程直接指数级飙升</li></ul>
+<p>当然这过程还有别的，但意思你懂了。</p>
+<p>这倒不坏，某种程度上是必需的。</p>
+<p>我听过不少「做自己」那挂的人说，他们讨厌「模仿」、讨厌抄，可他们照样用两条腿走路、照样说英语，因为嘛，大家就这么干的。你就是在模仿。这叫学习。</p>
+<p>只有当你的行为，不再通向内心真正想要的那种生活时，它才变坏。就是那个在你耳边小声说「你本该不止于此」的声音。</p>
+<p>要开始重新塑造自己，得从环境下手。</p>
+<p>你必须对每一丝刺激都极其警觉，因为它们全在喂养成今天的你。</p>
+<p>你要做的是这个：</p>
+<p>一夜之间，把开关扳过来。</p>
+<p>明天醒来，一样都别照旧，至少这一天别。</p>
+<p>闹钟换个点。把起床后要干的每一步都安排死。吃不一样的东西。跟不一样的人说话。看不一样的内容。全都换。</p>
+<p>往下走，你会慢慢看清，该往哪个方向去精心筛选自己的环境。</p>
+<h2>2) 挑一个反馈离现实最近的载体</h2>
+<p>最危险的生活方式，是离持续试错远远的那种。</p>
+<p>离了纠错这个过程，也就离了挑战、离了发现、离了那种拿汗换来的智慧——而正是它带来成长，成长又带来成就感。</p>
+<p>这不只适用于那种「活儿干熟了、挑战就拉平了」的工作。生意和创业也一样，还适用于那些把打工人心态带过来的人：总得有人告诉自己该干啥，或者总得有本操作手册，才敢对自己走的每一步有底气。</p>
+<p>我问你一句：</p>
+<p>没有互联网之前，人是怎么把事情琢磨出来的？在「手把手教程」和分步流程满地都是之前呢？第一枚火箭是怎么造出来的？</p>
+<p>他们试。他们败。他们没让失败说服自己「这不可能」，也没被失败晃到去泡在即时快感里。他们照着现实给的反馈，重新定个方向。最后，他们在草垛里把那根针找着了。</p>
+<p>这才是聪明。</p>
+<p>因为一个聪明系统的标志，就是照着反馈修正航向。心里有座灯塔，被吹偏了也不撂挑子。</p>
+<p><a href="https://x.com/thedankoe/article/2069186019560394833/media/2069185080619315201" target="_blank" rel="noopener">https://x.com/thedankoe/article/2069186019560394833/media/2069185080619315201</a></p>
+<p>我讲创业，讲的就是这个。</p>
+<p>我说的是回到你本来的状态。是投身创造。是去追那些不摔跟头就够不着的、未知的目标。</p>
+<p>大多数混出来的人，身上就这一条最扎眼。</p>
+<p>对他们来说，失败不是个负面词，它是过好日子的一个<em>常量</em>，缺不了。</p>
+<p>听着都挺漂亮，可放到今天这世道，到底怎么落地？</p>
+<h2>3) 想在未来活得滋润，这 2 项技能里学 1 项</h2>
+<p>代码和媒体，是不用求人的杠杆。新富起来那批人，靠的就是这杠杆。你能造出睡觉时还替你干活、替你发声的软件和媒体。</p>
+<p>– Naval</p>
+<p>你一个新手、就一个人，根本没意识到手上有多少杠杆能使，尤其有了 AI 之后。</p>
+<p>我说的不是 AI 的低阶用法——不是随口问问 ChatGPT 的人，也不是气 AI 偷了自己活儿的那些画师。</p>
+<p>我说的是那个层级：你明白自己几乎什么都能造，因为 AI 把你直接丢进了试错的水流里。没错，头几版产出大多不是你想要的，但只要你主动、肯迭代、肯坚持、把品味攒起来，你几乎什么都能造出来，而且往后只会更真。再往后，你要是还能说服人，你造的东西就能在你睡觉时替你挣钱。</p>
+<p>当然，没有 AI 之前这也成立。核心问题在于，多数人不懂：只要时间拉得够长、又攥着那 5 种成功的原料，什么都可能。AI 只是让你做得更多、更快，还把以前够不着的东西递到了你手上——比如造软件的能力，比如被加了速的学习和研究。</p>
+<p>话虽如此，我认为媒体比代码更重要。</p>
+<p>这里说的媒体，指的是内容。</p>
+<p>推文、视频、播客，或者文章——发一次，就能被几千人、甚至几百万人看到。在我看来，这才是值得攥在手里的技能，尤其当越来越多人想用 AI 把活全包了的时候。</p>
+<p>因为做内容，<em>你得知道「好」长什么样。</em></p>
+<p><em>你仍然需要一种 AI 给不了你的教育，因为你还没开始试错，根本不知道该问什么。</em></p>
+<p>内容的价值是主观的。每个人读每一句话，都会读出不一样的意思。换句话说，根本没有哪一条「唯一正确」的路能保证出结果。</p>
+<p>反过来，代码的价值相对客观。你<em>到底</em>怎么写没那么要紧，只要跑出你要的结果就行。就像上面看到的，移动应用比以往都多，可下载量和使用量其实<em>反而降了</em>。</p>
+<p>为什么？</p>
+<p>因为它们没有传播渠道。它们不懂媒体、不懂内容。它们拉不来人用，更别提让人在乎到肯掏钱。</p>
+<p>顺便说，我讲的不是 Instagram 上那种内容：「我把社交账号开放给 Claude，一晚上涨了 10 万粉。」除非你靠叙事和权威把信任与黏性建起来，否则那基本一文不值。这些你<a href="https://eden.so/" target="_blank" rel="noopener">在 Eden</a>里也能做，但心里有数才好用。</p>
+<p>就像 JK Molina 说的，点赞又不是钱。</p>
+<p>聪明地做内容，可远不只是发点引战贴骗赞骗关注。</p>
+<p>顺便说，你要是还没猜到：为了换身份而把自己泡进去的那个环境，得由跟你想要的生活对得上的人、地方、习惯触发器组成。这也是其中一环。</p>
+<h2>IV – 怎么开始 —— 留出 15 分钟，把轨迹掰一下</h2>
+<p>你已经换了环境。</p>
+<p>你已经挑好了载体。</p>
+<p>你知道媒体胜过代码，因为内容的价值全看读的人，这一下就把 AI 生成的内容迅速变成大路货——等它成了常态，反倒给真正的创作者腾出了地方，不管他们用不用 AI，因为再说一遍，问题不在 AI。</p>
+<p>现在你得回答唯一要紧的那个问题：</p>
+<p><em>你这一生要做的那件事是什么？</em></p>
+<p>我们要搭的就是这个。是一生的事业，不是什么个人品牌。</p>
+<p>Peterson、Huberman、Watts——都有「个人品牌」，但他们跟自己的目标死死对齐。他们清楚自己要什么，把社交媒体当成把它落地的工具，因为再加上 AI，这就是眼下你一个人想做更多事能用的技术；毕竟从零起步，上电视、上广播、找出版社，多半也混不出什么名堂。</p>
+<p>（当然，Alan Watts 本没打算搞什么「个人品牌」，可他确实有，这道理照样成立。）</p>
+<p>他们的个人品牌，就是<em>他们这个人本身</em>。</p>
+<p>就是他们的身份。</p>
+<p>想眼看着自己的身份活生生摆在面前，走一遍 <a href="https://eden.so/" target="_blank" rel="noopener">Eden</a> 的新手引导就行。它会把它铺成一张你能点进去翻的图谱。</p>
+<p>多数人爱这个念头，可很快就卡住。他们去追那一下快来的多巴胺，搜「做内容赚六位数，最好的细分领域是哪个」，却不肯往里挖自己早就有的价值——那些年攒下的经验和故事，因为对自己太寻常，就觉得一文不值。</p>
+<p>你一生事业的原料，早就在你身上了，只是被长年「去专精一点」「现实点」「别老问那么多」给埋住了。这套流程不是要塞给你什么新鲜点子，而是要让你看见自己本来就有的是什么。</p>
+<p>这事，认真点。</p>
+<p>把标签页全关了。开个空白文档。定个 15 分钟的计时器。下面每个问题都写下来答。别跳过那些让你不舒服的。</p>
+<h2>第一步：把你的原料挖出来</h2>
+<p>你身上最有意思的那部分，多半早被训没了。你的好奇心被当成分心。你那堆杂七杂八的兴趣被贴上「不专注」的标签。这套系统要的，是个听话的工人。</p>
+<p>你的内容要立得住，只能来自真正属于你自己的原料。</p>
+<p>答下面这些。要是没答案，就先往下走，让问题在潜意识里搁着：</p>
+<ul><li>有什么东西你懂得多到不可能是巧合？哪个话题你翻了几十个来源、琢磨了好几年，还没人给你一分钱？</li><li>哪个问题你替自己解决了，还以为别人早就搞定了？什么事你做起来毫不费力，别人却偏偏卡死？</li><li>小时候你因为什么事挨过训，其实那只是品味冒了头？在还没人告诉你「不切实际」之前，你痴迷过什么？</li></ul>
+<p>现在圈出一个答案。那个让你心里动了一下的。那就是原料。</p>
+<p>别操心什么细分领域、内容支柱那一套。操心你想法的质量，因为说到底赢的是这个。</p>
+<h2>第二步：给你的反骨起个名字</h2>
+<p>没人需要再来一个人把常识换个包装重卖一遍。你的内容得有一个只有你看得见的角度。这角度，来自你相信的、而主流搞错了的那一件事。</p>
+<p>品味不是知道什么是好。是知道哪儿坏了，还没法把眼睛挪开。</p>
+<p>答这些：</p>
+<ul><li>哪条主流建议，实打实把你的日子弄得更糟？为了能正常过活，你不得不把什么忘掉、重新学？</li><li>关于你那个领域，你信的哪件事，专家会说太天真，你却甩不掉？</li><li>你这一行里，所有人都在装作没看见的是什么？</li></ul>
+<p>把第一步和第二步的答案放一起看。它们重叠的地方，就是你的方向。</p>
+<p>你答这些问题的答案，就是你的头几条内容。</p>
+<p>最好的品牌，就是那个人把自己的世界公开摊出来，让人进去逛。</p>
+<h2>第三步：明天就把第一个想法发出去</h2>
+<p>这是一封信，不是一门课。</p>
+<p>我也想在这儿塞 20 个模块，可塞不下。那是<a href="https://eden.so/bootcamp" target="_blank" rel="noopener">训练营</a>干的事。</p>
+<p>最后一样原料，用来给「靠别人才有财务安稳」这件事敲响终结的开端，就是真的动手去做；而真的动手，从一条内容开始。</p>
+<p>上一步你可是实打实把内容点子写下来了。</p>
+<p>挑一个。</p>
+<p>想想怎么把开头钩子做得抓人。</p>
+<p>想想正文怎么措辞才更有劲。</p>
+<p>接受吧：第一版肯定烂，而且不存在的东西你没法改。</p>
+<p>想搭把手的话，<a href="https://app.eden.so/prompts/angle-generator" target="_blank" rel="noopener">这儿有个提示词/技能 </a>给你，用来脑暴角度、草拟几个版本，好让你摸出「好」大概长什么样。这些都建在真管用的东西上。这些我们之前在<a href="https://letters.thedankoe.com/p/growing-on-social-media-is-easy-actually?lli=1" target="_blank" rel="noopener">「在社交媒体上涨粉其实很容易」那封信里</a>聊过。</p>
+<p>你的任务很简单。</p>
+<p>从第一步拿一个答案，从第二步拿一个答案。把它们捏成一句只有你才写得出来的话。然后明天把它发出去，当作你的第一条内容。一条推文、一个视频、一封邮件通讯，都行。形式先不重要。</p>
+<p>这下你手里就有来自现实的反馈了。</p>
+<p>要是不灵，挺好，你就得学。得去琢磨，找一个下条内容能试的说服打法，再下条接着试，直到把这本事练透——因为学技能，本来就是撞见问题就往身上叠一层招式。</p>
+<p>要是你这会儿正念叨「真希望这能更实操点」，那是你没看懂。我刚给你的，是做<em>任何事</em>的公式。</p>
+<p>而且你刚从自己脑子里收到了一条反馈，却没把它登记成「该纠正的错误」。</p>
+<p>就这些。</p>
+<p>下封聊。</p>
+<p>– Dan</p>
+    </div>
+<nav class="pager-bar is-bottom"><a class="pg pg-prev" href="dankoe-2026-04-26.html"><span class="pg-lbl">← 上一篇</span><span class="pg-title">人生是一场心智游戏。教你怎么做才能赢。</span><span class="pg-date">2026-04-26</span></a><a class="pg pg-next" href="dankoe-2026-07-04.html"><span class="pg-lbl">→ 下一篇</span><span class="pg-title">21 世纪最赚钱的技能（不是 AI）</span><span class="pg-date">2026-07-04</span></a></nav>
+  </article>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-links">
+        <a href="all.html">公众号文章</a>
+        <a href="topics.html">文章主题</a>
+        <a href="dankoe.html">Dan Koe 译丛</a>
+        <a href="notes.html">学习笔记</a>
+        <a href="timeline.html">投资时间线</a>
+        <a href="about.html">关于</a>
+      </div>
+      <p class="disclaimer" style="margin-top:1rem">明月楼台（mingyuezhixin-glitch.github.io）为个人图书馆，馆藏收录金渐成 / 天机奇谈等公开发表的公众号文章，便于按主题与时间线连续阅读。<br>内容仅供参考，<strong>不构成任何投资建议</strong>。投资有风险，决策需谨慎。</p>
+    </div>
+    <div>共 946 篇文章 · 静态存档<br><span style="opacity:.7">生成于 2026-12-05</span></div>
+  </div>
+</footer>
+<script>
+
+/* 明月楼台 —— 交互脚本 */
+(function () {
+  'use strict';
+
+  /* ---- 主题切换 ---- */
+  var root = document.documentElement;
+  var saved = null;
+  try { saved = localStorage.getItem('jjc-theme'); } catch (e) {}
+  if (saved) root.setAttribute('data-theme', saved);
+
+  function currentIsDark() {
+    var t = root.getAttribute('data-theme');
+    if (t === 'dark') return true;
+    if (t === 'light') return false;
+    return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  }
+
+  var themeBtn = document.getElementById('themeBtn');
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function () {
+      var next = currentIsDark() ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('jjc-theme', next); } catch (e) {}
+    });
+  }
+
+  /* ---- 移动端菜单 ---- */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('nav');
+  if (menuBtn && nav) {
+    menuBtn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      nav.classList.toggle('open');
+    });
+    document.addEventListener('click', function (e) {
+      if (nav.classList.contains('open') && !nav.contains(e.target)) nav.classList.remove('open');
+    });
+  }
+
+  /* ---- 列表搜索 / 分栏筛选 ---- */
+  var q = document.getElementById('q');
+  var list = document.getElementById('list');
+  var empty = document.getElementById('empty');
+  if (q && list) {
+    var rows = Array.prototype.slice.call(list.querySelectorAll('.row'));
+    var channel = 'all';
+    var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-ch]'));
+
+    function apply() {
+      var kw = (q.value || '').trim().toLowerCase();
+      var shown = 0;
+      var yearHeads = Array.prototype.slice.call(list.querySelectorAll('.year-head'));
+      rows.forEach(function (r) {
+        var hay = r.textContent.toLowerCase();
+        var okKw = !kw || hay.indexOf(kw) !== -1;
+        var okCh = channel === 'all' || r.getAttribute('data-ch') === channel;
+        var ok = okKw && okCh;
+        r.style.display = ok ? '' : 'none';
+        if (ok) shown++;
+      });
+      // 年份标题在筛选时整体隐藏，避免出现空年份
+      yearHeads.forEach(function (h) { h.style.display = (kw || channel !== 'all') ? 'none' : ''; });
+      if (empty) empty.style.display = shown === 0 ? '' : 'none';
+    }
+
+    q.addEventListener('input', apply);
+    chips.forEach(function (c) {
+      c.addEventListener('click', function () {
+        chips.forEach(function (x) { x.classList.remove('on'); });
+        c.classList.add('on');
+        channel = c.getAttribute('data-ch');
+        apply();
+      });
+    });
+  }
+
+  /* ---- 目录抽屉 ---- */
+  var tocData = document.getElementById('tocData');
+  var tocBtn = document.getElementById('tocBtn');
+  var tocPanel = document.getElementById('tocPanel');
+  var tocMask = document.getElementById('tocMask');
+  var tocClose = document.getElementById('tocClose');
+  var tocBody = document.getElementById('tocBody');
+  var tocSearch = document.getElementById('tocSearch');
+
+  if (tocData && tocBtn && tocPanel && tocBody) {
+    var channel = tocData.getAttribute('data-ch') || '';
+    var cur = tocData.getAttribute('data-cur') || '';
+    var raw = (tocData.textContent || '').trim();
+
+    // 解析紧凑数据：年份单独成行，其余为「MM-DD|标题|后缀」
+    var years = [];
+    var curYear = null;
+    raw.split('\n').forEach(function (line) {
+      line = line.replace(/\r$/, '');
+      if (!line) return;
+      if (/^\d{4}$/.test(line)) {
+        curYear = { year: line, items: [] };
+        years.push(curYear);
+        return;
+      }
+      var parts = line.split('|');
+      if (!curYear || parts.length < 2) return;
+      var md = parts[0];
+      var title = parts[1];
+      var suffix = parts[2] || '';
+      var file = channel + '-' + curYear.year + '-' + md + (suffix ? '-' + suffix : '') + '.html';
+      curYear.items.push({ date: md, title: title, url: file });
+    });
+
+    // 渲染
+    var frag = document.createDocumentFragment();
+    years.forEach(function (g) {
+      var wrap = document.createElement('div');
+      wrap.className = 'toc-year';
+      var btn = document.createElement('button');
+      btn.className = 'toc-y-btn';
+      btn.innerHTML = g.year + '<span>' + g.items.length + ' 篇</span>';
+      var box = document.createElement('div');
+      box.className = 'toc-items';
+
+      g.items.forEach(function (it) {
+        var a = document.createElement('a');
+        a.className = 'toc-item';
+        a.href = it.url;
+        a.setAttribute('data-hay', (it.date + ' ' + it.title).toLowerCase());
+        if (it.url === cur) a.classList.add('is-cur');
+        var d = document.createElement('span');
+        d.className = 'ti-date';
+        d.textContent = it.date;
+        var t = document.createElement('span');
+        t.className = 'ti-title';
+        t.textContent = it.title;
+        a.appendChild(d);
+        a.appendChild(t);
+        box.appendChild(a);
+      });
+
+      btn.addEventListener('click', function () { wrap.classList.toggle('open'); });
+      wrap.appendChild(btn);
+      wrap.appendChild(box);
+      frag.appendChild(wrap);
+    });
+
+    var none = document.createElement('div');
+    none.className = 'toc-none';
+    none.textContent = '没有找到匹配的文章';
+    none.style.display = 'none';
+    frag.appendChild(none);
+    tocBody.appendChild(frag);
+
+    // 定位当前文章：默认展开它所在的年份
+    var curItem = tocBody.querySelector('.toc-item.is-cur');
+    if (curItem) {
+      var y = curItem.closest('.toc-year');
+      if (y) y.classList.add('open');
+    } else if (years.length) {
+      tocBody.querySelector('.toc-year').classList.add('open');
+    }
+
+    function openToc() {
+      tocPanel.classList.add('on');
+      tocMask.classList.add('on');
+      tocPanel.setAttribute('aria-hidden', 'false');
+      document.body.classList.add('toc-open');
+      if (curItem) {
+        window.setTimeout(function () {
+          try { curItem.scrollIntoView({ block: 'center' }); } catch (e) { }
+        }, 260);
+      } else if (tocSearch) {
+        tocSearch.focus();
+      }
+    }
+    function closeToc() {
+      tocPanel.classList.remove('on');
+      tocMask.classList.remove('on');
+      tocPanel.setAttribute('aria-hidden', 'true');
+      document.body.classList.remove('toc-open');
+    }
+
+    tocBtn.addEventListener('click', openToc);
+    if (tocClose) tocClose.addEventListener('click', closeToc);
+    if (tocMask) tocMask.addEventListener('click', closeToc);
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && tocPanel.classList.contains('on')) closeToc();
+    });
+
+    // 搜索：命中即展开全部年份
+    if (tocSearch) {
+      tocSearch.addEventListener('input', function () {
+        var kw = tocSearch.value.trim().toLowerCase();
+        var shown = 0;
+        Array.prototype.forEach.call(tocBody.querySelectorAll('.toc-year'), function (g) {
+          var hit = 0;
+          Array.prototype.forEach.call(g.querySelectorAll('.toc-item'), function (a) {
+            var ok = !kw || (a.getAttribute('data-hay') || '').indexOf(kw) !== -1;
+            a.style.display = ok ? '' : 'none';
+            if (ok) hit++;
+          });
+          g.style.display = hit ? '' : 'none';
+          if (kw) { if (hit) g.classList.add('open'); }
+          else { g.classList.remove('open'); }
+          shown += hit;
+        });
+        none.style.display = shown ? 'none' : '';
+        if (!kw && curItem) {
+          var y2 = curItem.closest('.toc-year');
+          if (y2) y2.classList.add('open');
+        }
+      });
+    }
+  }
+})();
+
+
+</script>
+</body>
+</html>
