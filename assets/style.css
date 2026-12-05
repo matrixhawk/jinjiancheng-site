@@ -291,6 +291,62 @@ a.card:hover::after { opacity: 1; }
 .pill:hover b { color: var(--accent); }
 .pill-all { border-style: dashed; }
 
+/* 首页：大厅检索台 */
+.hall-search { margin-top: 1.35rem; max-width: 30rem; }
+.hall-catalog {
+  display: flex; align-items: center; gap: .85rem;
+  padding: .9rem 1.1rem; border-radius: var(--radius);
+  background: var(--surface); border: 1px solid var(--line);
+  box-shadow: var(--shadow-xs);
+  transition: border-color .16s, background .16s, transform .16s, box-shadow .16s;
+}
+.hall-catalog:hover {
+  border-color: var(--accent); background: var(--accent-soft);
+  transform: translateY(-1px); box-shadow: var(--shadow-md);
+}
+.hs-icon { font-size: 1.15rem; flex: 0 0 auto; }
+.hs-body { flex: 1 1 auto; display: flex; flex-direction: column; gap: .12rem; }
+.hs-body b { font-size: .95rem; font-weight: 680; color: var(--fg-2); }
+.hs-body span { font-size: .76rem; color: var(--muted); }
+.hs-go { flex: 0 0 auto; font-size: .8rem; font-weight: 650; color: var(--accent); }
+.hall-note {
+  margin-top: .4rem; padding: .85rem 1.15rem;
+  border-radius: var(--radius-sm); background: var(--surface-2);
+  border: 1px dashed var(--line); font-size: .85rem; color: var(--muted);
+}
+.hall-note a { color: var(--fg-2); font-weight: 600; }
+.hall-note a:hover { color: var(--accent); }
+
+/* 书架卡（首页总览 + 书架导览页共用） */
+.shelf-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .85rem; }
+.shelf {
+  display: flex; flex-direction: column; gap: .5rem;
+  padding: 1.1rem 1.2rem; border-radius: var(--radius);
+  background: var(--surface); border: 1px solid var(--line);
+  box-shadow: var(--shadow-xs);
+  transition: border-color .16s, background .16s, transform .16s, box-shadow .16s;
+}
+.shelf:hover {
+  border-color: var(--accent); background: var(--accent-soft);
+  transform: translateY(-2px); box-shadow: var(--shadow-md);
+}
+.shelf-head { display: flex; align-items: baseline; justify-content: space-between; gap: .6rem; border-radius: var(--radius-sm); }
+a.shelf-head:hover b { color: var(--accent); }
+.shelf-head b { font-size: 1rem; font-weight: 730; letter-spacing: -.015em; color: var(--fg-2); }
+.shelf-head span { font-size: .74rem; font-weight: 620; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.shelf p { font-size: .83rem; line-height: 1.68; color: var(--muted); flex: 1 1 auto; }
+.shelf-foot {
+  display: flex; align-items: baseline; gap: .4rem;
+  padding-top: .65rem; border-top: 1px solid var(--line-2);
+  font-size: .76rem; color: var(--muted);
+}
+.shelf-foot a {
+  flex: 1 1 auto; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  color: var(--fg-2); font-weight: 600;
+}
+.shelf-foot a:hover { color: var(--accent); }
+.shelf-all { border-style: dashed; background: transparent; }
+
 /* 首页：延伸馆藏小卡带 */
 .mini-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .7rem; }
 .mini {
@@ -307,6 +363,8 @@ a.card:hover::after { opacity: 1; }
 @media (max-width: 720px) {
   .mini-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .pill-label { width: 100%; }
+  .shelf-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hall-catalog { padding: .8rem .95rem; }
 }
 
 /* 年卷分组 */
@@ -720,6 +778,7 @@ body.toc-open { overflow: hidden; }
 @media (max-width: 620px) {
   .container { gap: 2.6rem; padding: 1.9rem 1.15rem 4rem; }
   .grid-4, .grid-3, .grid-2 { grid-template-columns: 1fr; }
+  .shelf-grid { grid-template-columns: 1fr; }
   .rows { border-radius: var(--radius-sm); }
   .row { flex-wrap: wrap; gap: .3rem .8rem; padding: .8rem 1rem; }
   .row .date { width: auto; }
