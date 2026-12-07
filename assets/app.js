@@ -210,4 +210,38 @@
       });
     }
   }
+
+  /* ---- 文章页底部：本架文章列表 ---- */
+  var slSearch = document.getElementById('slSearch');
+  var slExpand = document.getElementById('slExpand');
+  var slList = document.getElementById('shelfList');
+
+  if (slList && (slSearch || slExpand)) {
+    // 搜索：有关键词 → 全部显示（命中过滤），无关键词 → 回到默认折叠窗口
+    if (slSearch) {
+      slSearch.addEventListener('input', function () {
+        var kw = slSearch.value.trim().toLowerCase();
+        if (kw) {
+          slList.classList.add('sl-expanded');
+          Array.prototype.forEach.call(slList.querySelectorAll('.sl-item'), function (a) {
+            var hay = (a.textContent || '').toLowerCase();
+            a.classList.toggle('sl-hidden', hay.indexOf(kw) === -1);
+          });
+        } else {
+          slList.classList.remove('sl-expanded');
+          Array.prototype.forEach.call(slList.querySelectorAll('.sl-item'), function (a) {
+            a.classList.toggle('sl-hidden', a.classList.contains('sl-out'));
+          });
+        }
+      });
+    }
+    // 展开/收起按钮
+    if (slExpand) {
+      var fullLabel = slExpand.textContent;
+      slExpand.addEventListener('click', function () {
+        var open = slList.classList.toggle('sl-expanded');
+        slExpand.textContent = open ? '收起列表 ▴' : fullLabel;
+      });
+    }
+  }
 })();
