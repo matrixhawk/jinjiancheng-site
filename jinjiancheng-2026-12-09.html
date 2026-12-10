@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一念即是命运~ · 金渐成</title>
+<meta name="description" content="金渐成 2026-12-09 一念即是命运~">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAGzElEQVR42rWWa2wU5xWGn/lmdlkb22t7MeYSYgJuiYshqAHS4IBjMF5wU4JbGhWSphJCLa1oKxr+RFXUBqoqKQFFlEsIKlDRCkSboqZQSFKT0oaLbbDBEC5hL75hzNqs7+ud3Z05/cE6tiuKqNQejTQ/5nzn1Tlz3vd7NauB/2uo//aAyP8CQOR+hQRAN7Dsh8u/L4BtY1noBroD28a2k+cTCWwNpYhEcKQjw/JtG92RBLbtBwLYFoYLRxY9vYTDGGkYLsRG13GOwXCzfA0TZvPGFvRUbBuxMVwY6YTDdPfgyMRIwbZGIlgNySfuR0IEq1haQrabbDfz5xI4R6KNzqtsWMv8OWRnsuuXADVHsVqxW2iqYWER2W48WZQV4zuDtBP3D5VVn3eqj+baNWaUAFQd59N/YhgsWI7uouo8b73DtHzCXZQWsWwxladRuZgxFlRgmtSf4sIHpLooLKH+Ekba0KyMeyPWFIkE3m+xfAmvrWfzDnLH8pf9FC7i9/v5Qj4OA0Nn71u4MtF1TtcQDPDRHxHhrwfY/C6hEFs3kr2V8hcJnkcpRNA0sBqI+ZEwR3aT4+FqJRnpVCwhP4/5c5k3GyDTTe4Yli+hrZ6GizxfxmOTSEsBKJpN8VeYmkfFUtzp3Pg7uTm8twsJE/NjNdzrAHDwqY+yBdRewWnwp+O0VDN9EXOe4MhBdu/m6SeZOwvvSl4oJ8VF6TMoRfkytm2j5hJXTzJxDjnZ1FzCu4C663zdmdw0A9CAGLMK+NU7rCin6CnMAI+Mp6Wa9EwYz4UzvLmDSBRvMd29RAbwNfLqD1j2TZYtoLeT9DRMP/Pmkjaa9//Gb7dADA0A7Z5UiKBcLP4G/ma+Vkakjz3bkX5icTSdri7ePYTLwca36etn3xYWluIZhWEAOAy0NL7/Y5wujn5I3kQqjyBRNG3YmiaCJJqI3WLtSwC/2YwVIhFEQpq0IU1IF9LJxld4dR3xJqQVqwG5o0mIeAArxP4tAGtWEm0h0UQimKysfS52iTjOcaxdy5XP+OQjiNLXxbWbpLi0wgKxLOw4Dg9o2J1oOpqh1V+WeFybli9pmZDCM6XMfJydu4jdxnCMJFo8iLTSXAVw6jAS4eM/MHFcMmfxfNqvYDUT9RH1kWii8zolT6PrOjA1j1PvIf384zBAczXSSnywg+TL9CG9vP4TCqdhhYgEVa6Ht7fta2wMeDxZoK37jiZhTB+mD+nRV69g9lPP377dunRpGfDFKXq/HytE4TR+vh7pxfSNZLJSYHL4GN5iVA7NDdy5S4rT7OnpE9vWdU5fQCIYBrqODHCmliy3PTAwYJpxpQg0EfChcvAWc/gomCg1bESJINJCx0WcTkY5OXeM9ks4Bodo6ACLipBuBj5j4CbSw5JnAZwOAF1H12mr5ewxnA6cDtovIreS/1kBtoCLS9fJm8jal3m2gsYW1q9JMiRhAbzwHAufY3opMxZTUk5FGaDF4oBmWWz4Hk23WFjButU8Non66zBq8IYYkoo9jB+L7ywN1fTdQG7x602s+CrfrqD6GNEgGSnJntJGMRCk6igvVWgrytn+C+QWfTdorMZ3lgm5HNkzJBWDAHc5fgClcKczo4D9W7E7kHakA+mj8iDNdQTrKchn2hR8dbRcpPIQ0od0IO3YHezdwvTHyUhDV5w4gNwdpkWaBgnGecjKoPIQbXfJfxSJEoti2zhz2LCJcWP53UE0DYcDzwReXkXzbc57iYVRCoeL+XOYMI5cD6UrGesBK8lkdW+F7AEKZ2IYnKvFu4opkyCOw8BhoEx2vkn9NSZNZkw2WW4eyeP8ZXa+gTKTOcSZ+ijeVVTVohQzZmBH0NQwopl+pIsdmwAC55Aw0ZvEA1gNxANIB211KMVrP+KnP0Qp2uqQjqGE6E0kTOAcwPaNSBemfyTRkmQOUeElK4PzHyD9SBuJAKafyA2kjff38UQBMwv4817kDpEbmH4SAaQN6af6BJnpVHiR9iEajwBIBEk0Yt/muy+iYPVK6k8iIaQP6UZCSC/SjXQjvUg70o30ISHqT7J6JcCaVditxBuHlG6E2CVNlYbupvJDXt9K3WUm5zHvSb5cSP5kst2MTkWE/gh3u/A3UnuFsxcINjFrOj97hcVlWD0gg0I9/D4YjmHbONyg8F/jxMd8UkOgkc5uYvGkwVKKUU4yM5iaR9FcvMXkfwls4t0oNaL6fQCS+mGhaRgpkAoKYhAhEsGMoYHTSWoqpIITbIiQGEAEXb9PKe0B5teWpPtQGkqh1KBPs5OGzpahr/8pjAf5Vg2lj2iLQdem3YN8CPNrPLxP/rfhPmT8C9izZ0TmiLKfAAAAAElFTkSuQmCC">
+<style>
+:root {--bg: #faf9f6;--bg-2: #f2efe9;--surface: #ffffff;--surface-2: #f6f4ef;--fg: #171614;--fg-2: #3d3a35;--muted: #7a7570;--line: #e7e3da;--line-2: #f0ece4;--accent: #b45309;--accent-2: #d98218;--accent-soft: rgba(180, 83, 9, .09);--accent-line: rgba(180, 83, 9, .22);--on-accent: #ffffff;--shadow-xs: 0 1px 2px rgba(23, 22, 20, .05);--shadow-sm: 0 1px 3px rgba(23, 22, 20, .06), 0 1px 2px rgba(23, 22, 20, .04);--shadow-md: 0 8px 24px -6px rgba(23, 22, 20, .10), 0 2px 6px rgba(23, 22, 20, .05);--shadow-lg: 0 20px 48px -12px rgba(23, 22, 20, .16);--radius: 18px;--radius-sm: 12px;--container: 68rem;}@media (prefers-color-scheme: dark) {:root:not([data-theme="light"]) {--bg: #0f0f10;--bg-2: #16161a;--surface: #17171b;--surface-2: #1d1d22;--fg: #f2f0ec;--fg-2: #d4d1cb;--muted: #918d87;--line: #29292f;--line-2: #212127;--accent: #f0972a;--accent-2: #f5b400;--accent-soft: rgba(240, 151, 42, .12);--accent-line: rgba(240, 151, 42, .3);--on-accent: #17120a;--shadow-xs: 0 1px 2px rgba(0, 0, 0, .45);--shadow-sm: 0 1px 3px rgba(0, 0, 0, .5);--shadow-md: 0 8px 24px -6px rgba(0, 0, 0, .6);--shadow-lg: 0 20px 48px -12px rgba(0, 0, 0, .7);}}html[data-theme="dark"] {--bg: #0f0f10; --bg-2: #16161a; --surface: #17171b; --surface-2: #1d1d22;--fg: #f2f0ec; --fg-2: #d4d1cb; --muted: #918d87; --line: #29292f; --line-2: #212127;--accent: #f0972a; --accent-2: #f5b400;--accent-soft: rgba(240, 151, 42, .12); --accent-line: rgba(240, 151, 42, .3);--on-accent: #17120a;--shadow-xs: 0 1px 2px rgba(0, 0, 0, .45);--shadow-sm: 0 1px 3px rgba(0, 0, 0, .5);--shadow-md: 0 8px 24px -6px rgba(0, 0, 0, .6);--shadow-lg: 0 20px 48px -12px rgba(0, 0, 0, .7);}* { box-sizing: border-box; margin: 0; padding: 0; border: 0 solid var(--line); }html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }body {background: var(--bg);background-image:radial-gradient(60rem 32rem at 12% -8%, var(--accent-soft), transparent 62%),radial-gradient(48rem 28rem at 92% 2%, rgba(217, 130, 24, .06), transparent 60%);background-repeat: no-repeat;background-attachment: fixed;color: var(--fg);font-family: Inter, -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB","Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif;-webkit-font-smoothing: antialiased;-moz-osx-font-smoothing: grayscale;line-height: 1.6;min-height: 100vh;display: flex;flex-direction: column;}a { color: inherit; text-decoration: none; }img { max-width: 100%; height: auto; display: block; border-radius: 10px; }button { font: inherit; color: inherit; background: none; cursor: pointer; }::selection { background: var(--accent-soft); }.site-header {position: sticky; top: 0; z-index: 50;background: color-mix(in srgb, var(--bg) 82%, transparent);backdrop-filter: saturate(180%) blur(14px);-webkit-backdrop-filter: saturate(180%) blur(14px);border-bottom: 1px solid var(--line);}.header-inner {max-width: var(--container); margin: 0 auto;padding: .85rem 1.5rem;display: flex; align-items: center; justify-content: space-between; gap: 1rem;}.brand { display: flex; align-items: center; gap: .7rem; transition: opacity .2s; flex: 0 0 auto; }.brand:hover { opacity: .82; }.brand-mark {width: 2.3rem; height: 2.3rem; border-radius: 12px; flex: 0 0 auto;overflow: hidden;box-shadow: 0 4px 12px -2px var(--accent-line), inset 0 1px 0 rgba(255,255,255,.28);}.brand-logo { width: 100%; height: 100%; object-fit: cover; display: block; }.brand-text { display: flex; flex-direction: column; line-height: 1.2; }.brand-text b { font-size: 1rem; font-weight: 750; letter-spacing: -.015em; }.brand-text span { font-size: .68rem; color: var(--muted); letter-spacing: .1em; margin-top: .1rem; }.nav { display: flex; align-items: center; gap: .15rem; font-size: .9rem; font-weight: 550; }.nav a {padding: .48rem .78rem; border-radius: 9px; color: var(--muted);transition: color .18s, background .18s; white-space: nowrap;}.nav a:hover { color: var(--fg); background: var(--surface-2); }.nav a.active { color: var(--accent); background: var(--accent-soft); font-weight: 700; }.nav-tools { display: flex; align-items: center; gap: .3rem; padding-left: .5rem; margin-left: .35rem; border-left: 1px solid var(--line); }.icon-btn {width: 2.1rem; height: 2.1rem; border-radius: 9px; color: var(--muted);display: flex; align-items: center; justify-content: center;transition: .18s; font-size: 1rem;}.icon-btn:hover { color: var(--accent); background: var(--accent-soft); }.menu-btn { display: none; }main { flex: 1; }.container {max-width: var(--container); margin: 0 auto;padding: 3rem 1.5rem 5.5rem;display: flex; flex-direction: column; gap: 3.75rem;}.hero { margin-bottom: 0; }.crumb {display: flex; flex-wrap: wrap; align-items: center; gap: .45rem;font-size: .85rem; font-weight: 550; color: var(--muted); margin-bottom: 1.1rem;}.crumb a:hover { color: var(--accent); }.crumb .sep { opacity: .35; }.hero h1 {font-size: clamp(2.1rem, 5.6vw, 3.15rem);font-weight: 830; line-height: 1.08; letter-spacing: -.035em;background: linear-gradient(180deg, var(--fg) 62%, color-mix(in srgb, var(--fg) 62%, var(--accent)));-webkit-background-clip: text; background-clip: text;-webkit-text-fill-color: transparent;}.hero .lead {margin-top: 1.35rem; max-width: 44rem;font-size: 1.06rem; line-height: 1.85; color: var(--muted);}.hero .lead strong { color: var(--fg); font-weight: 750; }.hero-actions { margin-top: 1.9rem; display: flex; flex-wrap: wrap; gap: .7rem; }.btn {padding: .72rem 1.55rem; border-radius: 999px;font-weight: 600; font-size: .95rem;transition: transform .18s, box-shadow .18s, background .18s, border-color .18s, color .18s;display: inline-flex; align-items: center; gap: .45rem;}.btn-primary {background: linear-gradient(140deg, var(--accent-2), var(--accent));color: #fff;box-shadow: 0 6px 18px -6px var(--accent-line), inset 0 1px 0 rgba(255,255,255,.22);}.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 26px -8px var(--accent-line); }.btn-ghost { border: 1px solid var(--line); background: var(--surface); color: var(--fg-2); }.btn-ghost:hover { background: var(--surface-2); border-color: var(--accent-line); color: var(--accent); }.stats { margin-top: 1.9rem; display: flex; flex-wrap: wrap; gap: .6rem; }.stat {display: flex; align-items: baseline; gap: .4rem;background: var(--surface); border: 1px solid var(--line);border-radius: 999px; padding: .42rem 1rem;box-shadow: var(--shadow-xs);}.stat b { font-size: 1rem; font-weight: 780; letter-spacing: -.02em; color: var(--fg); font-variant-numeric: tabular-nums; }.stat span { font-size: .8rem; color: var(--muted); }.section { display: flex; flex-direction: column; }.section-head {display: flex; align-items: baseline; justify-content: space-between;gap: 1rem; margin-bottom: 1.5rem; padding-bottom: .85rem;border-bottom: 1px solid var(--line);}.section-head h2 {position: relative; padding-left: .85rem;font-size: .92rem; font-weight: 780; text-transform: uppercase;letter-spacing: .17em; color: var(--fg);}.section-head h2::before {content: ""; position: absolute; left: 0; top: 50%; transform: translateY(-50%);width: 3px; height: 1.05em; border-radius: 2px;background: linear-gradient(180deg, var(--accent-2), var(--accent));}.section-head .more { font-size: .88rem; font-weight: 600; color: var(--muted); white-space: nowrap; transition: .18s; }.section-head .more:hover { color: var(--accent); }.grid { display: grid; gap: 1.05rem; }.grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }.grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }.grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }.card {position: relative; overflow: hidden;background: var(--surface);border: 1px solid var(--line);border-radius: var(--radius);padding: 1.3rem 1.4rem;box-shadow: var(--shadow-xs);transition: transform .2s cubic-bezier(.2,.7,.3,1), box-shadow .2s, border-color .2s;display: block;}.card::after {content: ""; position: absolute; inset: 0 0 auto 0; height: 2px;background: linear-gradient(90deg, var(--accent-2), var(--accent) 55%, transparent);opacity: 0; transition: opacity .2s;}a.card:hover {transform: translateY(-3px);box-shadow: var(--shadow-md);border-color: var(--accent-line);}a.card:hover::after { opacity: 1; }.card .kicker {font-size: .7rem; font-weight: 780; letter-spacing: .12em;color: var(--accent); text-transform: uppercase;}.card h3 { margin-top: .55rem; font-size: 1.04rem; font-weight: 730; line-height: 1.4; letter-spacing: -.015em; }.card p { margin-top: .55rem; font-size: .875rem; line-height: 1.72; color: var(--muted); }.card .count { font-size: .78rem; font-weight: 600; color: var(--muted); }.rows {display: flex; flex-direction: column;background: var(--surface); border: 1px solid var(--line);border-radius: var(--radius); overflow: hidden;box-shadow: var(--shadow-xs);}.row {display: flex; align-items: baseline; gap: 1.1rem;padding: .82rem 1.15rem;transition: background .16s;border-bottom: 1px solid var(--line-2);position: relative;}.row:last-child { border-bottom: 0; }.row::before {content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px;background: var(--accent); transform: scaleY(0); transition: transform .18s;}.row:hover { background: var(--surface-2); }.row:hover::before { transform: scaleY(1); }.row .date {flex: 0 0 auto; width: 5.1rem; font-size: .82rem; font-weight: 600;font-variant-numeric: tabular-nums; color: var(--muted); letter-spacing: -.01em;}.row .title { flex: 1 1 auto; font-size: .97rem; font-weight: 550; line-height: 1.55; color: var(--fg-2); }.row:hover .title { color: var(--accent); font-weight: 620; }.row .tags { flex: 0 0 auto; display: flex; gap: .35rem; }.tag {font-size: .7rem; font-weight: 620; padding: .2rem .6rem; border-radius: 999px;background: var(--surface-2); border: 1px solid var(--line);color: var(--muted); white-space: nowrap;}.pill-group { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-top: .55rem; }.pill-group:first-of-type { margin-top: 0; }.pill-label { flex: 0 0 auto; font-size: .78rem; font-weight: 650; color: var(--muted); letter-spacing: .08em; width: 4.6rem; }.pill {display: inline-flex; align-items: center; gap: .45rem;padding: .42rem .85rem; border-radius: 999px;background: var(--surface); border: 1px solid var(--line);transition: border-color .16s, background .16s, transform .16s;}.pill:hover { border-color: var(--accent); background: var(--accent-soft); transform: translateY(-1px); }.pill b { font-size: .86rem; font-weight: 650; color: var(--fg-2); }.pill span { font-size: .72rem; color: var(--muted); font-variant-numeric: tabular-nums; }.pill:hover b { color: var(--accent); }.pill-all { border-style: dashed; }.hall-search { margin-top: 1.35rem; max-width: 30rem; }.hall-catalog {display: flex; align-items: center; gap: .85rem;padding: .9rem 1.1rem; border-radius: var(--radius);background: var(--surface); border: 1px solid var(--line);box-shadow: var(--shadow-xs);transition: border-color .16s, background .16s, transform .16s, box-shadow .16s;}.hall-catalog:hover {border-color: var(--accent); background: var(--accent-soft);transform: translateY(-1px); box-shadow: var(--shadow-md);}.hs-icon { font-size: 1.15rem; flex: 0 0 auto; }.hs-body { flex: 1 1 auto; display: flex; flex-direction: column; gap: .12rem; }.hs-body b { font-size: .95rem; font-weight: 680; color: var(--fg-2); }.hs-body span { font-size: .76rem; color: var(--muted); }.hs-go { flex: 0 0 auto; font-size: .8rem; font-weight: 650; color: var(--accent); }.hall-note {margin-top: .4rem; padding: .85rem 1.15rem;border-radius: var(--radius-sm); background: var(--surface-2);border: 1px dashed var(--line); font-size: .85rem; color: var(--muted);}.hall-note a { color: var(--fg-2); font-weight: 600; }.hall-note a:hover { color: var(--accent); }.shelf-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .85rem; }.shelf {display: flex; flex-direction: column; gap: .5rem;padding: 1.1rem 1.2rem; border-radius: var(--radius);background: var(--surface); border: 1px solid var(--line);box-shadow: var(--shadow-xs);transition: border-color .16s, background .16s, transform .16s, box-shadow .16s;}.shelf:hover {border-color: var(--accent); background: var(--accent-soft);transform: translateY(-2px); box-shadow: var(--shadow-md);}.shelf-head { display: flex; align-items: baseline; justify-content: space-between; gap: .6rem; border-radius: var(--radius-sm); }a.shelf-head:hover b { color: var(--accent); }.shelf-head b { font-size: 1rem; font-weight: 730; letter-spacing: -.015em; color: var(--fg-2); }.shelf-head span { font-size: .74rem; font-weight: 620; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }.shelf p { font-size: .83rem; line-height: 1.68; color: var(--muted); flex: 1 1 auto; }.shelf-foot {display: flex; align-items: baseline; gap: .4rem;padding-top: .65rem; border-top: 1px solid var(--line-2);font-size: .76rem; color: var(--muted);}.shelf-foot a {flex: 1 1 auto; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;color: var(--fg-2); font-weight: 600;}.shelf-foot a:hover { color: var(--accent); }.shelf-all { border-style: dashed; background: transparent; }.mini-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .7rem; }.mini {display: flex; align-items: baseline; justify-content: space-between; gap: .6rem;padding: .78rem 1rem; border-radius: var(--radius-sm);background: var(--surface); border: 1px solid var(--line);transition: border-color .16s, background .16s;}.mini:hover { border-color: var(--accent); background: var(--accent-soft); }.mini b { font-size: .88rem; font-weight: 650; color: var(--fg-2); }.mini span { font-size: .74rem; color: var(--muted); text-align: right; }.mini:hover b { color: var(--accent); }@media (max-width: 720px) {.mini-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }.pill-label { width: 100%; }.shelf-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }.hall-catalog { padding: .8rem .95rem; }}.year-head { display: flex; align-items: center; gap: .9rem; margin: 1.9rem 0 .75rem; }.year-head:first-child { margin-top: 0; }.year-head .y { font-size: 1.3rem; font-weight: 830; letter-spacing: -.03em; }.year-head .n { font-size: .78rem; font-weight: 600; color: var(--muted); background: var(--surface-2); border: 1px solid var(--line); padding: .12rem .55rem; border-radius: 999px; }.year-head .line { flex: 1; height: 1px; background: linear-gradient(90deg, var(--line), transparent); }.post-wrap { max-width: 46rem; margin: 0 auto; width: 100%; }.post-head { margin-bottom: 2.25rem; padding-bottom: 1.6rem; border-bottom: 1px solid var(--line); }.post-head h1 { font-size: clamp(1.55rem, 4.4vw, 2.05rem); font-weight: 760; line-height: 1.32; letter-spacing: -.028em; }.post-meta { margin-top: 1rem; display: flex; flex-wrap: wrap; gap: .5rem 1rem; font-size: .84rem; color: var(--muted); align-items: center; font-weight: 550; }.post-meta .dot { opacity: .35; }.prose { color: var(--fg-2); font-size: 1.06rem; line-height: 1.9; letter-spacing: .008em; max-width: 68ch; }.prose p { margin: 1.5em 0; }.prose h1, .prose h2, .prose h3 { color: var(--fg); letter-spacing: -.018em; font-weight: 730; line-height: 1.4; }.prose h1 { font-size: 1.65rem; margin: 2.1em 0 .8em; }.prose h2 {font-size: 1.28rem; margin: 2.3em 0 .85em; padding-bottom: .5em;border-bottom: 1px solid var(--line);}.prose h3 {font-size: 1.03rem; margin: 2.2em 0 .7em;letter-spacing: .16em; color: var(--accent); font-weight: 780;}.prose strong { color: var(--fg); font-weight: 700; }.prose em { font-style: italic; }.prose a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }.prose a:hover { opacity: .8; }.prose blockquote {border-left: 3px solid var(--accent);background: var(--accent-soft);color: var(--fg-2); border-radius: 0 10px 10px 0;margin: 1.9em 0; padding: 1.05em 1.35em; font-style: italic;}.prose blockquote p { margin: 0; }.prose ul { margin: 1.3em 0; list-style: none; }.prose ul > li { margin: .55em 0; padding-left: 1.35em; position: relative; }.prose ul > li::before { content: ""; position: absolute; left: .15em; top: .72em; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); opacity: .6; }.prose ol { margin: 1.3em 0; padding-left: 1.5em; list-style: decimal; }.prose ol > li { margin: .55em 0; }.prose img { margin: 2em 0; box-shadow: var(--shadow-md); }.prose hr { margin: 2.6em 0; border-top: 1px solid var(--line); height: 0; }.post-foot {margin-top: 3.2rem; padding-top: 1.6rem; border-top: 1px solid var(--line);display: flex; align-items: center; justify-content: space-between;gap: 1rem; flex-wrap: wrap; font-size: .88rem; font-weight: 550; color: var(--muted);}.post-foot a:hover { color: var(--accent); }.pager-bar {display: flex; align-items: stretch; justify-content: space-between;gap: .9rem; margin: 0 0 1.6rem;}.post-back ~ .pager-bar { margin-top: 0; }.pg {display: flex; flex-direction: column; gap: .18rem;max-width: 47%; min-width: 0;background: var(--surface); border: 1px solid var(--line); border-radius: 13px;padding: .7rem 1rem; box-shadow: var(--shadow-xs);transition: border-color .18s, background .18s, transform .18s, box-shadow .18s;}.pg:hover {background: var(--surface-2); border-color: var(--accent-line);transform: translateY(-2px); box-shadow: var(--shadow-sm);}.pg-next { text-align: right; margin-left: auto; }.pg-lbl {font-size: .69rem; font-weight: 700; letter-spacing: .06em;color: var(--accent); white-space: nowrap;}.pg-title {font-size: .9rem; font-weight: 620; line-height: 1.4; color: var(--fg-2);overflow: hidden; text-overflow: ellipsis; display: -webkit-box;-webkit-line-clamp: 1; -webkit-box-orient: vertical;}.pg:hover .pg-title { color: var(--accent); }.pg-date { font-size: .72rem; color: var(--muted); font-variant-numeric: tabular-nums; }.pg-empty { flex: 1 1 0; max-width: 47%; }.pager-bar.is-bottom { margin: 2rem 0 0; padding-top: 1.5rem; border-top: 1px solid var(--line); }.toc-fab {position: fixed; right: 1.25rem; bottom: 1.5rem; z-index: 60;display: inline-flex; align-items: center; gap: .45rem;padding: .62rem 1.1rem; border-radius: 999px;background: linear-gradient(140deg, var(--accent-2), var(--accent));color: #fff; font-size: .88rem; font-weight: 650; letter-spacing: .02em;box-shadow: 0 10px 26px -8px var(--accent-line), 0 2px 8px rgba(0, 0, 0, .12);transition: transform .18s, box-shadow .18s;}.toc-fab:hover { transform: translateY(-2px); box-shadow: 0 14px 32px -8px var(--accent-line); }.toc-fab svg { width: 15px; height: 15px; }.toc-mask {position: fixed; inset: 0; z-index: 70;background: rgba(12, 10, 8, .38); backdrop-filter: blur(2px);opacity: 0; pointer-events: none; transition: opacity .22s;}.toc-mask.on { opacity: 1; pointer-events: auto; }.toc-panel {position: fixed; top: 0; right: 0; bottom: 0; z-index: 80;width: 22rem; max-width: 88vw;display: flex; flex-direction: column;background: var(--bg);border-left: 1px solid var(--line);box-shadow: -18px 0 48px -18px rgba(0, 0, 0, .28);transform: translateX(102%); transition: transform .26s cubic-bezier(.3, .8, .3, 1);}.toc-panel.on { transform: none; }.toc-head {display: flex; align-items: center; justify-content: space-between; gap: .75rem;padding: 1rem 1.1rem .85rem; border-bottom: 1px solid var(--line);}.toc-head h3 {font-size: .92rem; font-weight: 780; letter-spacing: .01em;display: flex; align-items: baseline; gap: .5rem;}.toc-head h3 em {font-style: normal; font-size: .72rem; font-weight: 600;color: var(--muted); letter-spacing: .04em;}.toc-close {width: 1.9rem; height: 1.9rem; border-radius: 8px; color: var(--muted);display: flex; align-items: center; justify-content: center; font-size: .95rem;transition: .15s; flex: 0 0 auto;}.toc-close:hover { color: var(--accent); background: var(--accent-soft); }.toc-search-wrap { padding: .75rem 1.1rem .55rem; }.toc-search {width: 100%; background: var(--surface); border: 1px solid var(--line);border-radius: 999px; padding: .5rem .95rem; font-size: .86rem;color: var(--fg); outline: none; transition: border-color .15s, box-shadow .15s;}.toc-search::placeholder { color: var(--muted); }.toc-search:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }.toc-body {flex: 1; overflow-y: auto; overscroll-behavior: contain;padding: .2rem .7rem 1rem;scrollbar-width: thin;}.toc-body::-webkit-scrollbar { width: 8px; }.toc-body::-webkit-scrollbar-thumb { background: var(--line); border-radius: 4px; }.toc-year { margin-bottom: .1rem; }.toc-y-btn {width: 100%; display: flex; align-items: center; gap: .55rem;padding: .5rem .5rem; border-radius: 8px;font-size: .84rem; font-weight: 750; color: var(--fg); text-align: left;transition: background .15s;}.toc-y-btn:hover { background: var(--surface-2); }.toc-y-btn::before {content: "▸"; font-size: .68rem; color: var(--muted); transition: transform .18s;display: inline-block; width: .8rem;}.toc-year.open .toc-y-btn::before { transform: rotate(90deg); }.toc-y-btn span {margin-left: auto; font-size: .7rem; font-weight: 600; color: var(--muted);background: var(--surface-2); border: 1px solid var(--line);padding: .05rem .42rem; border-radius: 999px;}.toc-items { display: none; padding: 0 0 .3rem .55rem; }.toc-year.open .toc-items { display: block; }.toc-item {display: flex; align-items: baseline; gap: .5rem;padding: .36rem .5rem; border-radius: 7px;font-size: .82rem; line-height: 1.45; color: var(--fg-2);border-left: 2px solid transparent; transition: background .14s, color .14s, border-color .14s;}.toc-item:hover { background: var(--surface-2); color: var(--accent); }.toc-item .ti-date {flex: 0 0 auto; font-size: .72rem; color: var(--muted);font-variant-numeric: tabular-nums; letter-spacing: -.01em;}.toc-item .ti-title { flex: 1 1 auto; min-width: 0; }.toc-item.is-cur {background: var(--accent-soft); color: var(--accent);font-weight: 700; border-left-color: var(--accent);}.toc-item.is-cur .ti-date { color: var(--accent); }.toc-none { padding: 1.5rem .8rem; text-align: center; font-size: .85rem; color: var(--muted); }.toc-foot {border-top: 1px solid var(--line); padding: .75rem 1.1rem;display: flex; align-items: center; justify-content: space-between; gap: .6rem;font-size: .8rem; color: var(--muted);}.toc-foot a { font-weight: 650; color: var(--accent); }.toc-foot a:hover { opacity: .8; }body.toc-open { overflow: hidden; }.shelf-list { margin-top: 2.2rem; }.sl-head {display: flex; align-items: center; gap: .8rem; flex-wrap: wrap;padding-bottom: .8rem; border-bottom: 1px solid var(--line);}.sl-head h3 { font-size: .95rem; font-weight: 780; letter-spacing: .01em; }.sl-count {font-size: .72rem; font-weight: 650; color: var(--muted);background: var(--surface-2); border: 1px solid var(--line);padding: .08rem .5rem; border-radius: 999px;}.sl-search {margin-left: auto; width: 12.5rem; max-width: 60%;background: var(--surface); border: 1px solid var(--line);border-radius: 999px; padding: .38rem .85rem; font-size: .8rem;color: var(--fg); outline: none; transition: border-color .15s, box-shadow .15s;}.sl-search::placeholder { color: var(--muted); }.sl-search:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }.sl-body { padding: .35rem .2rem 0; }.sl-year { margin-bottom: .15rem; }.sl-y-btn {display: flex; align-items: center; gap: .55rem;padding: .42rem .4rem; font-size: .82rem; font-weight: 750; color: var(--fg);}.sl-y-btn::before { content: "▸"; font-size: .68rem; color: var(--muted); width: .8rem; }.sl-items { padding: 0 0 .2rem 1.1rem; }.sl-item {display: flex; align-items: baseline; gap: .55rem;padding: .34rem .5rem; border-radius: 7px;font-size: .84rem; line-height: 1.5; color: var(--fg-2);border-left: 2px solid transparent; transition: background .14s, color .14s;}.sl-item:hover { background: var(--surface-2); color: var(--accent); }.sl-item .sli-date {flex: 0 0 auto; font-size: .72rem; color: var(--muted);font-variant-numeric: tabular-nums;}.sl-item .sli-title { flex: 1 1 auto; min-width: 0; }.sl-item.is-cur {background: var(--accent-soft); color: var(--accent);font-weight: 700; border-left-color: var(--accent);}.sl-item.is-cur .sli-date { color: var(--accent); }.sl-item.sl-out { display: none; }.shelf-list.sl-expanded .sl-item.sl-out { display: flex; }.sl-expand {margin-top: .7rem; width: 100%; padding: .55rem;border-radius: var(--radius-sm); border: 1px dashed var(--line);background: transparent; font-size: .82rem; font-weight: 650; color: var(--muted);transition: border-color .15s, color .15s, background .15s;}.sl-expand:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }@media (max-width: 620px) {.sl-search { width: 100%; max-width: none; margin-left: 0; }.sl-item { font-size: .8rem; }}@media (max-width: 620px) {.pager-bar { gap: .55rem; }.pg { max-width: 48%; padding: .6rem .75rem; }.pg-title { font-size: .84rem; -webkit-line-clamp: 2; }.toc-panel { width: 90vw; }.toc-fab { right: .9rem; bottom: 1rem; padding: .55rem .95rem; font-size: .82rem; }}.comments {margin-top: 3rem; border-top: 1px solid var(--line); padding-top: 1.6rem;}.comments-head {display: flex; align-items: baseline; justify-content: space-between;gap: 1rem; flex-wrap: wrap; margin-bottom: 1.15rem;}.comments-head h2 {position: relative; padding-left: .8rem;font-size: .82rem; font-weight: 780; text-transform: uppercase;letter-spacing: .17em; color: var(--fg);}.comments-head h2::before {content: ""; position: absolute; left: 0; top: 50%; transform: translateY(-50%);width: 3px; height: 1.05em; border-radius: 2px;background: linear-gradient(180deg, var(--accent-2), var(--accent));}.comments-head span { font-size: .76rem; color: var(--muted); }.cmt-list { display: flex; flex-direction: column; gap: .55rem; }.cmt-empty {padding: 1.1rem 1.2rem; border: 1px dashed var(--line); border-radius: 12px;font-size: .88rem; color: var(--muted); line-height: 1.7;background: color-mix(in srgb, var(--fg) 2%, transparent);}.cmt {display: flex; align-items: flex-start; gap: .7rem;background: var(--surface);border: 1px solid var(--line);border-radius: var(--radius-sm);padding: .85rem 1.05rem;transition: border-color .15s, background .15s;}.cmt-main { flex: 1 1 auto; min-width: 0; }.cmt-av {flex: 0 0 auto; width: 2.1rem; height: 2.1rem; border-radius: 50%;display: flex; align-items: center; justify-content: center;font-size: .92rem; font-weight: 750; line-height: 1;color: #fff; letter-spacing: 0;box-shadow: inset 0 1px 0 rgba(255, 255, 255, .28), 0 1px 3px rgba(0, 0, 0, .12);user-select: none; margin-top: .1rem;}.cmt-av.is-author {background: linear-gradient(140deg, var(--accent-2), var(--accent));box-shadow: 0 3px 10px -3px var(--accent-line), inset 0 1px 0 rgba(255,255,255,.3);font-size: 1rem;}.cmt-av.av-0 { background: linear-gradient(140deg, #7d8b9c, #5b6a7d); }.cmt-av.av-1 { background: linear-gradient(140deg, #b07a5a, #8d5c40); }.cmt-av.av-2 { background: linear-gradient(140deg, #6f8f7a, #4e6d59); }.cmt-av.av-3 { background: linear-gradient(140deg, #8a7a9e, #6a5b7e); }.cmt-av.av-4 { background: linear-gradient(140deg, #a3776a, #7d564c); }.cmt-av.av-5 { background: linear-gradient(140deg, #6d8ba3, #506b80); }.cmt-av.av-6 { background: linear-gradient(140deg, #9a8a62, #776a47); }.cmt-av.av-7 { background: linear-gradient(140deg, #7e7d8f, #5d5c6d); }.cmt:hover { border-color: var(--accent-line); }.cmt.is-author {background: color-mix(in srgb, var(--accent) 4%, var(--surface));border-color: var(--accent-line);}.cmt-head {display: flex; align-items: center; flex-wrap: wrap; gap: .5rem;font-size: .8rem; margin-bottom: .4rem;}.cmt-name { font-weight: 750; color: var(--fg); font-size: .86rem; letter-spacing: -.005em; }.cmt-name.is-author { color: var(--accent); }.cmt-name.is-author::after {content: "作者"; margin-left: .35rem; font-size: .64rem; font-weight: 700;padding: .1rem .35rem; border-radius: 999px;background: var(--accent-soft); color: var(--accent);vertical-align: middle;}.cmt-region {font-size: .7rem; color: var(--muted);background: var(--surface-2); border: 1px solid var(--line);padding: .08rem .4rem; border-radius: 999px;}.cmt-time { font-size: .72rem; color: var(--muted); font-variant-numeric: tabular-nums; }.cmt-like { font-size: .72rem; color: var(--muted); margin-left: auto; }.cmt-badge {font-size: .64rem; font-weight: 700; padding: .1rem .4rem; border-radius: 999px;background: var(--surface-2); border: 1px solid var(--line); color: var(--muted);}.cmt-text {font-size: .93rem; line-height: 1.78; color: var(--fg-2);overflow-wrap: anywhere;}.cmt-text p { margin: .5em 0; }.cmt-text p:first-child { margin-top: 0; }.cmt-text p:last-child { margin-bottom: 0; }.cmt-text a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }.cmt-text img { margin: .6em 0; border-radius: 8px; max-width: 16rem; }.cmt-blocked-wrap {margin-bottom: .9rem; border: 1px dashed var(--accent-line);border-radius: var(--radius-sm); padding: .8rem 1rem;background: color-mix(in srgb, var(--accent) 3%, transparent);}.cmt-blocked-wrap summary {cursor: pointer; font-size: .82rem; font-weight: 700; color: var(--accent);list-style: none; display: flex; align-items: center; gap: .6rem; flex-wrap: wrap;}.cmt-blocked-wrap summary::-webkit-details-marker { display: none; }.cmt-blocked-wrap summary::before { content: "▸"; font-size: .8rem; }.cmt-blocked-wrap[open] summary::before { content: "▾"; }.cmt-hint { font-weight: 400; font-size: .72rem; color: var(--muted); }.cmt-blocked-wrap .cmt { margin-top: .6rem; }.cmt-blocked { border-style: dashed; }.cmt-reply { margin-top: .5rem; margin-left: 1.2rem; }.tag-cmt {background: var(--accent-soft) !important;border-color: var(--accent-line) !important;color: var(--accent) !important;}.toolbar {display: flex; flex-wrap: wrap; gap: .6rem; align-items: center;margin-bottom: 1.35rem;}.search {flex: 1 1 17rem; min-width: 12rem;display: flex; align-items: center; gap: .55rem;background: var(--surface); border: 1px solid var(--line);border-radius: 999px; padding: .58rem 1.05rem;color: var(--muted); transition: border-color .18s, box-shadow .18s;box-shadow: var(--shadow-xs);}.search:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }.search input { flex: 1; background: none; border: none; outline: none; color: var(--fg); font-size: .93rem; }.chip {font-size: .84rem; font-weight: 600; padding: .5rem 1rem; border-radius: 999px;background: var(--surface); border: 1px solid var(--line);color: var(--muted); transition: .18s; box-shadow: var(--shadow-xs);}.chip:hover { border-color: var(--accent-line); color: var(--accent); }.chip.on {background: linear-gradient(140deg, var(--accent-2), var(--accent));color: #fff; border-color: transparent;box-shadow: 0 5px 14px -5px var(--accent-line);}.empty-note { padding: 3rem 0; text-align: center; color: var(--muted); font-size: .93rem; }.faq { display: flex; flex-direction: column; gap: .6rem; }.faq details {background: var(--surface); border: 1px solid var(--line);border-radius: var(--radius-sm); padding: 1.05rem 1.3rem;transition: border-color .18s, box-shadow .18s; box-shadow: var(--shadow-xs);}.faq details[open] { border-color: var(--accent-line); box-shadow: var(--shadow-sm); }.faq summary {cursor: pointer; font-weight: 650; font-size: .96rem; list-style: none;display: flex; justify-content: space-between; gap: 1rem; align-items: center;}.faq summary::-webkit-details-marker { display: none; }.faq summary::after {content: "+"; color: var(--accent); font-weight: 500; font-size: 1.1rem;width: 1.4rem; height: 1.4rem; border-radius: 50%;display: flex; align-items: center; justify-content: center;background: var(--accent-soft); flex: 0 0 auto;}.faq details[open] summary::after { content: "−"; }.faq .ans { margin-top: .85rem; font-size: .91rem; line-height: 1.82; color: var(--muted); }.site-footer { border-top: 1px solid var(--line); background: color-mix(in srgb, var(--bg-2) 60%, transparent); }.footer-inner {max-width: var(--container); margin: 0 auto; padding: 2.75rem 1.5rem;display: flex; flex-wrap: wrap; gap: 1.5rem 2.5rem; justify-content: space-between;font-size: .85rem; color: var(--muted);}.footer-inner a:hover { color: var(--accent); }.footer-links { display: flex; flex-wrap: wrap; gap: .55rem 1.15rem; font-weight: 600; }.footer-links a { color: var(--fg-2); }.disclaimer { font-size: .78rem; color: var(--muted); line-height: 1.75; max-width: 35rem; opacity: .9; }@media (max-width: 900px) {.grid-4, .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }.nav { display: none; }.nav.open {display: flex; flex-direction: column; align-items: stretch;position: absolute; left: 1rem; right: 1rem; top: 4.35rem;background: var(--surface); border: 1px solid var(--line);border-radius: var(--radius); padding: .5rem; box-shadow: var(--shadow-lg); gap: .1rem;}.nav.open a { padding: .72rem .9rem; }.menu-btn { display: flex; }.nav-tools { border: none; padding: 0; margin: 0; padding-top: .35rem; }}@media (max-width: 620px) {.container { gap: 2.6rem; padding: 1.9rem 1.15rem 4rem; }.grid-4, .grid-3, .grid-2 { grid-template-columns: 1fr; }.shelf-grid { grid-template-columns: 1fr; }.rows { border-radius: var(--radius-sm); }.row { flex-wrap: wrap; gap: .3rem .8rem; padding: .8rem 1rem; }.row .date { width: auto; }.row .title { flex-basis: 100%; }.hero .lead { font-size: 1rem; }.header-inner { padding: .75rem 1.15rem; }}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark"><img src="assets/logo-192.png" alt="明月楼台" class="brand-logo"></span>
+      <span class="brand-text"><b>明月楼台</b><span>个人图书馆 · 美股 · 港股 · 加密 · 黄金 · 楼市</span></span>
+    </a>
+    <nav class="nav" id="nav"><a href="all.html">馆藏检索</a><a href="shelves.html" class="active">分类书架</a><a href="topics.html">主题索引</a><a href="dankoe.html">Dan Koe 译丛</a><a href="timeline.html">藏书记事</a><a href="about.html">关于本楼</a>
+      <span class="nav-tools"><button class="icon-btn" id="themeBtn" title="切换主题" aria-label="切换主题">◐</button></span>
+    </nav>
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="菜单">☰</button>
+  </div>
+</header>
+<main>
+<div class="container">
+  <article class="post-wrap">
+    <div class="post-head">
+      <div class="crumb"><a href="index.html">首页</a><span class="sep">/</span><a href="shelves.html">分类书架</a><span class="sep">/</span><a href="jinjiancheng.html">金渐成</a></div>
+      <h1>一念即是命运~</h1>
+      <div class="post-meta"><span>2026-12-09</span><span class="dot">·</span><span>金渐成</span><span class="dot">·</span><span>约 6 分钟读完</span><span class="dot">·</span><a href="https://mp.weixin.qq.com/s/gqa_jV0dZ2GmdpVMbpFx4g" target="_blank" rel="noopener">原文链接 ↗</a></div>
+    </div>
+<nav class="pager-bar"><a class="pg pg-prev" href="jinjiancheng-2026-12-08.html"><span class="pg-lbl">← 上一篇</span><span class="pg-title">鬼故事又来了~</span><span class="pg-date">2026-12-08</span></a><span class="pg-empty"></span></nav>
+    <div class="prose">
+<p>看了眼账户，稳健型账户的调仓已经完成；进取型不变，防守型很干净、纯粹。</p>
+<p>这轮下跌，创新高的现金储备起到了很好的缓冲作用，现在持仓体量更大，结构也更合理。</p>
+<p>嗯，流动性决定财富韧性。</p>
+<p>新手经常会好奇，为什么下跌前不清仓，等跌下来了再加仓？</p>
+<p>这是美股，美股牛长熊短，长期在场是最佳选择，边做边看边调整是最合理的。</p>
+<p>如果在我06年进入美股时，买了10万美元的标普500ETF长期持有，到现在，它是67万美元；但这20年里，只要错过了涨幅最好的10个交易日，那么收益就只剩下约30万。</p>
+<p>2020年3月12日，标普大跌9.67%，隔天又大涨9.34%，市场就是这么颠，不可预测。</p>
+<p>很多时候，是置身其中，还是站在岸边，一念即是命运。</p>
+<p>总有人问我为什么投资重点放在美股、香港/新加坡，这个也简单:</p>
+<p>多看看全球的资金和人才在哪里跑，就能看清趋势。毕竟资本和人才都不是傻子，看得比绝大多数普通人更明白、透彻。</p>
+<p>只要会看钱的流向，赚钱就没那么难，毕竟财富流向哪里，机会就在哪里。近5年，全球的资金主要涌入老美、香港/新加坡。</p>
+<p>流向老美主要是赚收益，新加坡主要是避险；流入香港，除了它本身是离岸人民币中心和内地出海桥头堡，机会多，还因为它投资生态完善:</p>
+<p>官方机构把基建做好，全球顶尖私行构筑好服务网络，家族办公和资本做底盘，有另类投资等高门槛做需求点缀，还有160多家险企做枢纽。</p>
+<p>完善程度，全球仅次于纽约和伦敦。新加坡和东京虽然也在迎头赶上，但整体还差了些。</p>
+<p>至于资金出海后，有些人担心CRS的问题。</p>
+<p>没必要，合规就行。资金出海的首要因素是风险分散和保值，其次才是收益。征税只针对收益部分，不针对本金，起码本金不会被端了。</p>
+<p>CRS设立初衷，核心是服务于税收征管，交换的账户信息，仅限涉税合规核查使用，同时有严格保密条款约束。各辖区没遵守约定或出现重大不合规时，合作方可暂停或终止信息交换。</p>
+<p>所以没必要担心本金问题。</p>
+<p>如果是通过不合规渠道出境的，只是使用者，不是组织者，被外管局盯上，一般罚所涉金额的5-8%，最高30%（但我至今没见过这类情况）。</p>
+<p>… …</p>
+<p>现在蹭流量胡说八道乱写的特别多，有的读者不知道哪里看的，说我买了或卖了xxx股票…</p>
+<p>自己记忆混淆了，把别人乱猜测乱写的扣我头上，回头还来怪我？</p>
+<p>一个IP要被认可，内容需要经过很多年的不断被验证、被认可，最终才能成为有辨识度的IP；</p>
+<p>我自己平时在输出内容时，也尽可能爱惜羽翼，珍惜和维护IP，而不是张口就来胡说八道，才有了如今的这IP。</p>
+<p>这些蹭流量的要蹭就认真点，别胡编乱造和尽是猜测，要是搞得我向腾讯举报封号封群，那就不好了，都尽量别走到那种程度。</p>
+<p>还有一堆臭鱼烂虾，用AI模拟我的表达和伪造材料，写投资内容卖给急功近利的人，就这还有人上当。</p>
+<p>是真的服，傻子果然真的太多。最近会报警收拾这些骗子。你们自己多注意，别被骗。</p>
+<p>… …</p>
+<p>最近很忙，没怎么看信息，有人说纽约地铁国人遭遇的事，让我在大洋彼岸多注意安全。</p>
+<p>海外华人难得能团结起来表达群体的诉求，挺好的。</p>
+<p>我当初选生活的地方，已经优先考虑治安这方面的要素。</p>
+<p>在这不需要坐地铁，生活的社区有巡警，私人安保系统也很完备，整体安保水平在湾区算顶尖的，黑人极少，没有公共交通工具可直达小镇。</p>
+<p>大数据显示，黑人多的地方，一般治安会很差。其实在全球哪里都一样，底层人多的地方、在没有希望的环境里，个人的努力和产出比极低，由于资源有限，人长期在争夺环境中，会更多助长人性恶的一面。</p>
+<p>所谓“穷生奸计，富长良心”也是这个理。我所说的底层，指不愿意学习、成长、思考，靠情绪思考而非理性，只看到眼前的蝇头小利，没有长远的打算，坐井观天的人，而不是经济层面。</p>
+<p>环境很重要，环境影响人。有条件就尽可能给自己和家人创造更好的生活环境。</p>
+<p>大多数人，没钱时经常要被迫融入陌生群体，比如年轻时合租，挤地铁等；</p>
+<p>有钱后买到的自由，其实是距离和安静。距离本身就是财富，可以选择让谁离你多远。</p>
+<p>我们喜欢赚钱，是因为钱带来的是选择权，可以选择向下兼容，也可以选择不和陌生人共享你的任何一块天花板。</p>
+<p>我运气好，出生至今所处的环境一直都还不错，无论是学生时代，还是工作后。</p>
+<p>童年时，家里一度返贫，但父母做得很好，从来不对我们进行金钱稀缺感和匮乏感的教育，从来没有对我说过家里很缺钱。只是说家里暂时遇到了困难，会好起来的。因此内心一直比较富足和有安全感。</p>
+<p>步入社会后，创业期踩了个雷，被人坑了，之后就对人有了更多的认识。</p>
+<p>后来也意识到环境的重要性，尽可能让自己的家人呆在更好的环境。</p>
+<p>包括近10年的投资顺风顺水，特别是房地产高位逃顶，美股几次熊市敢重仓，本质上还是少不了环境对我的影响。</p>
+<p>所处的环境安静、不嘈杂，有很多的时间可以思考、分析，做决策不会被干扰，能更理性、更从容地面对外界的变化。</p>
+<p>大多数人困于过度的焦虑和内耗，容易使自己的动作变形，导致结果不尽如人意。放平心态去做好每一步，享受过程，可能会有意想不到的惊喜。</p>
+<p>我对家人的要求，就是好好说话，别吼叫、发脾气，让家安静些。好好说话就是一个家庭最好的风水。</p>
+<p>这点我媳妇近十年做得很好，一起经历初期的磨合后，她成了一个安稳靠谱的队友:</p>
+<p>情绪稳定、不矫情、不内耗、懂事安分、欲望可控，能理解我忙的常态，不无理取闹，把家庭生活打理妥当，有分寸、知边界。</p>
+<p>简单来说，不给我添乱，不消耗我的精力，不在我的世界里制造噪音，遇到事会一起面对和解决，我们可以放心地把后背交给彼此。</p>
+<p>我对她没什么可挑剔的，家里人对她评价也很好。用她的话来说“刘邦要的是张良、韩信，而不是另一个刘邦，不需要一个并列决策者”。</p>
+<p>年轻时，我想仗剑走天涯；现在喜欢侍弄花草听晚钟，喝茶小憩陪家人。</p>
+<p>内在的满足感和喜悦，藏在阳光的温度、亲人的安好和内心的淡定从容中。</p>
+<p>只是，现在年纪渐增，精力和体力都不如从前，在市场波动大时，要兼顾陪娃和投资等事宜，有时平衡点还真不好掌握。我也在适应和调整中。</p>
+<p>就这样吧。</p>
+    </div>
+    <section class="comments comments-empty">
+      <div class="comments-head"><h2>读者留言</h2><span>暂未收录</span></div>
+      <div class="cmt-list"><div class="cmt-empty">本文的读者留言尚未归档，正文已完整收录。</div></div>
+    </section>
+<nav class="pager-bar is-bottom"><a class="pg pg-prev" href="jinjiancheng-2026-12-08.html"><span class="pg-lbl">← 上一篇</span><span class="pg-title">鬼故事又来了~</span><span class="pg-date">2026-12-08</span></a><span class="pg-empty"></span></nav>
+    <div class="post-foot"><a href="jinjiancheng.html">← 返回《金渐成》书架</a><span>1 / 519</span></div>
+<section class="section shelf-list" id="shelfList"><div class="section-head"><h2>本架文章</h2></div><div class="sl-head"><h3>金渐成 · 本架文章</h3><span class="sl-count">519 篇</span><input class="sl-search" id="slSearch" type="search" placeholder="搜索本架标题或日期"></div><div class="sl-body" id="slBody"><div class="sl-year"><span class="sl-y-btn">2026<span>149 篇</span></span><div class="sl-items"><a class="sl-item is-cur" href="jinjiancheng-2026-12-09.html"><span class="sli-date">12-09</span><span class="sli-title">一念即是命运~</span></a><a class="sl-item" href="jinjiancheng-2026-12-08.html"><span class="sli-date">12-08</span><span class="sli-title">鬼故事又来了~</span></a><a class="sl-item" href="jinjiancheng-2026-12-07.html"><span class="sli-date">12-07</span><span class="sli-title">乡音难改~</span></a><a class="sl-item" href="jinjiancheng-2026-12-06.html"><span class="sli-date">12-06</span><span class="sli-title">又是亏钱的一天~</span></a><a class="sl-item" href="jinjiancheng-2026-12-04.html"><span class="sli-date">12-04</span><span class="sli-title">一生的三道坎~</span></a><a class="sl-item" href="jinjiancheng-2026-12-02.html"><span class="sli-date">12-02</span><span class="sli-title">突如其来的消息~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-12-01.html"><span class="sli-date">12-01</span><span class="sli-title">那些过往的人~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-11-30.html"><span class="sli-date">11-30</span><span class="sli-title">再出发~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-11-26.html"><span class="sli-date">11-26</span><span class="sli-title">又跌得鬼哭狼嚎了？</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-11-24.html"><span class="sli-date">11-24</span><span class="sli-title">真刺激~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-11-23.html"><span class="sli-date">11-23</span><span class="sli-title">听，爆仓的声音~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-11-21.html"><span class="sli-date">11-21</span><span class="sli-title">美股血崩了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-11-20.html"><span class="sli-date">11-20</span><span class="sli-title">肾结石都震出来了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-11-18.html"><span class="sli-date">11-18</span><span class="sli-title">没有人会来救你~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-11-16.html"><span class="sli-date">11-16</span><span class="sli-title">没有标题~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-11-13.html"><span class="sli-date">11-13</span><span class="sli-title">此刻心定~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-11-12.html"><span class="sli-date">11-12</span><span class="sli-title">跌太狠了，真刺激~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-11-10.html"><span class="sli-date">11-10</span><span class="sli-title">今年的麦子又熟了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-11-09.html"><span class="sli-date">11-09</span><span class="sli-title">不断让自己变得值钱~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-11-07.html"><span class="sli-date">11-07</span><span class="sli-title">最漫长的一条路~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-11-06.html"><span class="sli-date">11-06</span><span class="sli-title">美股血流成河~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-11-05.html"><span class="sli-date">11-05</span><span class="sli-title">难得夫妻是少年~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-11-03.html"><span class="sli-date">11-03</span><span class="sli-title">把自己安放妥当</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-11-02.html"><span class="sli-date">11-02</span><span class="sli-title">等风雨来</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-10-30.html"><span class="sli-date">10-30</span><span class="sli-title">竟然梅开二度</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-10-29.html"><span class="sli-date">10-29</span><span class="sli-title">似曾相识~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-10-26.html"><span class="sli-date">10-26</span><span class="sli-title">时代可真是个渣男~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-10-22.html"><span class="sli-date">10-22</span><span class="sli-title">新的策略~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-10-19.html"><span class="sli-date">10-19</span><span class="sli-title">一生只需富一次~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-10-16.html"><span class="sli-date">10-16</span><span class="sli-title">贵人不可贱用~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-10-15.html"><span class="sli-date">10-15</span><span class="sli-title">在人潮中~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-10-13.html"><span class="sli-date">10-13</span><span class="sli-title">永远不要买垃圾~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-10-08.html"><span class="sli-date">10-08</span><span class="sli-title">没有风雨躲得过~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-10-05.html"><span class="sli-date">10-05</span><span class="sli-title">肥而不溺~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-10-03.html"><span class="sli-date">10-03</span><span class="sli-title">失而复得~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-10-02.html"><span class="sli-date">10-02</span><span class="sli-title">事与愿违~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-09-29.html"><span class="sli-date">09-29</span><span class="sli-title">不告而别~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-09-28.html"><span class="sli-date">09-28</span><span class="sli-title">抄底亏惨了…</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-09-23.html"><span class="sli-date">09-23</span><span class="sli-title">现金流崩了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-09-21.html"><span class="sli-date">09-21</span><span class="sli-title">埋下一枚坐标~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-09-17.html"><span class="sli-date">09-17</span><span class="sli-title">等下一个春天~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-09-16.html"><span class="sli-date">09-16</span><span class="sli-title">不期而遇~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-09-12.html"><span class="sli-date">09-12</span><span class="sli-title">突发变故~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-09-11.html"><span class="sli-date">09-11</span><span class="sli-title">你未看见的事~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-09-10.html"><span class="sli-date">09-10</span><span class="sli-title">尽早离去~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-09-08.html"><span class="sli-date">09-08</span><span class="sli-title">一无所有~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-09-07.html"><span class="sli-date">09-07</span><span class="sli-title">看见一代人的滔天巨浪~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-09-02.html"><span class="sli-date">09-02</span><span class="sli-title">世上无药可医贫~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-09-01.html"><span class="sli-date">09-01</span><span class="sli-title">最茫然的一代人~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-08-31.html"><span class="sli-date">08-31</span><span class="sli-title">走向何方？</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-08-29.html"><span class="sli-date">08-29</span><span class="sli-title">最难的总算过去了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-08-28.html"><span class="sli-date">08-28</span><span class="sli-title">人对了，事就对了</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-08-27.html"><span class="sli-date">08-27</span><span class="sli-title">一个暴利行业~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-08-26.html"><span class="sli-date">08-26</span><span class="sli-title">摸着石头过河~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-08-25.html"><span class="sli-date">08-25</span><span class="sli-title">我的一些阅读和学习方法~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-08-24.html"><span class="sli-date">08-24</span><span class="sli-title">我乃有用之人~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-08-22.html"><span class="sli-date">08-22</span><span class="sli-title">一个善意的提醒~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-08-20.html"><span class="sli-date">08-20</span><span class="sli-title">一场对赌~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-08-17.html"><span class="sli-date">08-17</span><span class="sli-title">全面拥抱未来~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-08-07.html"><span class="sli-date">08-07</span><span class="sli-title">无路可退~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-08-04.html"><span class="sli-date">08-04</span><span class="sli-title">它们仿佛从未来过~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-08-01.html"><span class="sli-date">08-01</span><span class="sli-title">有个事需要注意一下~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-07-30.html"><span class="sli-date">07-30</span><span class="sli-title">拐点可能出现了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-07-29.html"><span class="sli-date">07-29</span><span class="sli-title">价格回到十年前~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-07-28.html"><span class="sli-date">07-28</span><span class="sli-title">有钱人更有钱了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-07-27.html"><span class="sli-date">07-27</span><span class="sli-title">越无知越自信</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-07-24.html"><span class="sli-date">07-24</span><span class="sli-title">漫长的冬夜~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-07-20.html"><span class="sli-date">07-20</span><span class="sli-title">路在何方？</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-07-03.html"><span class="sli-date">07-03</span><span class="sli-title">跌得脸都绿了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-06-30.html"><span class="sli-date">06-30</span><span class="sli-title">没有标题，随手写写</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-06-26.html"><span class="sli-date">06-26</span><span class="sli-title">好事似乎要发生了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-06-21.html"><span class="sli-date">06-21</span><span class="sli-title">新的选择~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-06-16.html"><span class="sli-date">06-16</span><span class="sli-title">光着屁股坐水晶~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-06-15.html"><span class="sli-date">06-15</span><span class="sli-title">呼啸而去~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-06-11.html"><span class="sli-date">06-11</span><span class="sli-title">越过那片海~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-06-06.html"><span class="sli-date">06-06</span><span class="sli-title">世界杯魔咒~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-06-01.html"><span class="sli-date">06-01</span><span class="sli-title">一次成功的智商税~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-05-28.html"><span class="sli-date">05-28</span><span class="sli-title">似曾相识~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-05-27.html"><span class="sli-date">05-27</span><span class="sli-title">韭菜的自我修养~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-05-26.html"><span class="sli-date">05-26</span><span class="sli-title">拥有对自己命运的掌控权~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-05-25.html"><span class="sli-date">05-25</span><span class="sli-title">山鸟与鱼不同路~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-05-24.html"><span class="sli-date">05-24</span><span class="sli-title">该来的终于来了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-05-23.html"><span class="sli-date">05-23</span><span class="sli-title">有些话只能点到为止~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-05-22.html"><span class="sli-date">05-22</span><span class="sli-title">致命的诱惑~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-05-20.html"><span class="sli-date">05-20</span><span class="sli-title">临行前最后的告别~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-05-18.html"><span class="sli-date">05-18</span><span class="sli-title">一代人的故事结束了</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-05-17.html"><span class="sli-date">05-17</span><span class="sli-title">量体裁衣，如鱼得水~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-05-16.html"><span class="sli-date">05-16</span><span class="sli-title">来者犹可追~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-05-15.html"><span class="sli-date">05-15</span><span class="sli-title">一口老血喷出来~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-05-13.html"><span class="sli-date">05-13</span><span class="sli-title">欲望都没有了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-05-12.html"><span class="sli-date">05-12</span><span class="sli-title">等一个进场机会~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-05-11.html"><span class="sli-date">05-11</span><span class="sli-title">别慌，惜命有方</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-05-09.html"><span class="sli-date">05-09</span><span class="sli-title">有所爱，无所畏~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-05-08.html"><span class="sli-date">05-08</span><span class="sli-title">真会玩~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-05-07.html"><span class="sli-date">05-07</span><span class="sli-title">看见童话~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-05-06.html"><span class="sli-date">05-06</span><span class="sli-title">不知野望落何处~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-05-05.html"><span class="sli-date">05-05</span><span class="sli-title">这里的战场静悄悄~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-05-04.html"><span class="sli-date">05-04</span><span class="sli-title">转身，走向新的起点~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-04-30.html"><span class="sli-date">04-30</span><span class="sli-title">你大爷还是你大爷~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-04-29.html"><span class="sli-date">04-29</span><span class="sli-title">当他们不再期待跃龙门~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-04-27.html"><span class="sli-date">04-27</span><span class="sli-title">人生后半场~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-04-26.html"><span class="sli-date">04-26</span><span class="sli-title">好时光一去不返~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-04-23.html"><span class="sli-date">04-23</span><span class="sli-title">一个都不能少~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-04-17.html"><span class="sli-date">04-17</span><span class="sli-title">从娃娃抓起~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-04-16.html"><span class="sli-date">04-16</span><span class="sli-title">一个漫长的故事翻篇了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-04-15.html"><span class="sli-date">04-15</span><span class="sli-title">脱掉衣冠楚楚的衣服~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-04-14.html"><span class="sli-date">04-14</span><span class="sli-title">才刚刚开始~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-04-13.html"><span class="sli-date">04-13</span><span class="sli-title">上岸不提船上事~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-04-12.html"><span class="sli-date">04-12</span><span class="sli-title">开始一个新阶段~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-04-10.html"><span class="sli-date">04-10</span><span class="sli-title">六年之后再回首~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-04-08.html"><span class="sli-date">04-08</span><span class="sli-title">最伟大的交易员~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-04-07.html"><span class="sli-date">04-07</span><span class="sli-title">美股现在挺无聊的，常常开盘是红的，你还以</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-03-31.html"><span class="sli-date">03-31</span><span class="sli-title">美股继续下跌，我满心欢喜，按照原计划的既</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-03-30.html"><span class="sli-date">03-30</span><span class="sli-title">钱是这么赚来的~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-03-27.html"><span class="sli-date">03-27</span><span class="sli-title">都是赔光的命~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-03-25.html"><span class="sli-date">03-25</span><span class="sli-title">风流总被雨打风吹去~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-03-23.html"><span class="sli-date">03-23</span><span class="sli-title">风继续吹~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-03-21.html"><span class="sli-date">03-21</span><span class="sli-title">开始抄底了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-03-18.html"><span class="sli-date">03-18</span><span class="sli-title">最好的下一步~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-03-15.html"><span class="sli-date">03-15</span><span class="sli-title">富人别玩命~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-03-02.html"><span class="sli-date">03-02</span><span class="sli-title">我要休息一段时间了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-03-01.html"><span class="sli-date">03-01</span><span class="sli-title">终于还是来了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-02-25.html"><span class="sli-date">02-25</span><span class="sli-title">你看我还有机会吗？</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-02-22.html"><span class="sli-date">02-22</span><span class="sli-title">终将毫无波澜~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-02-21.html"><span class="sli-date">02-21</span><span class="sli-title">不经意间错过~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-02-20.html"><span class="sli-date">02-20</span><span class="sli-title">早上孩子们在农场里玩，老大带着老三去水边</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-02-18.html"><span class="sli-date">02-18</span><span class="sli-title">“出海”已成趋势，对企业和中高净值群体来</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-02-16.html"><span class="sli-date">02-16</span><span class="sli-title">美股这段时间很震荡，但防守型资产普遍上涨</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-02-08.html"><span class="sli-date">02-08</span><span class="sli-title">我最成功的投资~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-02-06.html"><span class="sli-date">02-06</span><span class="sli-title">美股崩了个大的，截止目前，纳指100暴跌</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-02-05.html"><span class="sli-date">02-05</span><span class="sli-title">终于还是崩了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-02-02.html"><span class="sli-date">02-02</span><span class="sli-title">防范于未然~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-02-01.html"><span class="sli-date">02-01</span><span class="sli-title">加密货币也爆跌，大饼这两天跌了10%+，</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-01-31.html"><span class="sli-date">01-31</span><span class="sli-title">黄金和白银大跌，跌得挺好的，前天提示过风</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-01-30.html"><span class="sli-date">01-30</span><span class="sli-title">这样赚钱，有点意思~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-01-29.html"><span class="sli-date">01-29</span><span class="sli-title">冰火两重天，真香~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-01-28.html"><span class="sli-date">01-28</span><span class="sli-title">一笑已经风云过~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-01-27.html"><span class="sli-date">01-27</span><span class="sli-title">被人讨厌不是缺点，想被所有人喜欢才是有毛</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-01-23.html"><span class="sli-date">01-23</span><span class="sli-title">又被毒打得骂骂咧咧~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-01-22.html"><span class="sli-date">01-22</span><span class="sli-title">没文化真可怕~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-01-21.html"><span class="sli-date">01-21</span><span class="sli-title">这生意，开了台印钞机~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-01-20.html"><span class="sli-date">01-20</span><span class="sli-title">天降喜讯~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-01-19.html"><span class="sli-date">01-19</span><span class="sli-title">能坚持一两件事就足够了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-01-16.html"><span class="sli-date">01-16</span><span class="sli-title">他们都没做错什么~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-01-15.html"><span class="sli-date">01-15</span><span class="sli-title">风雨骤急，驶向下一站~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-01-14.html"><span class="sli-date">01-14</span><span class="sli-title">狂飙之后~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-01-12.html"><span class="sli-date">01-12</span><span class="sli-title">走入风暴眼～</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-01-02.html"><span class="sli-date">01-02</span><span class="sli-title">最后的悬念~</span></a><a class="sl-item sl-out" href="jinjiancheng-2026-01-01.html"><span class="sli-date">01-01</span><span class="sli-title">我的2025年~</span></a></div></div><div class="sl-year"><span class="sl-y-btn">2025<span>190 篇</span></span><div class="sl-items"><a class="sl-item sl-out" href="jinjiancheng-2025-12-31.html"><span class="sli-date">12-31</span><span class="sli-title">开启新篇章~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-12-24.html"><span class="sli-date">12-24</span><span class="sli-title">这两天在新加坡走了走，跟一些老朋友碰面，</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-12-21.html"><span class="sli-date">12-21</span><span class="sli-title">很多所谓的大V和基金经理</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-12-19.html"><span class="sli-date">12-19</span><span class="sli-title">一场漫长的告别~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-12-18.html"><span class="sli-date">12-18</span><span class="sli-title">好草就得回头吃~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-12-16.html"><span class="sli-date">12-16</span><span class="sli-title">迷途不知返～</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-12-12.html"><span class="sli-date">12-12</span><span class="sli-title">触摸未来~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-12-11.html"><span class="sli-date">12-11</span><span class="sli-title">无数被改变的命运~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-12-08.html"><span class="sli-date">12-08</span><span class="sli-title">我们不能再摔倒了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-12-05.html"><span class="sli-date">12-05</span><span class="sli-title">好时光一去不复返~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-12-04.html"><span class="sli-date">12-04</span><span class="sli-title">又被举报了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-12-02.html"><span class="sli-date">12-02</span><span class="sli-title">为未来撒下种子~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-11-27.html"><span class="sli-date">11-27</span><span class="sli-title">做自己的女娲~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-11-26.html"><span class="sli-date">11-26</span><span class="sli-title">调仓，长梦已醒~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-11-25.html"><span class="sli-date">11-25</span><span class="sli-title">美股大涨，标普500上涨1.55%，纳指</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-11-24.html"><span class="sli-date">11-24</span><span class="sli-title">未来并非我所能见~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-11-21-2.html"><span class="sli-date">11-21</span><span class="sli-title">这一波市场大跌，之前已经写过，重点会在1</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-11-21.html"><span class="sli-date">11-21</span><span class="sli-title">账户蹦起了迪~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-11-19.html"><span class="sli-date">11-19</span><span class="sli-title">难以避免的坠落~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-11-18.html"><span class="sli-date">11-18</span><span class="sli-title">岁月如刀，斩天骄~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-11-16.html"><span class="sli-date">11-16</span><span class="sli-title">巨佬第二次抬轿~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-11-15.html"><span class="sli-date">11-15</span><span class="sli-title">币圈又是“血流成河”的惨烈走势:大饼跌至</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-11-14.html"><span class="sli-date">11-14</span><span class="sli-title">美股暴跌，纳指下跌2.29%，标普500</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-11-11.html"><span class="sli-date">11-11</span><span class="sli-title">最后的精髓~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-11-10.html"><span class="sli-date">11-10</span><span class="sli-title">强得悄无声息~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-11-09.html"><span class="sli-date">11-09</span><span class="sli-title">最近一期的广子（应读者要求那期保险），收益我还是和过往一样，都捐赠给腾讯公益中那些更需要的人</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-11-08.html"><span class="sli-date">11-08</span><span class="sli-title">过去20小时，对币圈的有些人来说，堪称煎</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-11-07.html"><span class="sli-date">11-07</span><span class="sli-title">美股大跌，纳指跌1.9%，标普500跌1</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-11-06.html"><span class="sli-date">11-06</span><span class="sli-title">去了一趟英伟达总部~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-11-04-2.html"><span class="sli-date">11-04</span><span class="sli-title">终于还是来了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-11-04.html"><span class="sli-date">11-04</span><span class="sli-title">一去不复返~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-11-03.html"><span class="sli-date">11-03</span><span class="sli-title">此刻心定~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-11-01.html"><span class="sli-date">11-01</span><span class="sli-title">写了一段很重要的评论/看法，审核无法通过</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-10-31.html"><span class="sli-date">10-31</span><span class="sli-title">暴跌终于来了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-10-30.html"><span class="sli-date">10-30</span><span class="sli-title">造富神话~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-10-29.html"><span class="sli-date">10-29</span><span class="sli-title">睡后收入~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-10-28.html"><span class="sli-date">10-28</span><span class="sli-title">备胎转正~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-10-27.html"><span class="sli-date">10-27</span><span class="sli-title">钱多得无处可去~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-10-23.html"><span class="sli-date">10-23</span><span class="sli-title">在“底层互掐、中产内卷、富人联姻”现象非</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-10-22.html"><span class="sli-date">10-22</span><span class="sli-title">我们也该向前看了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-10-21.html"><span class="sli-date">10-21</span><span class="sli-title">不必再等旧人归~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-10-20.html"><span class="sli-date">10-20</span><span class="sli-title">我的生存之道~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-10-17.html"><span class="sli-date">10-17</span><span class="sli-title">当红炸子鸡~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-10-16.html"><span class="sli-date">10-16</span><span class="sli-title">笑渐不闻声渐悄~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-10-15.html"><span class="sli-date">10-15</span><span class="sli-title">惊涛之后，开始筑堤~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-10-14.html"><span class="sli-date">10-14</span><span class="sli-title">一切自有答案~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-10-11.html"><span class="sli-date">10-11</span><span class="sli-title">美股大暴跌，纳指跌了3.56%，标普50</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-10-10.html"><span class="sli-date">10-10</span><span class="sli-title">一切才刚刚开始~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-10-09.html"><span class="sli-date">10-09</span><span class="sli-title">涨瞎了双眼~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-10-08.html"><span class="sli-date">10-08</span><span class="sli-title">日本2025年第二位诺奖得主诞生:日本著</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-10-07.html"><span class="sli-date">10-07</span><span class="sli-title">日经225这几天涨麻了，这是资本市场对新</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-10-06.html"><span class="sli-date">10-06</span><span class="sli-title">AMD大涨37.5%，得益于它与Open</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-10-05.html"><span class="sli-date">10-05</span><span class="sli-title">之前写过我喜欢买的个股分为两类: 改变</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-10-03.html"><span class="sli-date">10-03</span><span class="sli-title">英伟达190减仓5%顺利触发，后续还有1</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-10-02.html"><span class="sli-date">10-02</span><span class="sli-title">美股继续上涨，强势得一塌糊涂。 随着这段</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-10-01.html"><span class="sli-date">10-01</span><span class="sli-title">赚钱有多难？</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-09-30.html"><span class="sli-date">09-30</span><span class="sli-title">变化正在发生~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-09-25.html"><span class="sli-date">09-25</span><span class="sli-title">发财是一场意外~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-09-23.html"><span class="sli-date">09-23</span><span class="sli-title">灰烬深处有余温~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-09-22.html"><span class="sli-date">09-22</span><span class="sli-title">我所见到的未来~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-09-16.html"><span class="sli-date">09-16</span><span class="sli-title">白马穿过至暗时刻~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-09-15.html"><span class="sli-date">09-15</span><span class="sli-title">你所不知道的…</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-09-12.html"><span class="sli-date">09-12</span><span class="sli-title">人生短短急个球~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-09-10.html"><span class="sli-date">09-10</span><span class="sli-title">这一路的颠沛流离~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-09-09-2.html"><span class="sli-date">09-09</span><span class="sli-title">拨开云雾~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-09-09.html"><span class="sli-date">09-09</span><span class="sli-title">大跃进时代~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-09-08.html"><span class="sli-date">09-08</span><span class="sli-title">向水深处走去~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-09-04.html"><span class="sli-date">09-04</span><span class="sli-title">意外的收获~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-09-03.html"><span class="sli-date">09-03</span><span class="sli-title">答案在风中飘扬~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-08-28.html"><span class="sli-date">08-28</span><span class="sli-title">狂飙的印钞机~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-08-26.html"><span class="sli-date">08-26</span><span class="sli-title">通道又断了一条~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-08-25.html"><span class="sli-date">08-25</span><span class="sli-title">妙不可言~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-08-15.html"><span class="sli-date">08-15</span><span class="sli-title">巴菲特出手了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-08-14.html"><span class="sli-date">08-14</span><span class="sli-title">你看不见的世界~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-08-11.html"><span class="sli-date">08-11</span><span class="sli-title">保留了一点幸运~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-08-07.html"><span class="sli-date">08-07</span><span class="sli-title">掀开幕布的一角~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-08-06.html"><span class="sli-date">08-06</span><span class="sli-title">想成为那样的人~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-08-01.html"><span class="sli-date">08-01</span><span class="sli-title">世界已经永远改变了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-07-31.html"><span class="sli-date">07-31</span><span class="sli-title">如期而至~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-07-22.html"><span class="sli-date">07-22</span><span class="sli-title">让我再看你一眼~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-07-20.html"><span class="sli-date">07-20</span><span class="sli-title">时光里的灰烬~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-07-16.html"><span class="sli-date">07-16</span><span class="sli-title">活在欲望之外~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-07-14.html"><span class="sli-date">07-14</span><span class="sli-title">听见未来的回响~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-07-09.html"><span class="sli-date">07-09</span><span class="sli-title">建立自己的城邦~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-07-03.html"><span class="sli-date">07-03</span><span class="sli-title">终局之战到来~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-06-29.html"><span class="sli-date">06-29</span><span class="sli-title">这些天筹备去欧洲旅行的事，基本上不会有更</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-06-27.html"><span class="sli-date">06-27</span><span class="sli-title">离开一段时间~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-06-26.html"><span class="sli-date">06-26</span><span class="sli-title">创历史新高了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-06-25.html"><span class="sli-date">06-25</span><span class="sli-title">摸着石头过河~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-06-24.html"><span class="sli-date">06-24</span><span class="sli-title">没有标题~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-06-23.html"><span class="sli-date">06-23</span><span class="sli-title">硝烟从未散尽~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-06-20-2.html"><span class="sli-date">06-20</span><span class="sli-title">持久才是最难的~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-06-20.html"><span class="sli-date">06-20</span><span class="sli-title">一切尽在不言中~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-06-19.html"><span class="sli-date">06-19</span><span class="sli-title">一段漫长的旅程~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-06-17.html"><span class="sli-date">06-17</span><span class="sli-title">回不去的世界~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-06-16.html"><span class="sli-date">06-16</span><span class="sli-title">再回首~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-06-14.html"><span class="sli-date">06-14</span><span class="sli-title">这篇你不看就亏了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-06-13.html"><span class="sli-date">06-13</span><span class="sli-title">这个时代的“家常菜”~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-06-12.html"><span class="sli-date">06-12</span><span class="sli-title">找到属于自己的节奏~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-06-11.html"><span class="sli-date">06-11</span><span class="sli-title">有钱人没有傻瓜~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-06-10.html"><span class="sli-date">06-10</span><span class="sli-title">失而复得~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-06-07.html"><span class="sli-date">06-07</span><span class="sli-title">做一个测试~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-06-06.html"><span class="sli-date">06-06</span><span class="sli-title">最后的体面~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-06-05.html"><span class="sli-date">06-05</span><span class="sli-title">只不过从头再来~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-06-04.html"><span class="sli-date">06-04</span><span class="sli-title">大势将至，未来已来~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-05-31.html"><span class="sli-date">05-31</span><span class="sli-title">人对了，事就对了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-05-30.html"><span class="sli-date">05-30</span><span class="sli-title">成为另外一种人~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-05-29.html"><span class="sli-date">05-29</span><span class="sli-title">重回巅峰~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-05-28.html"><span class="sli-date">05-28</span><span class="sli-title">改变不了潮水的方向~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-05-27.html"><span class="sli-date">05-27</span><span class="sli-title">可以迷茫，不要迷路</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-05-23.html"><span class="sli-date">05-23</span><span class="sli-title">别急，你还没到巅峰期~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-05-21.html"><span class="sli-date">05-21</span><span class="sli-title">让奇迹发生~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-05-19-2.html"><span class="sli-date">05-19</span><span class="sli-title">对抗时间的最优解~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-05-19.html"><span class="sli-date">05-19</span><span class="sli-title">不完美的回答（4）~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-05-15.html"><span class="sli-date">05-15</span><span class="sli-title">大炮又支愣起来了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-05-14.html"><span class="sli-date">05-14</span><span class="sli-title">那些显而易见的蠢事~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-05-13.html"><span class="sli-date">05-13</span><span class="sli-title">赚钱的伦理问题~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-05-12.html"><span class="sli-date">05-12</span><span class="sli-title">平静应对…</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-05-08.html"><span class="sli-date">05-08</span><span class="sli-title">冲击会非常大~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-05-07-2.html"><span class="sli-date">05-07</span><span class="sli-title">往大风吹的方向去~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-05-07.html"><span class="sli-date">05-07</span><span class="sli-title">不完美的回答（3）~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-05-03.html"><span class="sli-date">05-03</span><span class="sli-title">一切都是崭新的~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-05-02.html"><span class="sli-date">05-02</span><span class="sli-title">被束缚在经验里~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-05-01.html"><span class="sli-date">05-01</span><span class="sli-title">一切并没有回到原点~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-04-30.html"><span class="sli-date">04-30</span><span class="sli-title">没有标准答案~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-04-28.html"><span class="sli-date">04-28</span><span class="sli-title">请照顾好你的船~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-04-25.html"><span class="sli-date">04-25</span><span class="sli-title">看不懂的世界~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-04-15.html"><span class="sli-date">04-15</span><span class="sli-title">不要被短期波动裹挟~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-04-14.html"><span class="sli-date">04-14</span><span class="sli-title">不要浪费每一次危机~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-04-11.html"><span class="sli-date">04-11</span><span class="sli-title">踏上孤独的旅程~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-04-10.html"><span class="sli-date">04-10</span><span class="sli-title">一觉醒来发财了…</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-04-09-2.html"><span class="sli-date">04-09</span><span class="sli-title">终有一天等到你~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-04-09.html"><span class="sli-date">04-09</span><span class="sli-title">不完美的回答（2）~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-04-08.html"><span class="sli-date">04-08</span><span class="sli-title">越无知越自信~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-04-07-2.html"><span class="sli-date">04-07</span><span class="sli-title">不完美的回答（1）~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-04-07.html"><span class="sli-date">04-07</span><span class="sli-title">上了深刻的一课~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-04-05.html"><span class="sli-date">04-05</span><span class="sli-title">拍马赶到~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-04-04-2.html"><span class="sli-date">04-04</span><span class="sli-title">开小灶~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-04-04.html"><span class="sli-date">04-04</span><span class="sli-title">大暴跌？就这？？~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-04-03.html"><span class="sli-date">04-03</span><span class="sli-title">风暴来袭~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-04-01.html"><span class="sli-date">04-01</span><span class="sli-title">新的开始~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-03-31.html"><span class="sli-date">03-31</span><span class="sli-title">该来的终于来了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-03-29.html"><span class="sli-date">03-29</span><span class="sli-title">隧道的尽头~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-03-26.html"><span class="sli-date">03-26</span><span class="sli-title">大跌怎么办？</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-03-25.html"><span class="sli-date">03-25</span><span class="sli-title">拥抱变化~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-03-24.html"><span class="sli-date">03-24</span><span class="sli-title">未来如洪流~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-03-20.html"><span class="sli-date">03-20</span><span class="sli-title">选择比努力重要~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-03-19.html"><span class="sli-date">03-19</span><span class="sli-title">悬着的心终于放下了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-03-17.html"><span class="sli-date">03-17</span><span class="sli-title">那些我消失以后的日子~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-03-15.html"><span class="sli-date">03-15</span><span class="sli-title">一切都是最好的安排~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-03-14.html"><span class="sli-date">03-14</span><span class="sli-title">转眼又是一年~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-03-13.html"><span class="sli-date">03-13</span><span class="sli-title">写在春天里~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-03-12.html"><span class="sli-date">03-12</span><span class="sli-title">跃出水面看前路~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-03-11.html"><span class="sli-date">03-11</span><span class="sli-title">抄底，刚刚开始~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-03-10.html"><span class="sli-date">03-10</span><span class="sli-title">让一部分人更富一些~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-03-07.html"><span class="sli-date">03-07</span><span class="sli-title">何日君再来~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-03-05.html"><span class="sli-date">03-05</span><span class="sli-title">离钱最近的地方~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-03-04.html"><span class="sli-date">03-04</span><span class="sli-title">被举报了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-03-03.html"><span class="sli-date">03-03</span><span class="sli-title">有些话只能点到为止~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-03-02.html"><span class="sli-date">03-02</span><span class="sli-title">终于尘埃落定~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-02-28.html"><span class="sli-date">02-28</span><span class="sli-title">特朗普风暴~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-02-27.html"><span class="sli-date">02-27</span><span class="sli-title">走在薄冰上过河~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-02-26.html"><span class="sli-date">02-26</span><span class="sli-title">“保姆级教程”~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-02-25.html"><span class="sli-date">02-25</span><span class="sli-title">“宇宙最重要财报”~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-02-24.html"><span class="sli-date">02-24</span><span class="sli-title">他们都回来了？</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-02-21.html"><span class="sli-date">02-21</span><span class="sli-title">普通人的妙笔~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-02-17.html"><span class="sli-date">02-17</span><span class="sli-title">路边的狗听了都遗憾~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-02-14.html"><span class="sli-date">02-14</span><span class="sli-title">经历本身就是答案~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-02-10.html"><span class="sli-date">02-10</span><span class="sli-title">看看你周围那些人~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-02-09.html"><span class="sli-date">02-09</span><span class="sli-title">走向深水区~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-02-07.html"><span class="sli-date">02-07</span><span class="sli-title">压力还要持续十几年~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-02-05.html"><span class="sli-date">02-05</span><span class="sli-title">机会点来了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-02-04.html"><span class="sli-date">02-04</span><span class="sli-title">戏剧性的一幕~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-02-03.html"><span class="sli-date">02-03</span><span class="sli-title">真正的财神~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-01-29.html"><span class="sli-date">01-29</span><span class="sli-title">想对你们说的一些话</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-01-28.html"><span class="sli-date">01-28</span><span class="sli-title">神话破灭？</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-01-27.html"><span class="sli-date">01-27</span><span class="sli-title">即将到来的风险~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-01-23.html"><span class="sli-date">01-23</span><span class="sli-title">一分钱都赚不到了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-01-22.html"><span class="sli-date">01-22</span><span class="sli-title">满城都是投机者~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-01-21.html"><span class="sli-date">01-21</span><span class="sli-title">坚持自己的眼光~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-01-17.html"><span class="sli-date">01-17</span><span class="sli-title">我落袋为安了，舒服~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-01-16.html"><span class="sli-date">01-16</span><span class="sli-title">我后面的打算~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-01-15.html"><span class="sli-date">01-15</span><span class="sli-title">准备迎接风暴吧~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-01-14.html"><span class="sli-date">01-14</span><span class="sli-title">全村人的希望~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-01-10.html"><span class="sli-date">01-10</span><span class="sli-title">不太聪明的人~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-01-09.html"><span class="sli-date">01-09</span><span class="sli-title">心无旁骛~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-01-08.html"><span class="sli-date">01-08</span><span class="sli-title">2025年搞钱指南~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-01-07.html"><span class="sli-date">01-07</span><span class="sli-title">主力回来了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-01-06.html"><span class="sli-date">01-06</span><span class="sli-title">提前布局~</span></a><a class="sl-item sl-out" href="jinjiancheng-2025-01-02.html"><span class="sli-date">01-02</span><span class="sli-title">新的时间开始了~</span></a></div></div><div class="sl-year"><span class="sl-y-btn">2024<span>125 篇</span></span><div class="sl-items"><a class="sl-item sl-out" href="jinjiancheng-2024-12-29.html"><span class="sli-date">12-29</span><span class="sli-title">2025年的投资展望~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-12-26.html"><span class="sli-date">12-26</span><span class="sli-title">我的2024年度~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-12-24.html"><span class="sli-date">12-24</span><span class="sli-title">赚钱的秘诀~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-12-23.html"><span class="sli-date">12-23</span><span class="sli-title">趋势越来越明显~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-12-20.html"><span class="sli-date">12-20</span><span class="sli-title">一定要扛下去~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-12-19.html"><span class="sli-date">12-19</span><span class="sli-title">倒车接人~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-12-18.html"><span class="sli-date">12-18</span><span class="sli-title">梦回2008~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-12-16.html"><span class="sli-date">12-16</span><span class="sli-title">跃向未来~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-12-13.html"><span class="sli-date">12-13</span><span class="sli-title">贤者时刻~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-12-12.html"><span class="sli-date">12-12</span><span class="sli-title">哎哟，我去！失算了…</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-12-11.html"><span class="sli-date">12-11</span><span class="sli-title">草根的牛市~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-12-10.html"><span class="sli-date">12-10</span><span class="sli-title">大水漫灌？</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-12-09.html"><span class="sli-date">12-09</span><span class="sli-title">我计划落袋为安了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-12-08.html"><span class="sli-date">12-08</span><span class="sli-title">我最看重的三个点~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-12-06.html"><span class="sli-date">12-06</span><span class="sli-title">坐了一回过山车~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-12-05.html"><span class="sli-date">12-05</span><span class="sli-title">等一个上场机会~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-12-04.html"><span class="sli-date">12-04</span><span class="sli-title">穿过冬天~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-12-03.html"><span class="sli-date">12-03</span><span class="sli-title">制服的诱惑~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-11-30.html"><span class="sli-date">11-30</span><span class="sli-title">再也回不去~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-11-27.html"><span class="sli-date">11-27</span><span class="sli-title">如风中年~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-11-25.html"><span class="sli-date">11-25</span><span class="sli-title">尽所能，敬所不能~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-11-23.html"><span class="sli-date">11-23</span><span class="sli-title">蛮重要的事（可能会被盾）</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-11-22.html"><span class="sli-date">11-22</span><span class="sli-title">这钱，太烫手了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-11-21.html"><span class="sli-date">11-21</span><span class="sli-title">走过风暴海~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-11-20.html"><span class="sli-date">11-20</span><span class="sli-title">涛声依旧~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-11-19.html"><span class="sli-date">11-19</span><span class="sli-title">勒紧裤腰带~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-11-18.html"><span class="sli-date">11-18</span><span class="sli-title">大干一场~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-11-16.html"><span class="sli-date">11-16</span><span class="sli-title">难比登天~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-11-15.html"><span class="sli-date">11-15</span><span class="sli-title">废物，又跪了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-11-14.html"><span class="sli-date">11-14</span><span class="sli-title">我抄！</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-11-13.html"><span class="sli-date">11-13</span><span class="sli-title">转眼二十年~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-11-12.html"><span class="sli-date">11-12</span><span class="sli-title">一切还是老样子~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-11-11.html"><span class="sli-date">11-11</span><span class="sli-title">创造新历史~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-11-09.html"><span class="sli-date">11-09</span><span class="sli-title">一年将尽~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-11-08.html"><span class="sli-date">11-08</span><span class="sli-title">很重要的一些调整~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-11-07.html"><span class="sli-date">11-07</span><span class="sli-title">狂风暴雨地涨~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-11-05.html"><span class="sli-date">11-05</span><span class="sli-title">梦醒了～</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-11-04.html"><span class="sli-date">11-04</span><span class="sli-title">多数人都是血亏的…</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-11-01.html"><span class="sli-date">11-01</span><span class="sli-title">他回来了，怎么办？</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-10-31.html"><span class="sli-date">10-31</span><span class="sli-title">在十月的最后一天～</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-10-30.html"><span class="sli-date">10-30</span><span class="sli-title">更辽阔的星辰大海～</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-10-29.html"><span class="sli-date">10-29</span><span class="sli-title">这有点东西啊</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-10-28.html"><span class="sli-date">10-28</span><span class="sli-title">来不及想标题了～</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-10-25.html"><span class="sli-date">10-25</span><span class="sli-title">熬到头了？</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-10-24.html"><span class="sli-date">10-24</span><span class="sli-title">套利机会～</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-10-23.html"><span class="sli-date">10-23</span><span class="sli-title">最平静的结局～</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-10-22.html"><span class="sli-date">10-22</span><span class="sli-title">寻找下一张船票～</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-10-21.html"><span class="sli-date">10-21</span><span class="sli-title">错的是全世界～</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-10-18.html"><span class="sli-date">10-18</span><span class="sli-title">商量一件事~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-10-17.html"><span class="sli-date">10-17</span><span class="sli-title">赚钱如流水～</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-10-16.html"><span class="sli-date">10-16</span><span class="sli-title">通道正逐渐收紧~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-10-15.html"><span class="sli-date">10-15</span><span class="sli-title">把自己安放妥当～</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-10-14.html"><span class="sli-date">10-14</span><span class="sli-title">人到中年做“减法”～</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-10-11.html"><span class="sli-date">10-11</span><span class="sli-title">顺着麦穗找麦田~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-10-10.html"><span class="sli-date">10-10</span><span class="sli-title">不为此刻所困~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-10-09.html"><span class="sli-date">10-09</span><span class="sli-title">激流缓退~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-10-08.html"><span class="sli-date">10-08</span><span class="sli-title">接下去怎么做？</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-10-07.html"><span class="sli-date">10-07</span><span class="sli-title">无话可说～</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-10-03.html"><span class="sli-date">10-03</span><span class="sli-title">最危险的时刻～</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-10-02.html"><span class="sli-date">10-02</span><span class="sli-title">转折点～</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-09-30.html"><span class="sli-date">09-30</span><span class="sli-title">疯狂星期一</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-09-29.html"><span class="sli-date">09-29</span><span class="sli-title">下一个风向标？</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-09-28.html"><span class="sli-date">09-28</span><span class="sli-title">老天赏饭吃～</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-09-27.html"><span class="sli-date">09-27</span><span class="sli-title">爱你在心口难开~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-09-26.html"><span class="sli-date">09-26</span><span class="sli-title">勒紧裤腰带~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-09-25.html"><span class="sli-date">09-25</span><span class="sli-title">准备迎接惊涛骇浪~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-09-14.html"><span class="sli-date">09-14</span><span class="sli-title">允许一切发生～</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-09-13.html"><span class="sli-date">09-13</span><span class="sli-title">新的纪元？</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-09-08.html"><span class="sli-date">09-08</span><span class="sli-title">落坨翔子~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-09-07.html"><span class="sli-date">09-07</span><span class="sli-title">抄底，急不得～</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-09-06.html"><span class="sli-date">09-06</span><span class="sli-title">如果有明天～</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-09-05.html"><span class="sli-date">09-05</span><span class="sli-title">心惊肉跳的时刻</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-09-04.html"><span class="sli-date">09-04</span><span class="sli-title">自驱力</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-09-03.html"><span class="sli-date">09-03</span><span class="sli-title">思路打开了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-09-01.html"><span class="sli-date">09-01</span><span class="sli-title">更可怕的泡沫~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-08-30.html"><span class="sli-date">08-30</span><span class="sli-title">全力倚父~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-08-29.html"><span class="sli-date">08-29</span><span class="sli-title">天黑请闭眼</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-08-28.html"><span class="sli-date">08-28</span><span class="sli-title">流水账~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-08-27.html"><span class="sli-date">08-27</span><span class="sli-title">一场大冒险~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-08-26.html"><span class="sli-date">08-26</span><span class="sli-title">“最重要的一周”</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-08-24.html"><span class="sli-date">08-24</span><span class="sli-title">起风了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-08-23.html"><span class="sli-date">08-23</span><span class="sli-title">蛛丝马迹~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-08-21.html"><span class="sli-date">08-21</span><span class="sli-title">钉在历史的耻辱柱上</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-08-20.html"><span class="sli-date">08-20</span><span class="sli-title">未来，我的选项…</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-08-19.html"><span class="sli-date">08-19</span><span class="sli-title">这事不知该不该说</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-08-15.html"><span class="sli-date">08-15</span><span class="sli-title">黎明前的黑暗</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-08-10.html"><span class="sli-date">08-10</span><span class="sli-title">不知老之将至</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-08-07.html"><span class="sli-date">08-07</span><span class="sli-title">时代悄悄变了</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-08-05.html"><span class="sli-date">08-05</span><span class="sli-title">用自己的眼睛看世界</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-08-01.html"><span class="sli-date">08-01</span><span class="sli-title">如履薄冰～</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-06-27.html"><span class="sli-date">06-27</span><span class="sli-title">一切都是取舍</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-06-24.html"><span class="sli-date">06-24</span><span class="sli-title">旧事重提</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-06-23.html"><span class="sli-date">06-23</span><span class="sli-title">认真解释一下这件事</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-06-21.html"><span class="sli-date">06-21</span><span class="sli-title">问题与答复</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-06-20.html"><span class="sli-date">06-20</span><span class="sli-title">穿过冬天～</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-06-18.html"><span class="sli-date">06-18</span><span class="sli-title">欲说还休</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-06-16.html"><span class="sli-date">06-16</span><span class="sli-title">埋在无人问津处</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-06-13.html"><span class="sli-date">06-13</span><span class="sli-title">沸水煮青蛙</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-06-07.html"><span class="sli-date">06-07</span><span class="sli-title">习惯性跑题</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-06-05.html"><span class="sli-date">06-05</span><span class="sli-title">写点旅行感受～</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-06-03.html"><span class="sli-date">06-03</span><span class="sli-title">席地而坐～</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-05-24.html"><span class="sli-date">05-24</span><span class="sli-title">拒绝新闻的生活</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-05-20.html"><span class="sli-date">05-20</span><span class="sli-title">一般从来不一般</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-05-16.html"><span class="sli-date">05-16</span><span class="sli-title">放大招～</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-05-05.html"><span class="sli-date">05-05</span><span class="sli-title">一切都是假象</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-05-03.html"><span class="sli-date">05-03</span><span class="sli-title">机会～</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-05-01.html"><span class="sli-date">05-01</span><span class="sli-title">信息茧房</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-04-30.html"><span class="sli-date">04-30</span><span class="sli-title">无题</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-04-29.html"><span class="sli-date">04-29</span><span class="sli-title">一些零碎的想法</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-04-28.html"><span class="sli-date">04-28</span><span class="sli-title">周末唠唠嗑</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-04-25.html"><span class="sli-date">04-25</span><span class="sli-title">路径依赖~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-04-24.html"><span class="sli-date">04-24</span><span class="sli-title">摊上这样的孩子~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-04-21.html"><span class="sli-date">04-21</span><span class="sli-title">两周年～</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-04-09.html"><span class="sli-date">04-09</span><span class="sli-title">守住基本盘和“压舱石”</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-04-08.html"><span class="sli-date">04-08</span><span class="sli-title">前进的方向</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-04-07.html"><span class="sli-date">04-07</span><span class="sli-title">春天的迹象</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-03-11.html"><span class="sli-date">03-11</span><span class="sli-title">熟悉的前奏又响起来了</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-03-05.html"><span class="sli-date">03-05</span><span class="sli-title">瞧，大“骟”人~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-03-01.html"><span class="sli-date">03-01</span><span class="sli-title">说两句心里话</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-02-27.html"><span class="sli-date">02-27</span><span class="sli-title">收钱不手软~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-02-19.html"><span class="sli-date">02-19</span><span class="sli-title">“祖传秘诀”</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-01-22.html"><span class="sli-date">01-22</span><span class="sli-title">“高质量发展”~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-01-20.html"><span class="sli-date">01-20</span><span class="sli-title">紧急撤离~</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-01-11.html"><span class="sli-date">01-11</span><span class="sli-title">祖坟在喷火</span></a><a class="sl-item sl-out" href="jinjiancheng-2024-01-09.html"><span class="sli-date">01-09</span><span class="sli-title">闭嘴~！</span></a></div></div><div class="sl-year"><span class="sl-y-btn">2023<span>46 篇</span></span><div class="sl-items"><a class="sl-item sl-out" href="jinjiancheng-2023-12-28.html"><span class="sli-date">12-28</span><span class="sli-title">算算我今年亏了多少钱？</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-12-20.html"><span class="sli-date">12-20</span><span class="sli-title">变化真大！</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-12-17.html"><span class="sli-date">12-17</span><span class="sli-title">差点被猪拱了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-12-15.html"><span class="sli-date">12-15</span><span class="sli-title">祝你好孕~</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-12-07.html"><span class="sli-date">12-07</span><span class="sli-title">传家宝~</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-11-16.html"><span class="sli-date">11-16</span><span class="sli-title">永不空军！</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-11-14.html"><span class="sli-date">11-14</span><span class="sli-title">上阵父子兵</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-09-20.html"><span class="sli-date">09-20</span><span class="sli-title">搞钱的诱惑</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-09-18.html"><span class="sli-date">09-18</span><span class="sli-title">一声叹息~</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-09-17.html"><span class="sli-date">09-17</span><span class="sli-title">风向标~</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-09-11.html"><span class="sli-date">09-11</span><span class="sli-title">新的搞钱业务~</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-09-07.html"><span class="sli-date">09-07</span><span class="sli-title">让利~</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-09-04.html"><span class="sli-date">09-04</span><span class="sli-title">破圈~</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-09-03.html"><span class="sli-date">09-03</span><span class="sli-title">boom~完犊子</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-09-02.html"><span class="sli-date">09-02</span><span class="sli-title">踩坑~</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-09-01.html"><span class="sli-date">09-01</span><span class="sli-title">职业扛雷~</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-08-31.html"><span class="sli-date">08-31</span><span class="sli-title">大事即将落地~</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-08-25.html"><span class="sli-date">08-25</span><span class="sli-title">一声吼~</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-08-24.html"><span class="sli-date">08-24</span><span class="sli-title">急转直下~</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-08-23.html"><span class="sli-date">08-23</span><span class="sli-title">种地~</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-08-22.html"><span class="sli-date">08-22</span><span class="sli-title">栖息~</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-08-21.html"><span class="sli-date">08-21</span><span class="sli-title">奶~</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-08-20.html"><span class="sli-date">08-20</span><span class="sli-title">低调~</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-08-19.html"><span class="sli-date">08-19</span><span class="sli-title">太费爹了</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-08-18.html"><span class="sli-date">08-18</span><span class="sli-title">“垫”大欺客</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-08-17.html"><span class="sli-date">08-17</span><span class="sli-title">最好的下一步</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-08-16.html"><span class="sli-date">08-16</span><span class="sli-title">推演～</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-08-15.html"><span class="sli-date">08-15</span><span class="sli-title">秘不发丧</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-08-14.html"><span class="sli-date">08-14</span><span class="sli-title">碧桂园还有救吗？</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-08-13.html"><span class="sli-date">08-13</span><span class="sli-title">虚脱了~</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-08-12.html"><span class="sli-date">08-12</span><span class="sli-title">三次创业~</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-08-11.html"><span class="sli-date">08-11</span><span class="sli-title">搞钱~</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-08-10.html"><span class="sli-date">08-10</span><span class="sli-title">吃白食~</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-08-09.html"><span class="sli-date">08-09</span><span class="sli-title">浪里个浪~</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-08-02.html"><span class="sli-date">08-02</span><span class="sli-title">大写的尴尬</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-08-01.html"><span class="sli-date">08-01</span><span class="sli-title">历史性时刻~</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-07-31.html"><span class="sli-date">07-31</span><span class="sli-title">暴揍~</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-07-30.html"><span class="sli-date">07-30</span><span class="sli-title">捂股丰登</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-07-29.html"><span class="sli-date">07-29</span><span class="sli-title">一场游戏</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-07-28.html"><span class="sli-date">07-28</span><span class="sli-title">贼猛！</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-07-26.html"><span class="sli-date">07-26</span><span class="sli-title">转轨~</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-07-25.html"><span class="sli-date">07-25</span><span class="sli-title">双喜临门～</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-07-23.html"><span class="sli-date">07-23</span><span class="sli-title">暴富~</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-07-22.html"><span class="sli-date">07-22</span><span class="sli-title">养猪呢？</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-07-21.html"><span class="sli-date">07-21</span><span class="sli-title">挑刺~</span></a><a class="sl-item sl-out" href="jinjiancheng-2023-07-20.html"><span class="sli-date">07-20</span><span class="sli-title">我的2023</span></a></div></div><div class="sl-year"><span class="sl-y-btn">2022<span>9 篇</span></span><div class="sl-items"><a class="sl-item sl-out" href="jinjiancheng-2022-12-26.html"><span class="sli-date">12-26</span><span class="sli-title">发了点小财</span></a><a class="sl-item sl-out" href="jinjiancheng-2022-11-28.html"><span class="sli-date">11-28</span><span class="sli-title">利好</span></a><a class="sl-item sl-out" href="jinjiancheng-2022-11-11.html"><span class="sli-date">11-11</span><span class="sli-title">天微亮</span></a><a class="sl-item sl-out" href="jinjiancheng-2022-11-10.html"><span class="sli-date">11-10</span><span class="sli-title">预判</span></a><a class="sl-item sl-out" href="jinjiancheng-2022-11-09.html"><span class="sli-date">11-09</span><span class="sli-title">蹦迪~</span></a><a class="sl-item sl-out" href="jinjiancheng-2022-11-08.html"><span class="sli-date">11-08</span><span class="sli-title">狗血~</span></a><a class="sl-item sl-out" href="jinjiancheng-2022-11-07.html"><span class="sli-date">11-07</span><span class="sli-title">挨打天团</span></a><a class="sl-item sl-out" href="jinjiancheng-2022-11-06.html"><span class="sli-date">11-06</span><span class="sli-title">粪坑拾豆</span></a><a class="sl-item sl-out" href="jinjiancheng-2022-11-05.html"><span class="sli-date">11-05</span><span class="sli-title">想不出标题</span></a></div></div></div><button class="sl-expand" id="slExpand">展开全部 519 篇 ▾</button></section>
+  </article>
+</div>
+  <button class="toc-fab" id="tocBtn" aria-label="打开目录"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="14" y2="17"/></svg>目录</button>
+  <div class="toc-mask" id="tocMask"></div>
+  <aside class="toc-panel" id="tocPanel" aria-hidden="true">
+    <div class="toc-head"><h3>目录 <em>《金渐成》519 篇</em></h3><button class="toc-close" id="tocClose" aria-label="关闭">✕</button></div>
+    <div class="toc-search-wrap"><input class="toc-search" id="tocSearch" type="search" placeholder="搜索标题或日期，如：英伟达 / 10-22"></div>
+    <div class="toc-body" id="tocBody"></div>
+    <div class="toc-foot"><span>共 519 篇</span><a href="all.html">馆藏检索 ↗</a></div>
+  </aside>
+  <script id="tocData" type="text/plain" data-ch="jinjiancheng" data-cur="jinjiancheng-2026-12-09.html">2026
+12-09|一念即是命运~|
+12-08|鬼故事又来了~|
+12-07|乡音难改~|
+12-06|又是亏钱的一天~|
+12-04|一生的三道坎~|
+12-02|突如其来的消息~|
+12-01|那些过往的人~|
+11-30|再出发~|
+11-26|又跌得鬼哭狼嚎了？|
+11-24|真刺激~|
+11-23|听，爆仓的声音~|
+11-21|美股血崩了~|
+11-20|肾结石都震出来了~|
+11-18|没有人会来救你~|
+11-16|没有标题~|
+11-13|此刻心定~|
+11-12|跌太狠了，真刺激~|
+11-10|今年的麦子又熟了~|
+11-09|不断让自己变得值钱~|
+11-07|最漫长的一条路~|
+11-06|美股血流成河~|
+11-05|难得夫妻是少年~|
+11-03|把自己安放妥当|
+11-02|等风雨来|
+10-30|竟然梅开二度|
+10-29|似曾相识~|
+10-26|时代可真是个渣男~|
+10-22|新的策略~|
+10-19|一生只需富一次~|
+10-16|贵人不可贱用~|
+10-15|在人潮中~|
+10-13|永远不要买垃圾~|
+10-08|没有风雨躲得过~|
+10-05|肥而不溺~|
+10-03|失而复得~|
+10-02|事与愿违~|
+09-29|不告而别~|
+09-28|抄底亏惨了…|
+09-23|现金流崩了~|
+09-21|埋下一枚坐标~|
+09-17|等下一个春天~|
+09-16|不期而遇~|
+09-12|突发变故~|
+09-11|你未看见的事~|
+09-10|尽早离去~|
+09-08|一无所有~|
+09-07|看见一代人的滔天巨浪~|
+09-02|世上无药可医贫~|
+09-01|最茫然的一代人~|
+08-31|走向何方？|
+08-29|最难的总算过去了~|
+08-28|人对了，事就对了|
+08-27|一个暴利行业~|
+08-26|摸着石头过河~|
+08-25|我的一些阅读和学习方法~|
+08-24|我乃有用之人~|
+08-22|一个善意的提醒~|
+08-20|一场对赌~|
+08-17|全面拥抱未来~|
+08-07|无路可退~|
+08-04|它们仿佛从未来过~|
+08-01|有个事需要注意一下~|
+07-30|拐点可能出现了~|
+07-29|价格回到十年前~|
+07-28|有钱人更有钱了~|
+07-27|越无知越自信|
+07-24|漫长的冬夜~|
+07-20|路在何方？|
+07-03|跌得脸都绿了~|
+06-30|没有标题，随手写写|
+06-26|好事似乎要发生了~|
+06-21|新的选择~|
+06-16|光着屁股坐水晶~|
+06-15|呼啸而去~|
+06-11|越过那片海~|
+06-06|世界杯魔咒~|
+06-01|一次成功的智商税~|
+05-28|似曾相识~|
+05-27|韭菜的自我修养~|
+05-26|拥有对自己命运的掌控权~|
+05-25|山鸟与鱼不同路~|
+05-24|该来的终于来了~|
+05-23|有些话只能点到为止~|
+05-22|致命的诱惑~|
+05-20|临行前最后的告别~|
+05-18|一代人的故事结束了|
+05-17|量体裁衣，如鱼得水~|
+05-16|来者犹可追~|
+05-15|一口老血喷出来~|
+05-13|欲望都没有了~|
+05-12|等一个进场机会~|
+05-11|别慌，惜命有方|
+05-09|有所爱，无所畏~|
+05-08|真会玩~|
+05-07|看见童话~|
+05-06|不知野望落何处~|
+05-05|这里的战场静悄悄~|
+05-04|转身，走向新的起点~|
+04-30|你大爷还是你大爷~|
+04-29|当他们不再期待跃龙门~|
+04-27|人生后半场~|
+04-26|好时光一去不返~|
+04-23|一个都不能少~|
+04-17|从娃娃抓起~|
+04-16|一个漫长的故事翻篇了~|
+04-15|脱掉衣冠楚楚的衣服~|
+04-14|才刚刚开始~|
+04-13|上岸不提船上事~|
+04-12|开始一个新阶段~|
+04-10|六年之后再回首~|
+04-08|最伟大的交易员~|
+04-07|美股现在挺无聊的，常常开盘是红的，你还以|
+03-31|美股继续下跌，我满心欢喜，按照原计划的既|
+03-30|钱是这么赚来的~|
+03-27|都是赔光的命~|
+03-25|风流总被雨打风吹去~|
+03-23|风继续吹~|
+03-21|开始抄底了~|
+03-18|最好的下一步~|
+03-15|富人别玩命~|
+03-02|我要休息一段时间了~|
+03-01|终于还是来了~|
+02-25|你看我还有机会吗？|
+02-22|终将毫无波澜~|
+02-21|不经意间错过~|
+02-20|早上孩子们在农场里玩，老大带着老三去水边|
+02-18|“出海”已成趋势，对企业和中高净值群体来|
+02-16|美股这段时间很震荡，但防守型资产普遍上涨|
+02-08|我最成功的投资~|
+02-06|美股崩了个大的，截止目前，纳指100暴跌|
+02-05|终于还是崩了~|
+02-02|防范于未然~|
+02-01|加密货币也爆跌，大饼这两天跌了10%+，|
+01-31|黄金和白银大跌，跌得挺好的，前天提示过风|
+01-30|这样赚钱，有点意思~|
+01-29|冰火两重天，真香~|
+01-28|一笑已经风云过~|
+01-27|被人讨厌不是缺点，想被所有人喜欢才是有毛|
+01-23|又被毒打得骂骂咧咧~|
+01-22|没文化真可怕~|
+01-21|这生意，开了台印钞机~|
+01-20|天降喜讯~|
+01-19|能坚持一两件事就足够了~|
+01-16|他们都没做错什么~|
+01-15|风雨骤急，驶向下一站~|
+01-14|狂飙之后~|
+01-12|走入风暴眼～|
+01-02|最后的悬念~|
+01-01|我的2025年~|
+2025
+12-31|开启新篇章~|
+12-24|这两天在新加坡走了走，跟一些老朋友碰面，|
+12-21|很多所谓的大V和基金经理|
+12-19|一场漫长的告别~|
+12-18|好草就得回头吃~|
+12-16|迷途不知返～|
+12-12|触摸未来~|
+12-11|无数被改变的命运~|
+12-08|我们不能再摔倒了~|
+12-05|好时光一去不复返~|
+12-04|又被举报了~|
+12-02|为未来撒下种子~|
+11-27|做自己的女娲~|
+11-26|调仓，长梦已醒~|
+11-25|美股大涨，标普500上涨1.55%，纳指|
+11-24|未来并非我所能见~|
+11-21|这一波市场大跌，之前已经写过，重点会在1|2
+11-21|账户蹦起了迪~|
+11-19|难以避免的坠落~|
+11-18|岁月如刀，斩天骄~|
+11-16|巨佬第二次抬轿~|
+11-15|币圈又是“血流成河”的惨烈走势:大饼跌至|
+11-14|美股暴跌，纳指下跌2.29%，标普500|
+11-11|最后的精髓~|
+11-10|强得悄无声息~|
+11-09|最近一期的广子（应读者要求那期保险），收益我还是和过往一样，都捐赠给腾讯公益中那些更需要的人|
+11-08|过去20小时，对币圈的有些人来说，堪称煎|
+11-07|美股大跌，纳指跌1.9%，标普500跌1|
+11-06|去了一趟英伟达总部~|
+11-04|终于还是来了~|2
+11-04|一去不复返~|
+11-03|此刻心定~|
+11-01|写了一段很重要的评论/看法，审核无法通过|
+10-31|暴跌终于来了~|
+10-30|造富神话~|
+10-29|睡后收入~|
+10-28|备胎转正~|
+10-27|钱多得无处可去~|
+10-23|在“底层互掐、中产内卷、富人联姻”现象非|
+10-22|我们也该向前看了~|
+10-21|不必再等旧人归~|
+10-20|我的生存之道~|
+10-17|当红炸子鸡~|
+10-16|笑渐不闻声渐悄~|
+10-15|惊涛之后，开始筑堤~|
+10-14|一切自有答案~|
+10-11|美股大暴跌，纳指跌了3.56%，标普50|
+10-10|一切才刚刚开始~|
+10-09|涨瞎了双眼~|
+10-08|日本2025年第二位诺奖得主诞生:日本著|
+10-07|日经225这几天涨麻了，这是资本市场对新|
+10-06|AMD大涨37.5%，得益于它与Open|
+10-05|之前写过我喜欢买的个股分为两类: 改变|
+10-03|英伟达190减仓5%顺利触发，后续还有1|
+10-02|美股继续上涨，强势得一塌糊涂。 随着这段|
+10-01|赚钱有多难？|
+09-30|变化正在发生~|
+09-25|发财是一场意外~|
+09-23|灰烬深处有余温~|
+09-22|我所见到的未来~|
+09-16|白马穿过至暗时刻~|
+09-15|你所不知道的…|
+09-12|人生短短急个球~|
+09-10|这一路的颠沛流离~|
+09-09|拨开云雾~|2
+09-09|大跃进时代~|
+09-08|向水深处走去~|
+09-04|意外的收获~|
+09-03|答案在风中飘扬~|
+08-28|狂飙的印钞机~|
+08-26|通道又断了一条~|
+08-25|妙不可言~|
+08-15|巴菲特出手了~|
+08-14|你看不见的世界~|
+08-11|保留了一点幸运~|
+08-07|掀开幕布的一角~|
+08-06|想成为那样的人~|
+08-01|世界已经永远改变了~|
+07-31|如期而至~|
+07-22|让我再看你一眼~|
+07-20|时光里的灰烬~|
+07-16|活在欲望之外~|
+07-14|听见未来的回响~|
+07-09|建立自己的城邦~|
+07-03|终局之战到来~|
+06-29|这些天筹备去欧洲旅行的事，基本上不会有更|
+06-27|离开一段时间~|
+06-26|创历史新高了~|
+06-25|摸着石头过河~|
+06-24|没有标题~|
+06-23|硝烟从未散尽~|
+06-20|持久才是最难的~|2
+06-20|一切尽在不言中~|
+06-19|一段漫长的旅程~|
+06-17|回不去的世界~|
+06-16|再回首~|
+06-14|这篇你不看就亏了~|
+06-13|这个时代的“家常菜”~|
+06-12|找到属于自己的节奏~|
+06-11|有钱人没有傻瓜~|
+06-10|失而复得~|
+06-07|做一个测试~|
+06-06|最后的体面~|
+06-05|只不过从头再来~|
+06-04|大势将至，未来已来~|
+05-31|人对了，事就对了~|
+05-30|成为另外一种人~|
+05-29|重回巅峰~|
+05-28|改变不了潮水的方向~|
+05-27|可以迷茫，不要迷路|
+05-23|别急，你还没到巅峰期~|
+05-21|让奇迹发生~|
+05-19|对抗时间的最优解~|2
+05-19|不完美的回答（4）~|
+05-15|大炮又支愣起来了~|
+05-14|那些显而易见的蠢事~|
+05-13|赚钱的伦理问题~|
+05-12|平静应对…|
+05-08|冲击会非常大~|
+05-07|往大风吹的方向去~|2
+05-07|不完美的回答（3）~|
+05-03|一切都是崭新的~|
+05-02|被束缚在经验里~|
+05-01|一切并没有回到原点~|
+04-30|没有标准答案~|
+04-28|请照顾好你的船~|
+04-25|看不懂的世界~|
+04-15|不要被短期波动裹挟~|
+04-14|不要浪费每一次危机~|
+04-11|踏上孤独的旅程~|
+04-10|一觉醒来发财了…|
+04-09|终有一天等到你~|2
+04-09|不完美的回答（2）~|
+04-08|越无知越自信~|
+04-07|不完美的回答（1）~|2
+04-07|上了深刻的一课~|
+04-05|拍马赶到~|
+04-04|开小灶~|2
+04-04|大暴跌？就这？？~|
+04-03|风暴来袭~|
+04-01|新的开始~|
+03-31|该来的终于来了~|
+03-29|隧道的尽头~|
+03-26|大跌怎么办？|
+03-25|拥抱变化~|
+03-24|未来如洪流~|
+03-20|选择比努力重要~|
+03-19|悬着的心终于放下了~|
+03-17|那些我消失以后的日子~|
+03-15|一切都是最好的安排~|
+03-14|转眼又是一年~|
+03-13|写在春天里~|
+03-12|跃出水面看前路~|
+03-11|抄底，刚刚开始~|
+03-10|让一部分人更富一些~|
+03-07|何日君再来~|
+03-05|离钱最近的地方~|
+03-04|被举报了~|
+03-03|有些话只能点到为止~|
+03-02|终于尘埃落定~|
+02-28|特朗普风暴~|
+02-27|走在薄冰上过河~|
+02-26|“保姆级教程”~|
+02-25|“宇宙最重要财报”~|
+02-24|他们都回来了？|
+02-21|普通人的妙笔~|
+02-17|路边的狗听了都遗憾~|
+02-14|经历本身就是答案~|
+02-10|看看你周围那些人~|
+02-09|走向深水区~|
+02-07|压力还要持续十几年~|
+02-05|机会点来了~|
+02-04|戏剧性的一幕~|
+02-03|真正的财神~|
+01-29|想对你们说的一些话|
+01-28|神话破灭？|
+01-27|即将到来的风险~|
+01-23|一分钱都赚不到了~|
+01-22|满城都是投机者~|
+01-21|坚持自己的眼光~|
+01-17|我落袋为安了，舒服~|
+01-16|我后面的打算~|
+01-15|准备迎接风暴吧~|
+01-14|全村人的希望~|
+01-10|不太聪明的人~|
+01-09|心无旁骛~|
+01-08|2025年搞钱指南~|
+01-07|主力回来了~|
+01-06|提前布局~|
+01-02|新的时间开始了~|
+2024
+12-29|2025年的投资展望~|
+12-26|我的2024年度~|
+12-24|赚钱的秘诀~|
+12-23|趋势越来越明显~|
+12-20|一定要扛下去~|
+12-19|倒车接人~|
+12-18|梦回2008~|
+12-16|跃向未来~|
+12-13|贤者时刻~|
+12-12|哎哟，我去！失算了…|
+12-11|草根的牛市~|
+12-10|大水漫灌？|
+12-09|我计划落袋为安了~|
+12-08|我最看重的三个点~|
+12-06|坐了一回过山车~|
+12-05|等一个上场机会~|
+12-04|穿过冬天~|
+12-03|制服的诱惑~|
+11-30|再也回不去~|
+11-27|如风中年~|
+11-25|尽所能，敬所不能~|
+11-23|蛮重要的事（可能会被盾）|
+11-22|这钱，太烫手了~|
+11-21|走过风暴海~|
+11-20|涛声依旧~|
+11-19|勒紧裤腰带~|
+11-18|大干一场~|
+11-16|难比登天~|
+11-15|废物，又跪了~|
+11-14|我抄！|
+11-13|转眼二十年~|
+11-12|一切还是老样子~|
+11-11|创造新历史~|
+11-09|一年将尽~|
+11-08|很重要的一些调整~|
+11-07|狂风暴雨地涨~|
+11-05|梦醒了～|
+11-04|多数人都是血亏的…|
+11-01|他回来了，怎么办？|
+10-31|在十月的最后一天～|
+10-30|更辽阔的星辰大海～|
+10-29|这有点东西啊|
+10-28|来不及想标题了～|
+10-25|熬到头了？|
+10-24|套利机会～|
+10-23|最平静的结局～|
+10-22|寻找下一张船票～|
+10-21|错的是全世界～|
+10-18|商量一件事~|
+10-17|赚钱如流水～|
+10-16|通道正逐渐收紧~|
+10-15|把自己安放妥当～|
+10-14|人到中年做“减法”～|
+10-11|顺着麦穗找麦田~|
+10-10|不为此刻所困~|
+10-09|激流缓退~|
+10-08|接下去怎么做？|
+10-07|无话可说～|
+10-03|最危险的时刻～|
+10-02|转折点～|
+09-30|疯狂星期一|
+09-29|下一个风向标？|
+09-28|老天赏饭吃～|
+09-27|爱你在心口难开~|
+09-26|勒紧裤腰带~|
+09-25|准备迎接惊涛骇浪~|
+09-14|允许一切发生～|
+09-13|新的纪元？|
+09-08|落坨翔子~|
+09-07|抄底，急不得～|
+09-06|如果有明天～|
+09-05|心惊肉跳的时刻|
+09-04|自驱力|
+09-03|思路打开了~|
+09-01|更可怕的泡沫~|
+08-30|全力倚父~|
+08-29|天黑请闭眼|
+08-28|流水账~|
+08-27|一场大冒险~|
+08-26|“最重要的一周”|
+08-24|起风了~|
+08-23|蛛丝马迹~|
+08-21|钉在历史的耻辱柱上|
+08-20|未来，我的选项…|
+08-19|这事不知该不该说|
+08-15|黎明前的黑暗|
+08-10|不知老之将至|
+08-07|时代悄悄变了|
+08-05|用自己的眼睛看世界|
+08-01|如履薄冰～|
+06-27|一切都是取舍|
+06-24|旧事重提|
+06-23|认真解释一下这件事|
+06-21|问题与答复|
+06-20|穿过冬天～|
+06-18|欲说还休|
+06-16|埋在无人问津处|
+06-13|沸水煮青蛙|
+06-07|习惯性跑题|
+06-05|写点旅行感受～|
+06-03|席地而坐～|
+05-24|拒绝新闻的生活|
+05-20|一般从来不一般|
+05-16|放大招～|
+05-05|一切都是假象|
+05-03|机会～|
+05-01|信息茧房|
+04-30|无题|
+04-29|一些零碎的想法|
+04-28|周末唠唠嗑|
+04-25|路径依赖~|
+04-24|摊上这样的孩子~|
+04-21|两周年～|
+04-09|守住基本盘和“压舱石”|
+04-08|前进的方向|
+04-07|春天的迹象|
+03-11|熟悉的前奏又响起来了|
+03-05|瞧，大“骟”人~|
+03-01|说两句心里话|
+02-27|收钱不手软~|
+02-19|“祖传秘诀”|
+01-22|“高质量发展”~|
+01-20|紧急撤离~|
+01-11|祖坟在喷火|
+01-09|闭嘴~！|
+2023
+12-28|算算我今年亏了多少钱？|
+12-20|变化真大！|
+12-17|差点被猪拱了~|
+12-15|祝你好孕~|
+12-07|传家宝~|
+11-16|永不空军！|
+11-14|上阵父子兵|
+09-20|搞钱的诱惑|
+09-18|一声叹息~|
+09-17|风向标~|
+09-11|新的搞钱业务~|
+09-07|让利~|
+09-04|破圈~|
+09-03|boom~完犊子|
+09-02|踩坑~|
+09-01|职业扛雷~|
+08-31|大事即将落地~|
+08-25|一声吼~|
+08-24|急转直下~|
+08-23|种地~|
+08-22|栖息~|
+08-21|奶~|
+08-20|低调~|
+08-19|太费爹了|
+08-18|“垫”大欺客|
+08-17|最好的下一步|
+08-16|推演～|
+08-15|秘不发丧|
+08-14|碧桂园还有救吗？|
+08-13|虚脱了~|
+08-12|三次创业~|
+08-11|搞钱~|
+08-10|吃白食~|
+08-09|浪里个浪~|
+08-02|大写的尴尬|
+08-01|历史性时刻~|
+07-31|暴揍~|
+07-30|捂股丰登|
+07-29|一场游戏|
+07-28|贼猛！|
+07-26|转轨~|
+07-25|双喜临门～|
+07-23|暴富~|
+07-22|养猪呢？|
+07-21|挑刺~|
+07-20|我的2023|
+2022
+12-26|发了点小财|
+11-28|利好|
+11-11|天微亮|
+11-10|预判|
+11-09|蹦迪~|
+11-08|狗血~|
+11-07|挨打天团|
+11-06|粪坑拾豆|
+11-05|想不出标题|</script>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-links">
+        <a href="all.html">馆藏检索</a>
+        <a href="shelves.html">分类书架</a>
+        <a href="topics.html">主题索引</a>
+        <a href="dankoe.html">Dan Koe 译丛</a>
+        <a href="timeline.html">藏书记事</a>
+        <a href="about.html">关于本楼</a>
+      </div>
+      <p class="disclaimer" style="margin-top:1rem">明月楼台（mingyuezhixin-glitch.github.io）为个人图书馆，馆藏收录金渐成 / 天机奇谈等公开发表的公众号文章，便于按主题与时间线连续阅读。<br>内容仅供参考，<strong>不构成任何投资建议</strong>。投资有风险，决策需谨慎。</p>
+    </div>
+    <div>共 921 篇文章 · 静态存档<br><span style="opacity:.7">生成于 2026-12-10</span></div>
+  </div>
+</footer>
+<script>
+/* 明月楼台 —— 交互脚本 */
+(function () {
+  'use strict';
+
+  /* ---- 主题切换 ---- */
+  var root = document.documentElement;
+  var saved = null;
+  try { saved = localStorage.getItem('jjc-theme'); } catch (e) {}
+  if (saved) root.setAttribute('data-theme', saved);
+
+  function currentIsDark() {
+    var t = root.getAttribute('data-theme');
+    if (t === 'dark') return true;
+    if (t === 'light') return false;
+    return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  }
+
+  var themeBtn = document.getElementById('themeBtn');
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function () {
+      var next = currentIsDark() ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('jjc-theme', next); } catch (e) {}
+    });
+  }
+
+  /* ---- 移动端菜单 ---- */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('nav');
+  if (menuBtn && nav) {
+    menuBtn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      nav.classList.toggle('open');
+    });
+    document.addEventListener('click', function (e) {
+      if (nav.classList.contains('open') && !nav.contains(e.target)) nav.classList.remove('open');
+    });
+  }
+
+  /* ---- 列表搜索 / 分栏筛选 ---- */
+  var q = document.getElementById('q');
+  var list = document.getElementById('list');
+  var empty = document.getElementById('empty');
+  if (q && list) {
+    var rows = Array.prototype.slice.call(list.querySelectorAll('.row'));
+    var channel = 'all';
+    var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-ch]'));
+
+    function apply() {
+      var kw = (q.value || '').trim().toLowerCase();
+      var shown = 0;
+      var yearHeads = Array.prototype.slice.call(list.querySelectorAll('.year-head'));
+      rows.forEach(function (r) {
+        var hay = r.textContent.toLowerCase();
+        var okKw = !kw || hay.indexOf(kw) !== -1;
+        var okCh = channel === 'all' || r.getAttribute('data-ch') === channel;
+        var ok = okKw && okCh;
+        r.style.display = ok ? '' : 'none';
+        if (ok) shown++;
+      });
+      // 年份标题在筛选时整体隐藏，避免出现空年份
+      yearHeads.forEach(function (h) { h.style.display = (kw || channel !== 'all') ? 'none' : ''; });
+      if (empty) empty.style.display = shown === 0 ? '' : 'none';
+    }
+
+    q.addEventListener('input', apply);
+    chips.forEach(function (c) {
+      c.addEventListener('click', function () {
+        chips.forEach(function (x) { x.classList.remove('on'); });
+        c.classList.add('on');
+        channel = c.getAttribute('data-ch');
+        apply();
+      });
+    });
+  }
+
+  /* ---- 目录抽屉 ---- */
+  var tocData = document.getElementById('tocData');
+  var tocBtn = document.getElementById('tocBtn');
+  var tocPanel = document.getElementById('tocPanel');
+  var tocMask = document.getElementById('tocMask');
+  var tocClose = document.getElementById('tocClose');
+  var tocBody = document.getElementById('tocBody');
+  var tocSearch = document.getElementById('tocSearch');
+
+  if (tocData && tocBtn && tocPanel && tocBody) {
+    var channel = tocData.getAttribute('data-ch') || '';
+    var cur = tocData.getAttribute('data-cur') || '';
+    var raw = (tocData.textContent || '').trim();
+
+    // 解析紧凑数据：年份单独成行，其余为「MM-DD|标题|后缀」
+    var years = [];
+    var curYear = null;
+    raw.split('\n').forEach(function (line) {
+      line = line.replace(/\r$/, '');
+      if (!line) return;
+      if (/^\d{4}$/.test(line)) {
+        curYear = { year: line, items: [] };
+        years.push(curYear);
+        return;
+      }
+      var parts = line.split('|');
+      if (!curYear || parts.length < 2) return;
+      var md = parts[0];
+      var title = parts[1];
+      var suffix = parts[2] || '';
+      var file = channel + '-' + curYear.year + '-' + md + (suffix ? '-' + suffix : '') + '.html';
+      curYear.items.push({ date: md, title: title, url: file });
+    });
+
+    // 渲染
+    var frag = document.createDocumentFragment();
+    years.forEach(function (g) {
+      var wrap = document.createElement('div');
+      wrap.className = 'toc-year';
+      var btn = document.createElement('button');
+      btn.className = 'toc-y-btn';
+      btn.innerHTML = g.year + '<span>' + g.items.length + ' 篇</span>';
+      var box = document.createElement('div');
+      box.className = 'toc-items';
+
+      g.items.forEach(function (it) {
+        var a = document.createElement('a');
+        a.className = 'toc-item';
+        a.href = it.url;
+        a.setAttribute('data-hay', (it.date + ' ' + it.title).toLowerCase());
+        if (it.url === cur) a.classList.add('is-cur');
+        var d = document.createElement('span');
+        d.className = 'ti-date';
+        d.textContent = it.date;
+        var t = document.createElement('span');
+        t.className = 'ti-title';
+        t.textContent = it.title;
+        a.appendChild(d);
+        a.appendChild(t);
+        box.appendChild(a);
+      });
+
+      btn.addEventListener('click', function () { wrap.classList.toggle('open'); });
+      wrap.appendChild(btn);
+      wrap.appendChild(box);
+      frag.appendChild(wrap);
+    });
+
+    var none = document.createElement('div');
+    none.className = 'toc-none';
+    none.textContent = '没有找到匹配的文章';
+    none.style.display = 'none';
+    frag.appendChild(none);
+    tocBody.appendChild(frag);
+
+    // 定位当前文章：默认展开它所在的年份
+    var curItem = tocBody.querySelector('.toc-item.is-cur');
+    if (curItem) {
+      var y = curItem.closest('.toc-year');
+      if (y) y.classList.add('open');
+    } else if (years.length) {
+      tocBody.querySelector('.toc-year').classList.add('open');
+    }
+
+    function openToc() {
+      tocPanel.classList.add('on');
+      tocMask.classList.add('on');
+      tocPanel.setAttribute('aria-hidden', 'false');
+      document.body.classList.add('toc-open');
+      if (curItem) {
+        window.setTimeout(function () {
+          try { curItem.scrollIntoView({ block: 'center' }); } catch (e) { }
+        }, 260);
+      } else if (tocSearch) {
+        tocSearch.focus();
+      }
+    }
+    function closeToc() {
+      tocPanel.classList.remove('on');
+      tocMask.classList.remove('on');
+      tocPanel.setAttribute('aria-hidden', 'true');
+      document.body.classList.remove('toc-open');
+    }
+
+    tocBtn.addEventListener('click', openToc);
+    if (tocClose) tocClose.addEventListener('click', closeToc);
+    if (tocMask) tocMask.addEventListener('click', closeToc);
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && tocPanel.classList.contains('on')) closeToc();
+    });
+
+    // 搜索：命中即展开全部年份
+    if (tocSearch) {
+      tocSearch.addEventListener('input', function () {
+        var kw = tocSearch.value.trim().toLowerCase();
+        var shown = 0;
+        Array.prototype.forEach.call(tocBody.querySelectorAll('.toc-year'), function (g) {
+          var hit = 0;
+          Array.prototype.forEach.call(g.querySelectorAll('.toc-item'), function (a) {
+            var ok = !kw || (a.getAttribute('data-hay') || '').indexOf(kw) !== -1;
+            a.style.display = ok ? '' : 'none';
+            if (ok) hit++;
+          });
+          g.style.display = hit ? '' : 'none';
+          if (kw) { if (hit) g.classList.add('open'); }
+          else { g.classList.remove('open'); }
+          shown += hit;
+        });
+        none.style.display = shown ? 'none' : '';
+        if (!kw && curItem) {
+          var y2 = curItem.closest('.toc-year');
+          if (y2) y2.classList.add('open');
+        }
+      });
+    }
+  }
+
+  /* ---- 文章页底部：本架文章列表 ---- */
+  var slSearch = document.getElementById('slSearch');
+  var slExpand = document.getElementById('slExpand');
+  var slList = document.getElementById('shelfList');
+
+  if (slList && (slSearch || slExpand)) {
+    // 搜索：有关键词 → 全部显示（命中过滤），无关键词 → 回到默认折叠窗口
+    if (slSearch) {
+      slSearch.addEventListener('input', function () {
+        var kw = slSearch.value.trim().toLowerCase();
+        if (kw) {
+          slList.classList.add('sl-expanded');
+          Array.prototype.forEach.call(slList.querySelectorAll('.sl-item'), function (a) {
+            var hay = (a.textContent || '').toLowerCase();
+            a.classList.toggle('sl-hidden', hay.indexOf(kw) === -1);
+          });
+        } else {
+          slList.classList.remove('sl-expanded');
+          Array.prototype.forEach.call(slList.querySelectorAll('.sl-item'), function (a) {
+            a.classList.toggle('sl-hidden', a.classList.contains('sl-out'));
+          });
+        }
+      });
+    }
+    // 展开/收起按钮
+    if (slExpand) {
+      var fullLabel = slExpand.textContent;
+      slExpand.addEventListener('click', function () {
+        var open = slList.classList.toggle('sl-expanded');
+        slExpand.textContent = open ? '收起列表 ▴' : fullLabel;
+      });
+    }
+  }
+})();
+
+</script>
+</body>
+</html>
