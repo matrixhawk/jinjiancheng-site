@@ -37,41 +37,97 @@
     });
   }
 
-  /* ---- 列表搜索 / 分栏筛选 ---- */
+  /* ---- 馆藏目录：关键词 / 年份 / 书架筛选 ---- */
   var q = document.getElementById('q');
   var list = document.getElementById('list');
   var empty = document.getElementById('empty');
   if (q && list) {
     var rows = Array.prototype.slice.call(list.querySelectorAll('.row'));
-    var channel = 'all';
+    var groups = Array.prototype.slice.call(list.querySelectorAll('.year-group'));
     var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-ch]'));
+    var yearSel = document.getElementById('yearFilter');
+    var countEl = document.getElementById('resultCount');
+    var resetBtn = document.getElementById('resetFilters');
+    var channel = 'all';
 
-    function apply() {
-      var kw = (q.value || '').trim().toLowerCase();
+    function writeParams(kw) {
+      try {
+        var p = new URLSearchParams(location.search);
+        if (kw) p.set('q', q.value.trim()); else p.delete('q');
+        if (yearSel && yearSel.value) p.set('year', yearSel.value); else p.delete('year');
+        if (channel !== 'all') p.set('ch', channel); else p.delete('ch');
+        var qs = p.toString();
+        history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
+      } catch (e) {}
+    }
+
+    function apply(updateURL) {
+      var raw = (q.value || '').trim().toLowerCase();
+      var tokens = raw ? raw.split(/\s+/) : [];
+      var yr = yearSel ? yearSel.value : '';
+      var active = !!(raw || yr || channel !== 'all');
       var shown = 0;
-      var yearHeads = Array.prototype.slice.call(list.querySelectorAll('.year-head'));
       rows.forEach(function (r) {
-        var hay = r.textContent.toLowerCase();
-        var okKw = !kw || hay.indexOf(kw) !== -1;
+        var hay = ((r.getAttribute('data-year') || '') + '-' + r.textContent + ' ' + (r.getAttribute('data-label') || '')).toLowerCase();
+        var okKw = tokens.every(function (t) { return hay.indexOf(t) !== -1; });
         var okCh = channel === 'all' || r.getAttribute('data-ch') === channel;
-        var ok = okKw && okCh;
+        var okYear = !yr || r.getAttribute('data-year') === yr;
+        var ok = okKw && okCh && okYear;
         r.style.display = ok ? '' : 'none';
         if (ok) shown++;
       });
-      // 年份标题在筛选时整体隐藏，避免出现空年份
-      yearHeads.forEach(function (h) { h.style.display = (kw || channel !== 'all') ? 'none' : ''; });
+      groups.forEach(function (g) {
+        var any = Array.prototype.some.call(g.querySelectorAll('.row'), function (r) { return r.style.display !== 'none'; });
+        var wrongYear = !!(yr && g.getAttribute('data-year') !== yr);
+        if (wrongYear || !any) { g.style.display = 'none'; return; }
+        g.style.display = '';
+        if (active) g.open = true;
+        else g.open = g.getAttribute('data-default-open') === '1';
+      });
       if (empty) empty.style.display = shown === 0 ? '' : 'none';
+      if (countEl) countEl.textContent = active ? ('找到 ' + shown + ' 篇') : ('共 ' + rows.length + ' 篇');
+      if (resetBtn) resetBtn.hidden = !active;
+      if (updateURL) writeParams(raw);
     }
 
-    q.addEventListener('input', apply);
+    try {
+      var init = new URLSearchParams(location.search);
+      if (init.get('q')) q.value = init.get('q');
+      if (yearSel && init.get('year')) yearSel.value = init.get('year');
+      var initCh = init.get('ch');
+      if (initCh && chips.some(function (c) { return c.getAttribute('data-ch') === initCh; })) {
+        channel = initCh;
+        chips.forEach(function (c) { c.classList.toggle('on', c.getAttribute('data-ch') === initCh); });
+      }
+    } catch (e) {}
+
+    q.addEventListener('input', function () { apply(true); });
+    if (yearSel) yearSel.addEventListener('change', function () { apply(true); });
     chips.forEach(function (c) {
       c.addEventListener('click', function () {
         chips.forEach(function (x) { x.classList.remove('on'); });
         c.classList.add('on');
         channel = c.getAttribute('data-ch');
-        apply();
+        apply(true);
       });
     });
+    if (resetBtn) resetBtn.addEventListener('click', function () {
+      q.value = '';
+      if (yearSel) yearSel.value = '';
+      channel = 'all';
+      chips.forEach(function (c) { c.classList.toggle('on', c.getAttribute('data-ch') === 'all'); });
+      apply(true);
+      q.focus();
+    });
+    document.addEventListener('keydown', function (e) {
+      var tag = (document.activeElement && document.activeElement.tagName) || '';
+      if (e.key === '/' && !/^(INPUT|TEXTAREA|SELECT)$/.test(tag)) {
+        e.preventDefault(); q.focus();
+      } else if (e.key === 'Escape' && document.activeElement === q && q.value) {
+        q.value = ''; apply(true);
+      }
+    });
+    apply(false);
   }
 
   /* ---- 目录抽屉 ---- */
@@ -244,4 +300,20 @@
       });
     }
   }
+
+  /* ---- 返回顶部 ---- */
+  var toTop = document.createElement('button');
+  toTop.type = 'button';
+  toTop.className = 'to-top';
+  toTop.setAttribute('aria-label', '返回顶部');
+  toTop.textContent = '↑';
+  document.body.appendChild(toTop);
+  function updateToTop() {
+    toTop.classList.toggle('show', (window.pageYOffset || document.documentElement.scrollTop || 0) > 560);
+  }
+  window.addEventListener('scroll', updateToTop, { passive: true });
+  toTop.addEventListener('click', function () {
+    try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) { window.scrollTo(0, 0); }
+  });
+  updateToTop();
 })();
